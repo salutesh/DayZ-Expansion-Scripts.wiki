@@ -93,6 +93,8 @@ If you can't find any errors in the logs try the following :
 - Delete the folder "ExpansionMod" (in your "server profile" aka "config" aka "sc")
 - Make sure you are loading a Expansion mission
 
+Please note: Some users thought their server was frozen while in fact it was the "!!! String CORRUPTED - FIX OnStoreLoad() !!!" issue.
+
 ##### Server not powerfull enough
 
 Some server providers are not powerfull enough to run the **expansion custom mapping** and **building interiors**. You can disable this two features in your `server profile (in your "server profile" aka "config" aka "sc") => expansionmod => settings => GeneralSettings.json` and change this two settings from 1 to 0 if it's enabled.
@@ -100,8 +102,6 @@ Some server providers are not powerfull enough to run the **expansion custom map
 ##### ExpansionMod, Missions folder empty
 
 If your `server profile (aka "config" aka "sc") => expansionmod => missions` is empty, delete the "MissionSettings.json" from the settings folder
-
-Please note: Some users thought their server was frozen while in fact it was the "!!! String CORRUPTED - FIX OnStoreLoad() !!!" issue.
 
 ##### The server can't find the mission (mpmission/expansion.mapname)
 
