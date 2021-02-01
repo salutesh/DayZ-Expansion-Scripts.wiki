@@ -16,12 +16,15 @@ LINK NOT AVAILABLE
 The lastest mission files are now up to date with dayz 1.11.
 - ExpansionCOM (offline mode) object spawner (less crash), tp menu (based on the map you are playing on), vehicle spawner have been updated.
 - Chiemsee is now officialy supported by Expansion
+- Wipe is recommended but not required
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases/
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 # Server Settings
+
+Airdrops and Airdrops mission have been changed a lot to improve the user experience and add more options to server hosters for the configuration. We will try our best to help you on our discord if you have any questions or issues.
 
 ## AirdropSettings.json
 
