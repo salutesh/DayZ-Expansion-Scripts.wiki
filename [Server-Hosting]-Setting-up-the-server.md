@@ -111,6 +111,6 @@ In this case, make sure the server is trying to open a mission with the correct 
 
 The battlEye dll is missing from the battlEye folder of your server profile (also known as "config" or "sc"). A copy paste of this missing dll should do the job in most cases.
 
-#### !!! String CORRUPTED - FIX OnStoreLoad() !!!
+#### !!! String CORRUPTED - FIX OnStoreLoad() !!! (or) scripted varibales corrupted
 
 Your "storage_x" (x being a number) is using the vanilla storage format. Wipe this folder to use the CF storage format. This will wipe all player progression however.
