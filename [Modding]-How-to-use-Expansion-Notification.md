@@ -2,7 +2,7 @@
 
 ## How does it work ?
 ```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "my_LOCALIZED_title" ), new StringLocaliser( "my_LOCALIZED_description" ), ICON_HERE, COLOR_HERE, TIMER, PLAYER_IDENTITY);
+GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER, PLAYER_IDENTITY);
 ```
 
 ### ICON_HERE
@@ -207,5 +207,5 @@ GetGame().SelectPlayer( NULL, player );
 
 and send a notification to yourself in your code with
 ```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "STR_EXPANSION_TERRITORY_TITLE" ), new StringLocaliser( "STR_EXPANSION_TERRITORY_ERROR_NOTERRITORY" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5, player.GetIdentity() );
+GetNotificationSystem().CreateNotification( new StringLocaliser( "HELLO WORLD" ), new StringLocaliser( "Let's go to another quest !" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5, player.GetIdentity() );
 ```
