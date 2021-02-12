@@ -182,4 +182,4 @@ if ( m_MessageJson )
 
 ## Converting your image to edds
 
-Use Workbench to convert .tga files to .edds. Simply add the .tga files to the dir you wish, right click, and "Register Resource and import"
+Use Workbench (from dayz tools) to convert .tga files to .edds. Simply add the .tga files to the dir you wish, right click, and "Register Resource and import"
