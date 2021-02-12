@@ -12,6 +12,8 @@ We are not going to teach you how to create a mod or convert to paa. Youtube alr
 
 - [LoadingScreens.c](#loadingscreensc)
 
+- [CustomMessages.json]#custommessagesjson)
+
 - [Converting your image to edds](#converting-your-image-to-edds)
 
 You will need to setup a mod with the usual **config.cpp** for a basic mod. All the files we will create will need to add new flags.
