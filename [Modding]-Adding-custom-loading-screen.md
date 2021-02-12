@@ -132,7 +132,20 @@ modded class LoginTimeBase
 };
 ```
 
-## CustomMessages.json (optionnal)
+### Change this to the path of your edds files + file names sans the number. Loading Screens must be named "CustomLoading1.edds", "CustomLoading2.edds", etc 
+```c
+const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
+```
+### The Amount of loading screens you are adding
+```c
+const int LOADING_SCREENS_COUNT = 2;
+```
+### If you want to use your own loading screen images and the images from expansion. Remove all lines referencing
+```c
+m_Backgrounds.Clear();
+```
+
+## CustomMessages.json
 ```json
 [
     {
@@ -148,19 +161,6 @@ modded class LoginTimeBase
         "submitter": "This guy"
     }
 ]
-```
-
-### Change this to the path of your edds files + file names sans the number. Loading Screens must be named "CustomLoading1.edds", "CustomLoading2.edds", etc 
-```c
-const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
-```
-### The Amount of loading screens you are adding
-```c
-const int LOADING_SCREENS_COUNT = 2;
-```
-### If you want to use your own loading screen images and the images from expansion. Remove all lines referencing
-```c
-m_Backgrounds.Clear();
 ```
 ### Change this to the path of your json file.
 ```c
