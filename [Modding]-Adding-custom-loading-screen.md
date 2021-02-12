@@ -21,127 +21,163 @@ The hierarchy of the mod we have provided looks like this.
 ![Hierachy mod](https://i.imgur.com/zMt9kAX.png)
 
 ## Config.cpp
-
-	class CfgPatches
-	{
-		class MyModName
-		{
-			units[]={};
-			weapons[]={};
-			requiredVersion=0.1;
-			requiredAddons[]=
-			{
-				"DayZExpansion_Scripts"
-			};
-		};
-	};
-	class CfgMods
-	{
-		class MyModName
-		{
-			dir="MyModName";
-			picture="";
-			action="";
-			hideName=1;
-			hidePicture=1;
-			name="MyModName";
-			credits="MyName";
-			author="MyName";
-			authorID="0";
-			version="1.0";
-			extra=0;
-			type="mod";
-			dependencies[]=
-			{
-				"Game",
-				"World",
-				"Mission"
-			};
-			class defs
-			{
-				class gameScriptModule
-				{
-					value="";
-					files[]=
-					{
-						"MyModName/Scripts/3_Game"
-					};
-				};
-				class worldScriptModule
-				{
-					value="";
-					files[]=
-					{
-						"MyModName/Scripts/4_World"
-					};
-				};
-				class missionScriptModule
-				{
-					value="";
-					files[]=
-					{
-						"MyModName/Scripts/5_Mission"
-					};
-				};
-			};
-		};
-	};
-
+```cpp
+class CfgPatches
+{
+    class MyModName
+    {
+        units[]={};
+        weapons[]={};
+        requiredVersion=0.1;
+        requiredAddons[]=
+        {
+            "DayZExpansion_Scripts"
+        };
+    };
+};
+class CfgMods
+{
+    class MyModName
+    {
+        dir="MyModName";
+        picture="";
+        action="";
+        hideName=1;
+        hidePicture=1;
+        name="MyModName";
+        credits="MyName";
+        author="MyName";
+        authorID="0";
+        version="1.0";
+        extra=0;
+        type="mod";
+        dependencies[]=
+        {
+            "Game"
+        };
+        class defs
+        {
+            class gameScriptModule
+            {
+                value="";
+                files[]=
+                {
+                    "MyModName/Scripts/3_Game"
+                };
+            };
+        };
+    };
+};
+```
 ## LoadingScreens.c
+```c
+const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
+const int LOADING_SCREENS_COUNT = 3; //! The amount of pictures for the loading screen starting from 1
 
-	const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
-	const int LOADING_SCREENS_COUNT = 2;
+//! Remove this code if you want to use the expansion loading messages and not your own messages
+const string LOADING_MESSAGES_PATH = "MyModName/data/CustomMessages.json";
+ 
+modded class LoadingScreen 
+{
+	//! Remove this code if you want to use the expansion loading messages and not your own messages
+	protected autoptr array< ref ExpansionLoadingScreenMessageData > m_MessageJson;
 
-	modded class LoadingScreen 
+	void LoadingScreen(DayZGame game)
 	{
-		override void Show()
-		{
-			for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-				m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-			}
+		//! Remove this code if you want to use the expansion loading messages and not your own messages
+		JsonFileLoader< ref array< ref ExpansionLoadingScreenMessageData > >.JsonLoadFile( LOADING_MESSAGES_PATH, m_MessageJson );
+	};
 
-			super.Show();
-		}
-	}
-
-	modded class LoginQueueBase 
+	override void Show()
 	{
-		override Widget Init()
-		{
-			super.Init();
-			for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-				m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-			}
-
-			return super.Init();
+		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
+		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
+			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
 		}
-	}
 
-	modded class LoginTimeBase 
+		//! Remove this code if you want to use the expansion loading messages and not your own messages
+		if ( m_MessageJson )
+		{
+			m_MessageRest = m_MessageJson.GetRandomElement();
+
+			m_LoadingMessage.SetText( m_MessageRest.message );
+			m_LoadingMessageAuthor.SetText( "#STR_EXPANSION_LOADING_MSG_SUBMITTEDBY" + " " + m_MessageRest.submitter );
+		}
+		//! Remove this code if you want to use the expansion loading messages and not your own messages
+		
+		super.Show();
+	};
+};
+ 
+modded class LoginQueueBase 
+{
+	void LoginQueueBase()
 	{
-		override Widget Init()
-		{
-			super.Init();
-			for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-				m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-			}
-
-			return super.Init();
+		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
+		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
+			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
 		}
-	}
+	};
+};
+ 
+modded class LoginTimeBase 
+{
+	void LoginTimeBase()
+	{
+		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
+		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
+			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
+		}
+	};
+};
+```
 
-Change this to the path of your edds files + file names sans the number. Loading Screens must be named "CustomLoading1.edds", "CustomLoading2.edds", etc 
+## CustomMessages.json (optionnal)
+```json
+[
+    {
+        "message": "My First message !",
+        "submitter": "Player One"
+    },
+    {
+        "message": "My Second AWESOME message",
+        "submitter": "StarKiller"
+    },
+    {
+        "message": "Okey this time I will nail it !",
+        "submitter": "This guy"
+    }
+]
+```
 
-	const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
+### Change this to the path of your edds files + file names sans the number. Loading Screens must be named "CustomLoading1.edds", "CustomLoading2.edds", etc 
+```c
+const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
+```
+### The Amount of loading screens you are adding
+```c
+const int LOADING_SCREENS_COUNT = 2;
+```
+### If you want to use your own loading screen images and the images from expansion. Remove all lines referencing
+```c
+m_Backgrounds.Clear();
+```
+### Change this to the path of your json file.
+```c
+const string LOADING_MESSAGES_PATH = "MyModName/data/CustomMessages.json";
+```
 
-The Amount of loading screens you are adding
+### If you don't want to use custom loading messages. Remove all lines referencing
+```c
+if ( m_MessageJson )
+{
+	m_MessageRest = m_MessageJson.GetRandomElement();
 
-	const int LOADING_SCREENS_COUNT = 2;
-
-If you only want your loading screen pictures to show add this line after each **super.Init();**
-
-	m_Backgrounds.Clear();
+	m_LoadingMessage.SetText( m_MessageRest.message );
+	m_LoadingMessageAuthor.SetText( "#STR_EXPANSION_LOADING_MSG_SUBMITTEDBY" + " " + m_MessageRest.submitter );
+}
+```
 
 ## Converting your image to edds
 
-Use Workbench to convert .tga files to .edds. Simply add the .tga files to the dir you wish, right click, and "Register Resource and import" 
+Use Workbench to convert .tga files to .edds. Simply add the .tga files to the dir you wish, right click, and "Register Resource and import"
