@@ -12,7 +12,7 @@ We are not going to teach you how to create a mod or convert to paa. Youtube alr
 
 - [LoadingScreens.c](#loadingscreensc)
 
-- [CustomMessages.json]#custommessagesjson)
+- [CustomMessages.json](#custommessagesjson)
 
 - [Converting your image to edds](#converting-your-image-to-edds)
 
