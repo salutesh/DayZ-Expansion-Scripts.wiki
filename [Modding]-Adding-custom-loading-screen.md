@@ -169,7 +169,7 @@ m_Backgrounds.Clear();
 const string LOADING_MESSAGES_PATH = "MyModName/data/CustomMessages.json";
 ```
 
-### If you don't want to use custom loading messages. Remove all lines referencing
+### If you don't want to use custom loading messages. Remove the follwing lines
 ```c
 if ( m_MessageJson )
 {
