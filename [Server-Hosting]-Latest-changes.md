@@ -64,4 +64,4 @@ Airdrops and Airdrops mission have been changed a lot to improve the user experi
 | Int   | InfectedCount (in Containers)                     | How many infected will spawn at this airdrop                                                                                                                                                                                 |
 | Bool  | SpawnInfectedForPlayerCalledDrops (in Containers) | If enabled, player called airdrops will also spawn zombies on the airdrop.                                                                                                                                                   |
 
-To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings)
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings) (the setting by setting explaination is still being worked on but the raw file at the end have been updated)
