@@ -1,5 +1,11 @@
 ![airdrop](https://i.imgur.com/TZpLHYq.png)
 
+# DISCLAIMER
+Since the latest Expansion update (1.5.1195 for DayZ 1.11), the airdrop system have been changed quite a lot. This tutorial is now outdated for some parts.
+
+I will write a updated version when I will have the time to work on this !
+
+
 ## Adding a airdrop
 
 First go to your server Expansion settings and open the MissionSettings.json file `\Profile (or config)\ExpansionMod\Settings`
