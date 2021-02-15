@@ -24,8 +24,6 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 # Server Settings
 
-Airdrops and Airdrops mission have been changed a lot to improve the user experience and add more options to server hosters for the configuration. We will try our best to help you on our discord if you have any questions or issues. **In theory** your old airdrop and mission config should still work.
-
 ## GeneralSettings.json
 
 **"EnablePlayerList" was previously in your GeneralSettings.json** (near the end of the file). This setting doesn't exist anymore in this file and have been moved to a seperate file.
@@ -48,6 +46,8 @@ To see the complete documentation about this file please [click on this link](ht
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PlayerListSettings)
 
 ## AirdropSettings.json
+
+Airdrops and Airdrops mission have been changed a lot to improve the user experience and add more options to server hosters for the configuration. We will try our best to help you on our discord if you have any questions or issues. **In theory** your old airdrop and mission config should still work.
 
 | Type  | Name                                              | Description                                                                                                                                                                                                                  |
 |-------|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
