@@ -32,53 +32,70 @@ Now go to `\Profile (or config)\ExpansionMod\Missions` and create a file with th
 ## Configuring a airdrop
 
 Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the following lines :
-
+```
+{
+    "Enabled": 1,
+    "Weight": 150,
+    "MissionMaxTime": 1200,
+    "MissionName": "Name_of_my_mission",
+    "Difficulty": 0,
+    "Objective": 0,
+    "Reward": "",
+    "ShowNotification": 1,
+    "Height": 750,
+    "Speed": 25,
+    "Container": "ExpansionAirdropContainer_Military",
+    "DropLocation": {
+        "x": 5043,
+        "Z": 2505,
+        "Name": "Name to display",
+        "Radius": 100
+    },
+    "Loot": [
     {
-        "Enabled": 1,
-        "Weight": 150,
-        "MissionMaxTime": 1200,
-        "MissionName": "Name_of_my_mission",
-        "Difficulty": 0,
-        "Objective": 0,
-        "Reward": "",
-        "ShowNotification": 1,
-        "Height": 750,
-        "Speed": 25,
-        "Container": "ExpansionAirdropContainer_Military",
-        "DropLocation": {
-            "x": 5043,
-            "Z": 2505,
-            "Name": "Name to display",
-            "Radius": 100
-        },
-        "Loot": [
-        {
-            "Name": "AK74",
-            "Attachments": [
-                "KobraOptic",
-                "AK_WoodHndgrd",
-                "AK74_WoodBttstck"
-            ],
-            "Chance": 0.30
-        },
-        {
-            "Name": "Bear_Pink",
-            "Attachments": [],
-            "Chance": 0.70
-        }
-
+        "Name": "AK74",
+        "Variants": [],
+        "Attachments": [
+            "KobraOptic",
+            "AK_WoodHndgrd",
+            "AK74_WoodBttstck"
         ],
-        "Infected": [
-            "ZmbM_HermitSkinny_Base",
-            "ZmbM_HermitSkinny_Beige",
-            "ZmbM_HermitSkinny_Black",
-            "ZmbM_HermitSkinny_Green",
-            "ZmbM_HermitSkinny_Red"
+        "Chance": 0.30
+    },
+    {
+        "Name": "MedicalScrubsHat_Blue",
+        "Variants": [
+            {
+                "Chance": 0.33333,
+                "Name": "MedicalScrubsHat_White"
+            },
+            {
+                "Chance": 0.33333,
+                "Name": "MedicalScrubsHat_Green"
+            }
         ],
-        "ItemCount": 5,
-        "InfectedCount": 10
+        "Attachments": [],
+        "Chance": 0.24
+    },
+    {
+        "Name": "Bear_Pink",
+        "Variants": [],
+        "Attachments": [],
+        "Chance": 0.70
     }
 
+    ],
+    "Infected": [
+        "ZmbM_HermitSkinny_Base",
+        "ZmbM_HermitSkinny_Beige",
+        "ZmbM_HermitSkinny_Black",
+        "ZmbM_HermitSkinny_Green",
+        "ZmbM_HermitSkinny_Red"
+    ],
+    "ItemCount": 5,
+    "InfectedCount": 10
+}
+```
 ### "Weight"
 How important is this airdrop, the bigger the number is, the more likely it will be picked. If you want this airdrop to be rare take a smaller number compared to the other airdrops !
 
