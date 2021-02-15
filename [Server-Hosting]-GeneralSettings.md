@@ -102,11 +102,6 @@ Bool.
 ### "PlayerTagViewRange"
 Integrer. The distance requiried to see the player tag. The value is in meters, in other words 5 is 5 meters.
 
-### "EnablePlayerList"
-Bool.
-- 0 = This feature will be turned off.
-- 1 = Allow players to see a player list of the online players.
-
 ### "EnableAutoRun"
 Bool.
 - 0 = This feature will be turned off.
