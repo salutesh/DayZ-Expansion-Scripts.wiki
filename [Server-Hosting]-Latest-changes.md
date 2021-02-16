@@ -1,4 +1,3 @@
-### _**This update is currently only on Expansion Experimental**_
 ### Please think to update your server settings after each updates !
 
 # Update 1.5.1195
