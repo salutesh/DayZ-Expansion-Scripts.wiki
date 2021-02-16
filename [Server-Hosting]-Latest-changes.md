@@ -1,4 +1,3 @@
-### _**This update is not out. This page is only for preparation !**_
 ### Please think to update your server settings after each updates !
 
 # Update 1.5.1195
@@ -28,8 +27,8 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 **"EnablePlayerList" was previously in your GeneralSettings.json** (near the end of the file). This setting doesn't exist anymore in this file and have been moved to a seperate file.
 
-| Type | Name             | Description                                                                   |
-|------|------------------|-------------------------------------------------------------------------------|
+| Type | Namen| Descriptionn|
+|--|--|--|
 | Bool | EnablePlayerList | Have been removed from this file and moved to PlayerListSettings.json instead |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
@@ -49,9 +48,9 @@ To see the complete documentation about this file please [click on this link](ht
 
 Airdrops and Airdrops mission have been changed a lot to improve the user experience and add more options to server hosters for the configuration. We will try our best to help you on our discord if you have any questions or issues. **In theory** your old airdrop and mission config should still work.
 
-| Type  | Name                                              | Description                                                                                                                                                                                                                  |
-|-------|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bool  | HeightIsRelativeToGroundLevel                     | The plane will try to keep the same altitude based on the terrain elevation                                                                                                                                                  |
+| Type | Name | Description |
+|--|--|--|
+| Bool  | HeightIsRelativeToGroundLevel                     | The plane will try to keep the same altitude based on the terrain elevation |
 | Float | FollowTerrainFraction                             | How accurate the plane will follow the terrain elevation. 0 = won't follow the terrain / 1 = will follow at a pixel perfect precision the terrain (looks wierd) / 0.5 = smooth                                               |
 | Float | InfectedSpawnRadius                               | How far the Infecteds will spawn from the airdrop (in meters)                                                                                                                                                                |
 | Float | InfectedSpawnInterval                             | How long until the next Infected will spawn (in  milliseconds). This will prevent the server to spawn all the zombies at once if not set to 0.                                                                               |
