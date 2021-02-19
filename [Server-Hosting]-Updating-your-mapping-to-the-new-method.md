@@ -2,7 +2,7 @@
 
 ## Converting to the new format
 
-You will need the software [Visual Studio Code](https://code.visualstudio.com/)
+You will need the software [Visual Studio Code](https://code.visualstudio.com/) (also possible with Notepad++)
 
 Once downloaded, create a empty file and paste all your SpawnObject lines inside it.
 
