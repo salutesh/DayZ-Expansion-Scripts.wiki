@@ -34,6 +34,8 @@ The UID is the unique identity of a marker, this mean it need a unique ID to be 
 
 #### m_Visibility
 
+**We recommend you to keep it to 6** since his behavior is affected by the other settings and might not do what you really expect from this setting.
+
 - 0 = Not visible.
 - 2 = Visible on the World (If "m_Is3D" is set to 1, you should probably put "m_Visibility" to 2).
 - 4 = Visible on the Map only.
