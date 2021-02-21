@@ -4,9 +4,6 @@
 ```
 GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER, PLAYER_IDENTITY);
 ```
-```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER);
-```
 
 ### ICON_HERE
 The icon need to be in a **edds** or **paa** format. Expansion provide by default 165 icons you can use.
