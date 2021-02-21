@@ -4,6 +4,9 @@
 ```
 GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER, PLAYER_IDENTITY);
 ```
+```
+GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER);
+```
 
 ### ICON_HERE
 The icon need to be in a **edds** or **paa** format. Expansion provide by default 165 icons you can use.
@@ -208,4 +211,9 @@ GetGame().SelectPlayer( NULL, player );
 and send a notification to yourself in your code with
 ```
 GetNotificationSystem().CreateNotification( new StringLocaliser( "HELLO WORLD" ), new StringLocaliser( "Let's go to another quest !" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5, player.GetIdentity() );
+```
+
+If you want to send a global notification to everyone you can also do
+```
+GetNotificationSystem().CreateNotification( new StringLocaliser( "HELLO WORLD" ), new StringLocaliser( "Let's go to another quest !" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5 );
 ```
