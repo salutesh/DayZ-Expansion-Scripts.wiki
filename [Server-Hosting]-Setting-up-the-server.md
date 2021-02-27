@@ -95,9 +95,9 @@ If you can't find any errors in the logs try the following :
 
 Please note: Some users thought their server was frozen while in fact it was the "!!! String CORRUPTED - FIX OnStoreLoad() !!!" issue.
 
-##### Server not powerfull enough
+##### Server not powerful enough
 
-Some server providers are not powerfull enough to run the **expansion custom mapping** and **building interiors**. You can disable this two features in your `server profile (in your "server profile" aka "config" aka "sc") => expansionmod => settings => GeneralSettings.json` and change this two settings from 1 to 0 if it's enabled.
+Some server providers are not powerful enough to run the **expansion custom mapping** and **building interiors**. You can disable this two features in your `server profile (in your "server profile" aka "config" aka "sc") => expansionmod => settings => GeneralSettings.json` and change this two settings from 1 to 0 if it's enabled.
 
 ##### ExpansionMod, Missions folder empty
 
