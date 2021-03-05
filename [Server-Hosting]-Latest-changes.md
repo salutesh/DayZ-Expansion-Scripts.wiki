@@ -29,7 +29,7 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 You need to remove this setting
 
-| Type | Namen| Descriptionn|
+| Type | Namen| Description|
 |--|--|--|
 | Bool | EnablePlayerList | Have been removed from this file and moved to PlayerListSettings.json instead |
 
