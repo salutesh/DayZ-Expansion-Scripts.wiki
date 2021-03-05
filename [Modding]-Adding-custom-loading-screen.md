@@ -1,6 +1,6 @@
-[![ExpansionSample-LoadingScreen](https://steamuserimages-a.akamaihd.net/ugc/1284039142817792009/810FC4F940938729C815A2051A12CE3CAD65AB53/)](https://github.com/LieutenantMaster/DayZ-Expansion-LoadingScreen-Sample/)
+[![ExpansionSample-LoadingScreen](https://media.discordapp.net/attachments/718183000969576540/817487620060872704/unknown.png?width=991&height=556)](https://github.com/LieutenantMaster/DayZ-Expansion-LoadingScreen-Sample/)
 
-Click on the picture to be redirected on our sample flag textures mod.
+**Click on the picture above to be redirected on our sample Loading Screen mod.**
 
 # DISCLAIMER !
 
@@ -10,10 +10,9 @@ We are not going to teach you how to create a mod or convert to paa. Youtube alr
 
 - [Config.cpp](#configcpp)
 
-- [LoadingScreens.c](#loadingscreensc)
-
-- [CustomMessages.json](#custommessagesjson)
-
+- [CustomLoadingScreen.c](#CustomLoadingScreenc)
+- [LoadingImages.json](#LoadingImages)
+- [LoadingMessages.json](#LoadingMessages)
 - [Converting your image to edds](#converting-your-image-to-edds)
 
 You will need to setup a mod with the usual **config.cpp** for a basic mod. All the files we will create will need to add new flags.
@@ -71,83 +70,72 @@ class CfgMods
     };
 };
 ```
-## LoadingScreens.c
-```c
-const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
-const int LOADING_SCREENS_COUNT = 3; //! The amount of pictures for the loading screen starting from 1
+## CustomLoadingScreen.c
 
-//! Remove this code if you want to use the expansion loading messages and not your own messages
-const string LOADING_MESSAGES_PATH = "MyModName/data/CustomMessages.json";
- 
-modded class LoadingScreen 
-{
-	//! Remove this code if you want to use the expansion loading messages and not your own messages
-	protected autoptr array< ref ExpansionLoadingScreenMessageData > m_MessageJson;
+### LOADING_SCREENS_PATH
+The path of the LoadingImages.json
 
-	void LoadingScreen(DayZGame game)
-	{
-		//! Remove this code if you want to use the expansion loading messages and not your own messages
-		JsonFileLoader< ref array< ref ExpansionLoadingScreenMessageData > >.JsonLoadFile( LOADING_MESSAGES_PATH, m_MessageJson );
-	};
+### LOADING_SCREEN_LOGO
+The path of your custom edds logo
 
-	override void Show()
-	{
-		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
-		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-		}
+### LOADING_MESSAGES_PATH
+The path of the LoadingMessages.json
 
-		//! Remove this code if you want to use the expansion loading messages and not your own messages
-		if ( m_MessageJson )
-		{
-			m_MessageRest = m_MessageJson.GetRandomElement();
+### UseCustomLoadingPictures
+If enabled (true), the mod will use your own loading images instead of the images from expansion.
 
-			m_LoadingMessage.SetText( m_MessageRest.message );
-			m_LoadingMessageAuthor.SetText( "#STR_EXPANSION_LOADING_MSG_SUBMITTEDBY" + " " + m_MessageRest.submitter );
-		}
-		//! Remove this code if you want to use the expansion loading messages and not your own messages
-		
-		super.Show();
-	};
-};
- 
-modded class LoginQueueBase 
-{
-	void LoginQueueBase()
-	{
-		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
-		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-		}
-	};
-};
- 
-modded class LoginTimeBase 
-{
-	void LoginTimeBase()
-	{
-		m_Backgrounds.Clear(); //! Remove me if you also want to see the expansion loading screens
-		for (int i = 1; i <= LOADING_SCREENS_COUNT; i++) {
-			m_Backgrounds.Insert(new ExpansionLoadingScreenBackground(LOADING_SCREENS_PATH + i + ".edds"));
-		}
-	};
-};
+### UseCustomLoadingMessages
+If enabled (true), the mod will use your own loading messages instead of the messagesfrom expansion.
+
+### UseCustomLogo
+If enabled (true), the mod will use your own logo instead of the logo from expansion.
+
+### UseCustomLoadingBarColor
+If enabled (true), the mod will use your own colors for the loading bar instead of the default red from expansion.
+
+### CustomLoadingBarColor
+The color of the loading bar.
+- A = Alpha (opacity)
+- R = Red
+- G = Green
+- B = Blue
+
+## LoadingImages.json
+```json
+[
+    {
+        "MapName": "default",
+        "Path":
+        [
+            "Path/To/My/Image.edds",
+            "Path/To/My/Second_Image.edds",
+            "Path/To/My/LastImageSoThereIsNoCommaAtTheEnd.edds"
+        ]
+    }
+]
+```
+If you want to load a set of pictures based on a map here is a example:
+```json
+[
+    {
+        "MapName": "chernarusplus",
+        "Path":
+        [
+            "Path/To/My/Image.edds",
+            "Path/To/My/LastImageSoThereIsNoCommaAtTheEnd.edds"
+        ]
+    },
+    {
+        "MapName": "enoch",
+        "Path":
+        [
+            "Path/To/My/LastImageSoThereIsNoCommaAtTheEnd.edds"
+        ]
+    }
+]
 ```
 
-### Change this to the path of your edds files + file names sans the number. Loading Screens must be named "CustomLoading1.edds", "CustomLoading2.edds", etc 
-```c
-const string LOADING_SCREENS_PATH = "MyModName/data/CustomLoading";
-```
-### The Amount of loading screens you are adding
-```c
-const int LOADING_SCREENS_COUNT = 2;
-```
-### If you want to use your own loading screen images and the images from expansion. Remove all lines referencing
-```c
-m_Backgrounds.Clear();
-```
-
-## CustomMessages.json
+## LoadingMessages.json
 ```json
 [
     {
@@ -155,29 +143,10 @@ m_Backgrounds.Clear();
         "submitter": "Player One"
     },
     {
-        "message": "My Second AWESOME message",
-        "submitter": "StarKiller"
-    },
-    {
-        "message": "Okey this time I will nail it !",
-        "submitter": "This guy"
+        "message": "My Message",
+        "submitter": "My Name !"
     }
 ]
-```
-### Change this to the path of your json file.
-```c
-const string LOADING_MESSAGES_PATH = "MyModName/data/CustomMessages.json";
-```
-
-### If you don't want to use custom loading messages. Remove the follwing lines
-```c
-if ( m_MessageJson )
-{
-	m_MessageRest = m_MessageJson.GetRandomElement();
-
-	m_LoadingMessage.SetText( m_MessageRest.message );
-	m_LoadingMessageAuthor.SetText( "#STR_EXPANSION_LOADING_MSG_SUBMITTEDBY" + " " + m_MessageRest.submitter );
-}
 ```
 
 ## Converting your image to edds
