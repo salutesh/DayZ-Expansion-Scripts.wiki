@@ -15,11 +15,11 @@ We are not going to teach you how to create a mod or convert to paa. Youtube alr
 - [LoadingMessages.json](#LoadingMessages)
 - [Converting your image to edds](#converting-your-image-to-edds)
 
-You will need to setup a mod with the usual **config.cpp** for a basic mod. All the files we will create will need to add new flags.
+You will need to setup a mod with the usual **config.cpp** for a basic mod.
 
 The hierarchy of the mod we have provided looks like this.
 
-![Hierachy mod](https://i.imgur.com/zMt9kAX.png)
+![Hierachy mod](https://i.imgur.com/mBY3lpi.png)
 
 ## Config.cpp
 ```cpp
