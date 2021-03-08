@@ -136,3 +136,101 @@ For help adding markers see the documentation here: https://github.com/salutesh/
     ExpansionMerlinFrontWheel
     ExpansionMerlinBackWheel
     ExpansionMerlinBackWheel
+
+
+Thanks to the user T4nk for this config as well !
+```
+<Category> Expansion Optics
+ExpansionDeltapointOptic, *, 500, 250
+ExpansionEXPS3HoloOptic, *, 750, 325
+ExpansionHAMROptic, *, 1000, 500
+ExpansionReflexMRSOptic, *, 750, 325
+Expansion_M1A_RailAtt, *, 300, 150
+
+<Category> Expansion Weapons
+ExpansionRPG7, *, 100000, 10000
+ExpansionLAW, *, 100000, 10000
+Expansion_M79, *, 100000, 10000
+ExpansionFlaregun, *, 1000, 500
+Expansion_M9, *, 900, 450
+Expansion_G36, *, 1000, 500
+Expansion_MPX, *, 1000, 500
+Expansion_MP7, *, 1000, 500
+Expansion_Kedr, *, 1000, 500
+Expansion_M16, *, 1000, 500
+Expansion_M1A, *, 1000, 500
+Expansion_DT11, *, 1000, 500
+Expansion_BenelliM4, *, 1000, 500
+Expansion_AWM, *, 1000, 500
+
+
+<Category> Expansion Ammo
+AmmoBox_Expansion_46x30_25rnd, *, 500, 250
+AmmoBox_Expansion_338_15rnd, *, 500, 250
+ExpansionAmmoRPG, *, 1000, 500
+ExpansionAmmoLAW, *, 1000, 500
+ExpansionAmmoFlare, *, 500, 250
+ExpansionAmmoFlareLight, *, 500, 250
+Ammo_Expansion_M203_Smoke_White, *, 500, 250
+Ammo_Expansion_M203_Smoke_Red, *, 500, 250
+Ammo_Expansion_M203_Smoke_Green, *, 500, 250
+Ammo_Expansion_M203_Smoke_Yellow, *, 500, 250
+Ammo_Expansion_M203_Smoke_Purple, *, 500, 250
+Ammo_Expansion_M203_Smoke_Teargas, *, 500, 250
+Ammo_Expansion_M203_Sticky_Smoke_White, *, 800, 400
+Ammo_Expansion_M203_Sticky_Smoke_Red, *, 800, 400
+Ammo_Expansion_M203_Sticky_Smoke_Green, *, 800, 400
+Ammo_Expansion_M203_Sticky_Smoke_Yellow, *, 800, 400
+Ammo_Expansion_M203_Sticky_Smoke_Purple, *, 800, 400
+Ammo_Expansion_M203_Sticky_Smoke_Teargas, *, 900, 450
+Ammo_Expansion_M203_HE, *, 1000, 500
+Ammo_Expansion_46x30, *, 100, 50
+Ammo_Expansion_338, *, 100, 50
+
+<Category> Expansion Mags
+Mag_Expansion_M14_20Rnd, *, 500, 250
+Mag_Expansion_M14_10Rnd, *, 500, 250
+Mag_Expansion_M9_15Rnd, *, 500, 250
+Mag_Expansion_MPX_50Rnd, *, 500, 250
+Mag_Expansion_G36_30Rnd, *, 500, 250
+Mag_Expansion_Kedr_20Rnd, *, 500, 250
+Mag_Expansion_MP7_40Rnd, *, 500, 250
+Mag_Expansion_AWM_5Rnd, *, 500, 250
+
+
+<Category> Expansion Food
+ExpansionMilkBottle, *, 100, 50
+ExpansionBread1, *, 100, 50
+ExpansionBread2, *, 100, 50
+ExpansionBread3, *, 100, 50
+ExpansionCheese1, *, 100, 50
+ExpansionCheese2, *, 100, 50
+ExpansionCheese3, *, 100, 50
+ExpansionCheese4, *, 100, 50
+
+
+<Category> Expansion Building
+ExpansionFloorKit, *, 500, 250
+ExpansionWoodPillarKit, *, 500, 250
+ExpansionRampKit, *, 500, 250
+ExpansionStairKit, *, 500, 250
+ExpansionWallKit, *, 500, 250
+ExpansionCamoBoxKit, *, 500, 250
+ExpansionBarrierGateKit, *, 500, 250
+ExpansionCamoTentKit, *, 500, 250
+ExpansionSafeLarge, *, 500, 250
+ExpansionSafeMini, *, 500, 250
+ExpansionSafeMedium, *, 500, 250
+ExpansionGunrack, *, 500, 250
+ExpansionHelipadKit, *, 500, 250
+ExpansionBarbedWireKit, *, 500, 250
+ExpansionHescoKit, *, 500, 250
+ExpansionCodeLock, *, 500, 250
+ExpansionBarbedWireKit, *, 500, 250
+ExpansionHescoKit, *, 500, 250
+ExpansionBarrierGateKit, *, 500, 250
+ExpansionCamoBoxKit, *, 500, 250
+ExpansionATent, *, 500, 250
+ExpansionHelipadKit, *, 500, 250
+ExpansionWoodPillarKit, *, 500, 250
+```
