@@ -82,6 +82,17 @@ Bool.
 - 0 = Helicopters won't explode.
 - 1 = Helicopters can explode.
 
+### "DisableVehicleDamage"
+Bool.
+- 0 = The Vehicles can take damage from anything.
+- 1 = The vehicles can't take damage from impact and won't knock out the crew (not bullet proof)
+
+### "VehicleCrewDamageMultiplier"
+Float. Damage multiplier for the crew. How fast they will blackout or die. 1 is default and 0 is no damage
+
+### "VehicleSpeedDamageMultiplier"
+Float. Damage multiplier for the speed of the car. Above 0 is weaker and below 0 is stronger.
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/VehicleSettings.json
