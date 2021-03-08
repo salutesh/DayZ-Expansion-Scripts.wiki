@@ -1,4 +1,4 @@
-Last updated the 19th of September 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 08th of March 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -6,6 +6,9 @@ Last updated the 19th of September 2020 - [Return to the summary](https://github
 Bool.
 - 0 = All the missions will be disabled.
 - 1 = It will enable missions, currently only airdrop missions are available but more are planned in the futur.
+
+### "InitialMissionStartDelay"
+Integrer. After a server restart, how long the mission need to wait to start. This number is in milliseconds.
 
 ### "TimeBetweenMissions"
 Integrer. Time in milliseconds before a new mission start
