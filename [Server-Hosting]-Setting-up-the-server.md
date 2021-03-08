@@ -8,19 +8,23 @@
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
 - [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
 
-Download and install the mods listed above where your server is installed (as shown on the first picture). If you do not know how to get the mods follow the step 1 to 5 but don't go inside the Missions folder ! [Click me to see the tutorial page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-offline-mode#getting-the-mission)
+**Download and install the mods listed above** where your server is installed (as shown in the first picture).
 
-Inside each mods you should find a "key" folder with a bikey for each mods. Copy all this keys and paste them inside your keys folder (visible on the picture)
+Inside each mods you should find a "key" folder with a bikey for each mods (if the key already exist this is fine). Copy all this keys and paste them inside your keys folder (Also in your root directoy of your server)
+
+**If you do not know where to get the mods**. Open your dayz launcher, right click on the desired mod, and choose "Open folder". A pop up will ask you if you know what you are doing, say yes and now windows explorer should open. You should see all the downloaded mods you have on your computer. All you have to do is to copy paste the mods you want in your server root directory as you can see with the first picture down below :)
 
 ![Server root](https://i.imgur.com/OEaEuf8.png)
 
-Make sure to launch the 4 mods with this command line if you don't use a panel : 
+Now you need to add the mods to your mod list. You maybe have a panel to load a mod in your server. But if this is not the case, you will probably need to edit a command line. Something similar to this:
 
 `-mod=@CF;@Community-Online-Tools;@DayZ-Expansion-Core;@DayZ-Expansion;@DayZ-Expansion-Vehicles;@DayZ-Expansion-Licensed`
 
+Make sure they all have the same name in this command line than in your server directory root. If a mod folder is named Community-Online-Tools, the command line will need to have the same name.
+
 ### start.bat
 
-If you are creating a local server (on your computer or on a local machine without omega manager for example) and don't know how or where to add this lines do the following.
+**If you are creating a local server** (on your computer or on a local machine without omega manager for example) and don't know how or where to add this lines do the following.
 
 Create a txt file and paste inside the file this config lines :
 
@@ -37,9 +41,9 @@ Make sure your bat file is inside your server folder as shown with the picture a
 
 ## Mission files
 
-Download the lastest missions at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases) and extract the content of the zip file.
+Download the latest missions at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases) and extract the content of the zip file (click on _source code_ to download the package).
 
-Take the mission files **withtout COM in their name**.
+Take the mission files **withtout COM in their name**. COM is for offline mode and is not for servers.
 
 ![](https://i.imgur.com/yVtrGnb.png)
 
@@ -47,7 +51,7 @@ Copy and paste them inside your mpmission folder of your server. You should have
 
 ![](https://i.imgur.com/4mLI7NV.png)
 
-Now go back to the dayz server root directory and open your "**serverDZ.cfg**" config file (if you are on a web provider, make sure you can add custom mission or that you have expert mode enabled).
+Now go back to the dayz server root directory and open your "**serverDZ.cfg**" config file (if you are on a web provider, make sure you can add custom mission or that you have expert mode enabled). You also maybe have a panel to change your selected mission, this should also work.
 
 Inside this file, look for the template and change it to match this screenshot. You can choose to use the non Gloom mission if you want to. Gloom allow for better lighting visuals, this is the only difference !
 
@@ -57,7 +61,15 @@ Inside this file, look for the template and change it to match this screenshot. 
 
 After starting your server with the DayZ Expansion mod for the first time, the server will generate the ExpansionMod folder in your profile folder (sometimes also named "sc" or "config"), in this folder, all the DayZ Expansion related settings will be stored. If you want to toggle any part of DayZ Expansion go into the settings folder and open the file you want to modify. If you want to learn more about the server settings click [here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings).
 
-![](https://i.imgur.com/4uEMoWi.png)
+You can also tweak this settings ingame with the admin tools if configured correctly.
+
+## How to find what is wrong ?
+
+**In your server root directory** you should have a folder with at least one of this names (**sc, profile, server profile, instance_xxxx, profile, config**). This folder should have some folders with the name of some of the mods you are using (trader, expansionmod, communityonlinetool, vpp, dayzeditor, permissionframework, and many other mods) but also many files with time and dates in their names.
+
+First, **look for a crash log**. It should be a text file with the name crash_timedate.log open this file and try to see if this error is already documented down below !
+
+If you don't see any crash logs, look for "dayzserver_timedate_timedate.rpt" (not mdmp). Open it, if this file is really small (only a couple of lines). It might be a issue with your mod loading list. Probably a typo !
 
 ## Troubleshooting
 #### Bad type 'StringLocaliser'
@@ -65,6 +77,10 @@ After starting your server with the DayZ Expansion mod for the first time, the s
 ![](https://i.imgur.com/uFUrx8h.png)
 
 Make sure you have the correct mods and up to date ! (in this case, it can't find CF)
+
+#### Function 'Exec_CreateNotification' is marked as override
+
+You are missing CF. The server is not detecting the mod, probably a typo somewhere !
 
 #### Can't compile mission init script!
 
