@@ -41,9 +41,7 @@ Bool.
 - 1 = Allow players to lock pick vehicles.
 
 ### "PickLockTools"
-Bool.
-- 0 = 
-- 1 = 
+Array. A list of classnames (items) allowed to lockpick cars.
 
 ### "PickLockChancePercent"
 Integrer. The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**)
