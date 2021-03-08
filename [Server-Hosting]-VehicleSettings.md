@@ -1,8 +1,8 @@
-Last updated the 19th of November 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 03th of March 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
-### "VehicleSync" - **CURRENTLY DOESNT WORK**
+### "VehicleSync" - Working in progress. KEEP AT this setting to 1
 Integrer.
 - 0 = Vehicles will be simulated by the Server and only the server.
 - 1 = Vehicles will be simulated by the Server prediciting player actions. To make it easy to understand, it's Client and server sync. 
@@ -11,7 +11,8 @@ Integrer.
 ### "VehicleRequireKeyToStart"
 Bool.
 - 0 = Even if your car is paired to a key, you don't need to have the key in the vehicle inventory or on yourself.
-- 1 = You will need a car key paired to the vehicle to start the engine.
+- 1 = You will need a car key paired to the vehicle in your inventory or in the inventory of the vehicle to start the engine.
+- 2 = You need to have the key in your hands to start the engine.
 
 ### "VehicleRequireAllDoors"
 Bool.
@@ -23,10 +24,40 @@ Bool.
 - 0 = Players will need to unlock the vehicle to access the inventory.
 - 1 = Allow players to access the inventory of the vehicle even if this vehicle is locked.
 
-### "VehicleLockedAllowInventoryAccessWithoutDoors"
+### "MasterKeyPairingMode"
+Integrer.
+- -1 = infinite master pairing uses
+- 0 = disabled. You can pair any keys to your already paired car.
+- 1 = limited uses before becoming a normal car key (MasterKeyUses)
+- 2 = renewable with a electronicalrepairkit or a keygrinder (will also use MasterKeyUses)
+- 3 = renewable with a keygrinder (will also use MasterKeyUses). Currently only configured for MuchCarKeys, a futur update will also add a Expansion Grinder.
+
+### "MasterKeyUses"
+Integrer. Amount of times the masterkey can pair unpaired keys.
+
+### "CanPickLock"
 Bool.
-- 0 = Even if some doors are missing, players won't be able to access the inventory of this locked vehicle.
-- 1 = Allow players to access inventory of the vehicle only if this vehicle is missing one or multiple doors.
+- 0 = You can't lock pick vehicles.
+- 1 = Allow players to lock pick vehicles.
+
+### "PickLockTools"
+Bool.
+- 0 = 
+- 1 = 
+
+### "PickLockChancePercent"
+Integrer. The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**)
+
+### "PickLockTimeSeconds"
+Integrer. How many seconds it will take to do the lock pick action
+
+### "PickLockToolDamagePercent"
+Integrer. How much damage the tool will take when completing the action. In percentage (**from 0 to 100**).
+
+### "VehicleLockedAllowInventoryAccess"
+Bool.
+- 0 = Players will need to unlock the vehicle to access the inventory.
+- 1 = Allow players to access the inventory of the vehicle even if this vehicle is locked.
 
 ### "EnableWindAerodynamics"
 Bool.
