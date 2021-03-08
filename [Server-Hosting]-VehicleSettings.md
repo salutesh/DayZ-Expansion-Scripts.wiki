@@ -2,7 +2,7 @@ Last updated the 08th of March 2021 - [Return to the summary](https://github.com
 
 ***
 
-### "VehicleSync" - Working in progress. KEEP AT this setting to 1
+### "VehicleSync" - Working in progress. Keep this setting to 1
 Integrer.
 - 0 = Vehicles will be simulated by the Server and only the server.
 - 1 = Vehicles will be simulated by the Server prediciting player actions. To make it easy to understand, it's Client and server sync. 
