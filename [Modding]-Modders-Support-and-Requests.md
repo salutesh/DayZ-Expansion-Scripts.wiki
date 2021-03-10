@@ -49,6 +49,7 @@ If **you are the author** of this map, [please open a issue](https://github.com/
   - Configured Spawn Selection (based on the author vision)
   - Configured Missions (airdrops)
   - Configured Spawn Gear/Outfits (if needed)
+  - Custom Loading Screen
   - Support for any futur map based content (traders, hordes, custom mapping)
 
 ####  Maps we are officialy supporting
