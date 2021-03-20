@@ -43,7 +43,7 @@ Make sure your bat file is inside your server folder as shown with the picture a
 
 Download the latest missions at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases) and extract the content of the zip file (click on _source code_ to download the package).
 
-Take the mission files **withtout COM in their name**. COM is for offline mode and is not for servers.
+Take the mission files **without COM in their name**. COM is for offline mode and is not for servers.
 
 ![](https://i.imgur.com/yVtrGnb.png)
 
