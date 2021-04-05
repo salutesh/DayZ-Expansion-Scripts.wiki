@@ -1,4 +1,4 @@
-Last updated the 24th of November 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 05th of April 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -36,6 +36,80 @@ Float. It is a damage multiplier for all explosion type damages to Expansion bas
 
 ### "SafeProjectileDamageMultiplier"
 Float. It is a damage multiplier for all bullet type damages to Expansion base parts. For example with the default value of 2, a bullet that does 65 damage will do 65 * 2 damage to the safe, so 130. **Less than 1 values work here as well, so 0x will disable damage** to base parts, and .5x will halve them. Note, safes currently have 20,000 15,000 and 10,000 HP.
+
+### "SafeRaidTools"
+Array. List of tools allowed for raiding safes
+
+        "LockRaidTools": [
+            "classname01_withaCommaAtTheEnd",
+            "classname02_withoutCommaAtTheEndBecauseItsTheLastOne"
+        ],
+
+### "SafeRaidToolTimeSeconds"
+Integrer. Time needed to raid safe with tool
+
+### "SafeRaidToolCycles"
+Integrer. Number of cycles needed to raid safe
+
+### "SafeRaidToolDamagePercent"
+Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
+
+### "BarbedWireRaidTools"
+Array. List of tools allowed for raiding barbed wire
+
+        "LockRaidTools": [
+            "classname01_withaCommaAtTheEnd",
+            "classname02_withoutCommaAtTheEndBecauseItsTheLastOne"
+        ],
+
+### "BarbedWireRaidToolTimeSeconds"
+Integrer. Time needed to raid barbed wire with tool
+
+### "BarbedWireRaidToolCycles"
+Integrer. Number of cycles needed to raid barbed wire
+
+### "BarbedWireRaidToolDamagePercent"
+Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
+
+### "CanRaidLocksOnWalls"
+Integrer.
+- 0 = You can't raid codelocks on tents
+- 1 = Make locks (both vanilla and Expansion) raidable on walls doors and gates
+- 2 = Make locks (both vanilla and Expansion) raidable on wall doors
+- 3 = Make locks (both vanilla and Expansion) raidable on wall gates
+
+### "CanRaidLocksOnFences"
+Bool.
+- 0 = You can't raid codelocks on tents
+- 1 = Make locks (both vanilla and Expansion) raidable on fences
+
+### "CanRaidLocksOnTents"
+Bool.
+- 0 = You can't raid codelocks on tents
+- 1 = Make locks (both vanilla and Expansion) raidable on tents
+
+### "LockRaidTools"
+Array. List of tools allowed for raiding locks
+
+        "LockRaidTools": [
+            "classname01_withaCommaAtTheEnd",
+            "classname02_withoutCommaAtTheEndBecauseItsTheLastOne"
+        ],
+
+### "LockOnWallRaidToolTimeSeconds"
+Integrer. Time needed to raid lock on wall with tool
+
+### "LockOnFenceRaidToolTimeSeconds"
+Integrer. Time needed to raid lock on fence with tool
+
+### "LockOnTentRaidToolTimeSeconds"
+Integrer. Time needed to raid lock on tent with tool
+
+### "LockRaidToolCycles"
+Integrer. Number of cycles needed to raid lock
+
+### "LockRaidToolDamagePercent"
+Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
 
 ### "BaseBuildingRaidMode"
 Integrer.
