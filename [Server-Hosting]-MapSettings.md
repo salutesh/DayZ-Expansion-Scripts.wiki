@@ -1,4 +1,4 @@
-Last updated the 19th of November 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 05th of April 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -27,6 +27,11 @@ Bool.
 Bool.
 - 0 = The player don't need a Pen to create markers on the map.
 - 1 = The player need a Pen in his inventory to create markers on the map.
+
+### "NeedGPSItemForCreateMarker"
+Bool.
+- 0 = The player don't need a GPS to create markers on the map.
+- 1 = The player need a GPS in his inventory to create markers on the map.
 
 ### "CanCreateMarker"
 Bool.
