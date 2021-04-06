@@ -80,7 +80,7 @@ Integrer.
 
 ### "CanRaidLocksOnFences"
 Bool.
-- 0 = You can't raid codelocks on tents
+- 0 = You can't raid codelocks on fences
 - 1 = Make locks (both vanilla and Expansion) raidable on fences
 
 ### "CanRaidLocksOnTents"
