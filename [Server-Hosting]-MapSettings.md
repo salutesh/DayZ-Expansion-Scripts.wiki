@@ -1,4 +1,4 @@
-Last updated the 05th of April 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 20th of April 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -47,6 +47,11 @@ Bool. Require "CanCreateMarker" to be enabled (set to 1)
 Bool.
 - 0 = The player will have to open a physical item map to see the map.
 - 1 = The player can open the map with a keybind instead of interacting with the physical map ("Open map" action).
+
+### "ShowDistanceOnPersonalMarkers"
+Bool.
+- 0 = The personal markers won't show their distance from the player.
+- 1 = The distance will be displayed under every personal 3d markers.
 
 ### "EnableHUDGPS"
 Bool. 
