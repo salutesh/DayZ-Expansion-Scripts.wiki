@@ -10,21 +10,21 @@ Bool.
 - 1 = Enables the Marke module and its systems.
 
 ### "LandSpawnPositions"
-Array<vector>.
+Array<vector>.  
 Spawn positions for land vehicle spawn zones on land vehicle traders.
 Need to one or more vectors.
 
 ### "AirSpawnPositions"
-Array<vector>.
+Array<vector>.  
 Spawn positions for aircraft vehicle spawn zones on aricraft vehicle traders.
 
 ### "WaterSpawnPositions"
-Array<vector>.
+Array<vector>.  
 Spawn positions for water vehicle spawn zones on water vehicle traders.
 Make sure the spawn positions are set so that the water vehicles can spawn on the water surface.
 
 ### "NetworkCategories"
-Array<ref ExpansionMarketNetworkCategory>
+Array<ref ExpansionMarketNetworkCategory>  
 This array contains all the market categories with there id.
 Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie.
 More information regarding to that can be found [ADD LINK HERE].
