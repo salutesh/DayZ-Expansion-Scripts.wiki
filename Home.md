@@ -6,7 +6,7 @@ DayZ Expansion is a mod that brings a lot of new features and content into DayZ 
 
 The mod consists of many features and modules, almost everything in this mod can be fine-tuned and changed, enabled, or disabled by you or on the server you play on to make it feel exactly how you want it to.
 
-If you experience any bugs or problems, please join our Discord and report them to us!
+If you experience any bugs or problems, please join our [Discord](https://discord.gg/jvqw5yS) and report them to us!
 
 ![table of contents](https://i.imgur.com/I0CimIG.png)
 
