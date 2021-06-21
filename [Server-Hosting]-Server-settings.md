@@ -1,4 +1,4 @@
-### Please think to update your server settings after each updates !
+### Please remember to update your server settings after every update!
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings
 
