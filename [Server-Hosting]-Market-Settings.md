@@ -1,6 +1,6 @@
 Last updated the 21 th of June 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
-THIS SIDE IS STILL WORK IN PROGRESS
+THIS PAGE IS STILL WORK IN PROGRESS
 
 ***
 
