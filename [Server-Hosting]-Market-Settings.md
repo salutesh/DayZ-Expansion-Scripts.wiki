@@ -30,7 +30,7 @@ Dont touch this setting as its automaticly generated from the market categories 
 More information regarding to that can be found [ADD LINK HERE].
 
 ### "MarketMenuColors"
-Config Class.
+Config Class.  
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
 
