@@ -5,7 +5,8 @@ Last updated the 21 th of June 2021 - [Return to the summary](https://github.com
 ***
 
 ### "MarketSystemEnabled"
-Bool.
+Bool.  
+
 - 0 = Disbales Market module and will not be loaded on server start.
 - 1 = Enables the Marke module and its systems.
 
@@ -28,7 +29,7 @@ Make sure the spawn positions are set so that the water vehicles can spawn on th
 
 ### "NetworkCategories"
 Array<ref ExpansionMarketNetworkCategory>  
- 
+
 This array contains all the market categories with there id.
 Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie.
 More information regarding to that can be found [ADD LINK HERE].
@@ -38,7 +39,6 @@ Config Class.
 
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
-
 * "ColorMarketIcon": **Controlls main market trader icon color. The icon gets displayed next to the trader type name on the upper left corner.**
 * "ColorFilterOptionsButton": **Hover color when hovering over the weapon filter button (if visible)**
 * "ColorFilterOptionsIcon": **Icon color of the weapon filter button.**
@@ -60,3 +60,14 @@ Config Class.
 This configuration class is nessesary so the weapon ammo filters can work properly.
 If you would like to add a new custom ammo type with its ammo box to the market weapon filter system then you need to add the
 ammo class name and the fitting ammo box class name that goes with that ammo so the filter also displays the ammo box of that ammo type if the filter is applyed and the players weapon can chamber that ammo.
+
+### "ATMSystemEnabled"
+Bool.  
+
+- 0 = Disbales ATM lockers and will not be accessible.
+- 1 = Enables the ATM lockers.
+
+### "MaxDepositMoney"
+Integer.  
+
+Max amount of money the players can deposit in the ATM Locker.
