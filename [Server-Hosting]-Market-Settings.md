@@ -11,26 +11,31 @@ Bool.
 
 ### "LandSpawnPositions"
 Array<vector>.  
+
 Spawn positions for land vehicle spawn zones on land vehicle traders.
 Need to one or more vectors.
 
 ### "AirSpawnPositions"
 Array<vector>.  
+
 Spawn positions for aircraft vehicle spawn zones on aricraft vehicle traders.
 
 ### "WaterSpawnPositions"
 Array<vector>.  
+
 Spawn positions for water vehicle spawn zones on water vehicle traders.
 Make sure the spawn positions are set so that the water vehicles can spawn on the water surface.
 
 ### "NetworkCategories"
 Array<ref ExpansionMarketNetworkCategory>  
+ 
 This array contains all the market categories with there id.
 Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie.
 More information regarding to that can be found [ADD LINK HERE].
 
 ### "MarketMenuColors"
 Config Class.  
+
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
 
@@ -51,6 +56,7 @@ you can do that by changing the color integer values in this section.
 
 ### "MarketAmmoBoxes"
 Config Class.  
+
 This configuration class is nessesary so the weapon ammo filters can work properly.
 If you would like to add a new custom ammo type with its ammo box to the market weapon filter system then you need to add the
 ammo class name and the fitting ammo box class name that goes with that ammo so the filter also displays the ammo box of that ammo type if the filter is applyed and the players weapon can chamber that ammo.
