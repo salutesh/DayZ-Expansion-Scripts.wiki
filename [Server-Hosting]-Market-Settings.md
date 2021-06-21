@@ -10,6 +10,7 @@ Bool.
 ### "LandSpawnPositions"
 Array<vector>.
 Spawn positions for land vehicle spawn zones on land vehicle traders.
+Need to one or more vectors.
 
 ### "AirSpawnPositions"
 Array<vector>.
@@ -26,3 +27,19 @@ This array contains all the market categories with there id.
 Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie.
 More information regarding to that can be found [ADD LINK HERE].
 
+### "MarketMenuColors"
+Config Class.
+* "ColorMarketIcon": 
+* "ColorFilterOptionsButton": 
+* "ColorFilterOptionsIcon": 
+* "ColorSearchFilterButton": 
+* "ColorCategoryButton": 
+* "ColorCategoryCollapseIcon": 
+* "ColorItemButton": 
+* "ColorItemInfoIcon": 
+* "ColorItemInfoHasContainerItems": 
+* "ColorItemInfoHasAttachments": 
+* "ColorItemInfoHasBullets": 
+* "ColorItemInfoIsAttachment": 
+* "ColorItemInfoIsEquiped": 
+* "ColorItemInfoAttachments": 
