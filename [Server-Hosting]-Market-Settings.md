@@ -32,7 +32,7 @@ Config Class.
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
 
-* "ColorMarketIcon": **Controlls main market trader icon color. The icon gets displayed next to the trader type name on the upper left corner. **
+* "ColorMarketIcon": **Controlls main market trader icon color. The icon gets displayed next to the trader type name on the upper left corner.**
 * "ColorFilterOptionsButton": **Hover color when hovering over the weapon filter button (if visible)**
 * "ColorFilterOptionsIcon": **Icon color of the weapon filter button.**
 * "ColorSearchFilterButton": **Search filter button color when hovering over it.**
