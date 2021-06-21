@@ -51,7 +51,6 @@ you can do that by changing the color integer values in this section.
 
 ### "MarketAmmoBoxes"
 Config Class.
-
 This configuration class is nessesary so the weapon ammo filters can work properly.
 If you would like to add a new custom ammo type with its ammo box to the market weapon filter system then you need to add the
 ammo class name and the fitting ammo box class name that goes with that ammo so the filter also displays the ammo box of that ammo type if the filter is applyed and the players weapon can chamber that ammo.
