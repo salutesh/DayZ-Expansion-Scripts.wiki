@@ -30,9 +30,9 @@ Make sure the spawn positions are set so that the water vehicles can spawn on th
 ### "NetworkCategories"
 Array<ref ExpansionMarketNetworkCategory>  
 
-This array contains all the market categories with there id.
-Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie.
-More information regarding to that can be found [ADD LINK HERE].
+This array contains all the market categories with there names and IDs.
+Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie to the settings.
+More information regarding to that can be found here:**[PLACEHOLDER]**.
 
 ### "MarketMenuColors"
 Config Class.  
