@@ -37,3 +37,5 @@
 # Expansion Modding:
 
 - [Adding a Boat](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Boat)
+
+- [Adding a Helicopter](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Helicopter)
