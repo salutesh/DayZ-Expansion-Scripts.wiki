@@ -36,4 +36,4 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki
 
 - [VehicleSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-VehicleSettings)
 
-- WIP [General Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Settings)
+- WIP [General Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)
