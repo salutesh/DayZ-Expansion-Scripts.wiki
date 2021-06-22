@@ -35,3 +35,5 @@
 - [Trader Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
 
 # Expansion Modding:
+
+- [Adding a Boat](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Boat)
