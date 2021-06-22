@@ -69,3 +69,7 @@ Bool.
 Integer.  
 
 Max amount of money the players can deposit in the ATM Locker.
+
+# Raw file
+
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/market/MarketSettings.json
