@@ -40,3 +40,7 @@ Map String, Integer.
 
 This map contains all the items that can be purchased in this market zone and contains the current stock of the item.
 You can set a default stock for each item or set them to 0 for a empty stock.
+
+# Raw files
+
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/TraderZones
