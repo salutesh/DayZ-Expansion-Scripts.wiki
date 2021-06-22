@@ -49,3 +49,5 @@
 - [How to use Notifications](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
 
 - [Modders Support and Requests](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Modders-Support-and-Requests)
+
+# Server Hosting:
