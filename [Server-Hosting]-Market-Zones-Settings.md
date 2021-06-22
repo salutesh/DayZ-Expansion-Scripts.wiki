@@ -35,7 +35,7 @@ Radius of the market zone.
 This will be used to defiine and set the size of the trader zone in the world.
 
 
-### "Radius"
+### "Stock"
 Map String, Integer.
 
 This map contains all the items that can be purchased in this market zone and contains the current stock of the item.
