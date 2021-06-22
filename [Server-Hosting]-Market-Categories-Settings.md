@@ -90,11 +90,11 @@ Array ExpansionMarketItem.
 
 Class array that contains all the items and there needed data for the price and stock controll.
 
-* "ClassName": **Class name of the item/object you want to add to this category. Need to be a string!**
+* "ClassName": **String class name of the item/object you want to add to this category.**
 * "MaxPriceThreshold": **Integer maximum price the item can have.**
 * "MinPriceThreshold": **Integer minimal price the item can have.**
 * "MaxStockThreshold": **Integer maximum stock the item can have overall in the market.**
 * "MinStockThreshold": **Integer minimal stock the item has in the market.**
 * "PurchaseType": **0 - Normal Item || 1 - Vehicle**
 * "SpawnAttachments": **String array that contains all the items that will be attached by default when the item/vehicle gets buyed and the player decides to buy the item with its default attachments. So far we have added the vehicle parts by default to every vehicle in this array.
-However this also works with weapons if you want to create default weapon loadouts.
+However this also works with weapons if you want to create default weapon loadouts.**
