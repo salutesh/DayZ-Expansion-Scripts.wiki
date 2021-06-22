@@ -45,3 +45,5 @@
 - [Custom Loading Screen](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-loading-screen)
 
 - [Custom Flags](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-flag-textures-&-flag-cloth-item)
+
+- [How to use Notifications](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
