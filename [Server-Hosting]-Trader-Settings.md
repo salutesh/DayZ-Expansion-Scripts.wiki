@@ -16,8 +16,11 @@ Contains the .json file name of the trader setting file, always has to be the sa
 String.
 
 Class name of the ExpansionTraderNPCBase NPC that will be used for this trader. 
+
 The Trader NPC has to be a ExpansionTraderNPCBase.
+
 We have created 30 different trader NPC with there classes and settings by default that you can adjust to your needs.
+
 However if you want to add more traders some modding is required to add the new trader classes from the ExpansionTraderNPCBase.
 
 ### "DisplayName"
@@ -29,6 +32,7 @@ Display name of the trader that will be displayed on the top of the market menu 
 Array String.
 
 String array of items the trader will display when using it.
+
 All informations for the market items you add here get picked from the market categories settings and the items get diplayed in there configured categories in the market menu.
 
 # Raw files
