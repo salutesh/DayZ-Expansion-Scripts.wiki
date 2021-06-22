@@ -36,6 +36,6 @@ What loot could spawn inside this classname.
 
 Please make sure the last } of the loot list doesn't have the , in }, like in the example !
 
-# Raw file
+# Raw files
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/AirdropSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/TraderZones
