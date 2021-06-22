@@ -45,14 +45,14 @@ you can do that by changing the color integer values in this section.
 * "ColorSearchFilterButton": **Search filter button color when hovering over it.**
 * "ColorCategoryButton": **Button color for the market categorie buttons when hovering over it.**
 * "ColorCategoryCollapseIcon": **Icon color of the market category arrow icon when the category is collapsed.**
-* "ColorItemButton": 
-* "ColorItemInfoIcon": 
-* "ColorItemInfoHasContainerItems": 
-* "ColorItemInfoHasAttachments": 
-* "ColorItemInfoHasBullets": 
-* "ColorItemInfoIsAttachment": 
-* "ColorItemInfoIsEquiped": 
-* "ColorItemInfoAttachments":
+* "ColorItemButton": **Market item entry button color when hovering over the element**
+* "ColorItemInfoIcon":  **Icon color of the info icon that get displayed on a item entry when it has a special condition**
+* "ColorItemInfoHasContainerItems": **Info text color for the text that get displayed in the item info tooltip when the item has other items in its container.**
+* "ColorItemInfoHasAttachments": **Info text color for the text that get displayed in the item info tooltip when the item has attachments.
+* "ColorItemInfoHasBullets": **Info text color for the text that get displayed in the item info tooltip when the item is a magazine and has bullets in it.**
+* "ColorItemInfoIsAttachment": **Info text color for the text that get displayed in the item info tooltip when the item attached to an other item.**
+* "ColorItemInfoIsEquiped": **Info text color for the text that get displayed in the item info tooltip when the item is on inventory slot.**
+* "ColorItemInfoAttachments": **Info text color for the text that get displayed in the detailed item view tooltip when the item has default attachment items that can be buyed.**
 
 ### "MarketAmmoBoxes"
 Config Class.  
