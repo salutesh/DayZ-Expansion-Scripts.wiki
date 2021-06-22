@@ -8,3 +8,4 @@ Everything from the prices to the stock, the content of each trader and much mor
 For more detailed information of all the settings you can change on the market please visit the following links:  
 
 [[Server Hosting] Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Settings)
+[[Server Hosting] Trader Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
