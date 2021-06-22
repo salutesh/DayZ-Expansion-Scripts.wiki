@@ -30,3 +30,7 @@ Array String.
 
 String array of items the trader will display when using it.
 All informations for the market items you add here get picked from the market categories settings and the items get diplayed in there configured categories in the market menu.
+
+# Raw files
+
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/Traders
