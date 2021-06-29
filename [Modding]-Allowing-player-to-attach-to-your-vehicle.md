@@ -11,6 +11,11 @@ In your vehiclename.c add the following :
 
 		return true;
 	}
+
+	override bool LeavingSeatDoesAttachment( int posIdx )
+	{
+		return false;
+	}
 	#endif
 
 Here is an example from our UAZ car !
