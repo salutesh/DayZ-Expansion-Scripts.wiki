@@ -198,14 +198,14 @@ What Icon will be used for the marker. Good news is, it's easy to know which one
 
 #### m_Color
 
-The color of the marker, use this [this website to generate the color](https://thurston.pw/public/color.php) you want to apply on your marker !
+The color of the marker, use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want to apply on your marker !
 
-**Warning** Values you have to enter have to be between 1 and 255. 0 is not a valid option !
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
 
-- A: Opacity from 1 (can't be seen) to 255 (very visible, opaque)
 - R: Red
 - G: Green
 - B: Blue
+- A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
 
 You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
 
