@@ -37,6 +37,21 @@ Config Class.
 
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
+* "BaseColorVignette": **Vignette background color of the menu**
+* "BaseColorHeaders": **Color for all the header elements**
+* "BaseColorLabels": **Color for all the label backgrounds**
+* "BaseColorTexts": **Color for all text elements within the menu**
+* "BaseColorInfoSectionBackground": **Background color for the item info section**
+* "BaseColorTooltipsCorners": **Color of the tooltip elements corners**
+* "BaseColorTooltipsSeperatorLine": **Color of the tooltip element seperator line**
+* "BaseColorTooltipsBackground": **Color of the tooltip element background**
+* "ColorDecreaseQuantityButton": **Decrease quantity button color**
+* "ColorSetQuantityButton": **Set quantity button color**
+* "ColorIncreaseQuantityButton": **Increase quantity button color**
+* "ColorSellPanel": **Sell panel background color**
+* "ColorSellButton": **Sell button color**
+* "ColorBuyPanel": **Buy panel background color**
+* "ColorBuyButton": **Buy button color**
 * "ColorMarketIcon": **Controlls main market trader icon color. The icon gets displayed next to the trader type name on the upper left corner.**
 * "ColorFilterOptionsButton": **Hover color when hovering over the weapon filter button (if visible)**
 * "ColorFilterOptionsIcon": **Icon color of the weapon filter button.**
@@ -51,6 +66,9 @@ you can do that by changing the color integer values in this section.
 * "ColorItemInfoIsAttachment": **Info text color for the text that get displayed in the item info tooltip when the item attached to an other item.**
 * "ColorItemInfoIsEquiped": **Info text color for the text that get displayed in the item info tooltip when the item is on inventory slot.**
 * "ColorItemInfoAttachments": **Info text color for the text that get displayed in the detailed item view tooltip when the item has default attachment items that can be buyed.**
+* "ColorToggleCategoriesText": **Toggle categories button text color**
+* "ColorCategoryCorners": **Category element corners color**
+* "ColorCategoryBackground": **Category element backround color**
 
 ### "MarketAmmoBoxes"
 Config Class.  
@@ -58,6 +76,12 @@ Config Class.
 This configuration class is nessesary so the weapon ammo filters can work properly.
 If you would like to add a new custom ammo type with its ammo box to the market weapon filter system then you need to add the
 ammo class name and the fitting ammo box class name that goes with that ammo so the filter also displays the ammo box of that ammo type if the filter is applyed and the players weapon can chamber that ammo.
+
+### "CurrencyIcon":
+String.
+
+Path to the icon that will be used as the currecy icon withn the menu.
+(Default: "DayZExpansion/Market/GUI/icons/coinstack2_64x64.edds")
 
 ### "ATMSystemEnabled"
 Bool.  
@@ -69,6 +93,29 @@ Bool.
 Integer.  
 
 Max amount of money the players can deposit in the ATM Locker.
+
+### "DefaultDepositMoney"
+Integer.
+
+Default money the player will get added to his ATM account when he joins the server for the first time and the atm file for this player is getting created.
+
+### "ATMPlayerTransferEnabled"
+Bool.
+
+- 0 = Disbales ATM player to player money transfer feature and will not be accessible in the ATM menu.
+- 1 = Enables the ATM player to player money transfer feature.
+
+### "ATMPartyLockerEnabled"
+Bool.
+
+- 0 = Disbales ATM party money account/deposit feature and will not be accessible in the ATM menu.
+- 1 = Enables the ATM party money account/deposit feature.
+
+### "MaxPartyDepositMoney"
+Integer.  
+
+Max amount of money the players can deposit in the ATM party account/deposit.
+
 
 # Raw file
 
