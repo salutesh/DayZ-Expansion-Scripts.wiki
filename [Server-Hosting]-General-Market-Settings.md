@@ -37,6 +37,7 @@ Config Class.
 
 This configuration class controlls the color for certain UI elements in the market menu, if you would like to customize the style of the menu
 you can do that by changing the color integer values in this section.
+
 * "BaseColorVignette": **Vignette background color of the menu**
 * "BaseColorHeaders": **Color for all the header elements**
 * "BaseColorLabels": **Color for all the label backgrounds**
