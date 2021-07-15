@@ -81,6 +81,7 @@ ammo class name and the fitting ammo box class name that goes with that ammo so 
 String.
 
 Path to the icon that will be used as the currecy icon withn the menu.
+
 (Default: "DayZExpansion/Market/GUI/icons/coinstack2_64x64.edds")
 
 ### "ATMSystemEnabled"
