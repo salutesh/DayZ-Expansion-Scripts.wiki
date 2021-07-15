@@ -29,11 +29,10 @@ String.
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
 ### "Items"
-Array String.
+Map<String, Bool>.
 
-String array of items the trader will display when using it.
-
-All informations for the market items you add here get picked from the market categories settings and the items get diplayed in there configured categories in the market menu.
+A map array of items the trader will display when using this trader.
+The bolean controlls when ever the item also can be sold to this trader or not.
 
 # Raw files
 
