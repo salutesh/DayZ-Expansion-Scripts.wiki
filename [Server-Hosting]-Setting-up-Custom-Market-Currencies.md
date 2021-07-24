@@ -74,3 +74,11 @@ Need to be 0 for currency items!
 Leave the other parameters empty like in the example above as we dont need them for currency.
 
 # Trader Settings
+
+To define on what kind of trader type the currency can be used we need to add the disired curreny items to the Currencies array of each trader
+where we want to allow players to use it.
+The Market Trader settings files are located in your servers profile directory (YOURS_SERVER_PROFILE_DIRECTORY/ExpansionMod/Traders/).
+For further information about the trader settings please take a look at the Wiki page for these settings:
+
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings
+
