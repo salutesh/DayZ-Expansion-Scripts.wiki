@@ -1,4 +1,3 @@
-# WORK IN PROGRESS
 ![introduction](https://i.imgur.com/I0CimIG.png)
 
 The Expasnion Mod Market system is a player driven and stock based market system where players can gear up for there next great adventure or get rid of there loot for the exchange of a currency. 
