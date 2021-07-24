@@ -28,10 +28,11 @@ Class array that contains all the items and there needed data for the price and 
 * "MaxStockThreshold": **Integer maximum stock the item can have overall in the market.**
 * "MinStockThreshold": **Integer minimal stock the item has in the market.**
 * "PurchaseType": **0 - Normal Item || 1 - Vehicle**
-* "SpawnAttachments": **String array that contains all the class names of the items that will be attached by default when the item/vehicle gets buyed and the player decides to buy the item with its default attachments. So far we have added the vehicle parts by default to every vehicle in this array.**
-However this also works with weapons if you want to create default weapon loadouts.**
+* "SpawnAttachments": **String array that contains all the class names of the items that will be attached by default when the item/vehicle gets buyed and the player decides to buy the item with its default attachments. So far we have added the vehicle parts by default to every vehicle in this array. However this also works with weapons if you want to create default weapon loadouts.**
 * "Variants": **String array that contains all the class names of the items that will be displayed as a variant for this base item.**
-
+If you have for example different color variations for an item then you can add these items into this array and they will get displayed in a dropdown menu in the detailed market item section when ever the base item has been seleced.
+By default a variation item will take over all the min/max price and min/max stock threshold configurations from the base item.
+If you want to have a different min/max price or min/max stock threshold configuration for a variation item then item needs a own entry in the "Items" array with the desired configuration.
 
 # Raw files
 
