@@ -9,19 +9,19 @@ Bool.
 - 1 = Enables the Marke module and its systems.
 
 ### "LandSpawnPositions"
-Array <Class>.  
+Array ref ExpansionMarketSpawnPosition
 
 Spawn positions and direction for land vehicle spawn zones for land vehicle traders.
 Need to have at least one entry in a radius of 500m to the related vehicle trader.
 
 ### "AirSpawnPositions"
-Array <Class>.   
+Array ref ExpansionMarketSpawnPosition 
 
 Spawn positions and direction for land vehicle spawn zones for land arcraft vehicle traders.
 Need to have at least one entry in a radius of 500m to the related vehicle trader.
 
 ### "WaterSpawnPositions"
-Array <Class>.  
+Array ref ExpansionMarketSpawnPosition  
 
 Spawn positions and direction for land vehicle spawn zones for land water vehicle traders.
 Need to have at least one entry in a radius of 500m to the related vehicle trader.
