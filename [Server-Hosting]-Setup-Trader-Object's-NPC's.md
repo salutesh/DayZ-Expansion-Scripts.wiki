@@ -7,6 +7,24 @@ All the trader objects and NPCs need to be placed in the servers missions direco
 
 Every trader object/NPC need the following configuration:
 
+    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|BallisticHelmet_Black,GorkaEJacket_Flat,GorkaPants_Flat,HikingBoots_Black,TacticalGloves_Black
+
+* [String] ***ClassName.TraderName***
+The first section of this name includes the object/NPC class name (in this example ExpansionTraderDenis) and the traders configuration name (Weapons). We need to combine both parameters like in the example (ExpansionTraderDenis.Weapons) so this parameter is valid.
+The TraderName paramenter here need to be the same as one of the configured TraderName's from the 
+
+
+* [Vector] ***Position***
+Position of the object/NPC in the world.
+
+* [Vector] ***Directon***
+The direction the object/npc will faceing.
+
+* [Array String] ***Gear and Attachments***
+This controlls the gear the NPC will wear at the end when he has been placed in the world.
+***Do not spawn any weapons on NPCs if you dont use the AI version of the NPCs.***
+
+
 List of default static trader objects:
 
     ExpansionTraderPumpkin
