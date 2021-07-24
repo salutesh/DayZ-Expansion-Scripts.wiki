@@ -9,21 +9,22 @@ Bool.
 - 1 = Enables the Marke module and its systems.
 
 ### "LandSpawnPositions"
-Array vector.  
+Array <Class>.  
 
-Spawn positions for land vehicle spawn zones on land vehicle traders.
-Need to one or more vectors.
+Spawn positions and direction for land vehicle spawn zones for land vehicle traders.
+Need to have at least one entry in a radius of 500m to the related vehicle trader.
 
 ### "AirSpawnPositions"
-Array vector.  
+Array <Class>.   
 
-Spawn positions for aircraft vehicle spawn zones on aricraft vehicle traders.
+Spawn positions and direction for land vehicle spawn zones for land arcraft vehicle traders.
+Need to have at least one entry in a radius of 500m to the related vehicle trader.
 
 ### "WaterSpawnPositions"
-Array vector.  
+Array <Class>.  
 
-Spawn positions for water vehicle spawn zones on water vehicle traders.
-Make sure the spawn positions are set so that the water vehicles can spawn on the water surface.
+Spawn positions and direction for land vehicle spawn zones for land water vehicle traders.
+Need to have at least one entry in a radius of 500m to the related vehicle trader.
 
 ### "NetworkCategories"
 Array ref ExpansionMarketNetworkCategory  
