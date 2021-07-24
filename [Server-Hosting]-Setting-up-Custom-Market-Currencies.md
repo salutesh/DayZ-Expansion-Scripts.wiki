@@ -1,6 +1,8 @@
 If you plan in using a different currency then the Nuggest and Bars we provide by default with the Expansion Core mod then you
 need to do some slight adjustments on the Exchange Market settings as also on the Trader settings files to get them working as indended:
 
+# Exchange/Currency Settings
+
 To define the worth values for you currency you need to define them for each currency item that you plan to use in the Market Exchange category located in your servers profile directory (YOURS_SERVER_PROFILE_DIRECTORY/ExpansionMod/Market/Exchange.JSON):
 
     {
@@ -70,3 +72,5 @@ Need to be 1 or the item will not be recogniced as a static market item that can
 Need to be 0 for currency items!
 
 Leave the other parameters empty like in the example above as we dont need them for currency.
+
+# Trader Settings
