@@ -14,14 +14,10 @@ Contains the .json file name of the trader setting file, always has to be the sa
 
 ### "TraderName"
 String.
+Name of the trader. We use this name to get this configuration of the trader when ever we create the trader object/NPC.
+For further information please take a look at the setup guide for the trader object's/NPC's:
 
-Class name of the ExpansionTraderNPCBase NPC that will be used for this trader. 
-
-The Trader NPC has to be a ExpansionTraderNPCBase.
-
-We have created 30 different trader NPC with there classes and settings by default that you can adjust to your needs.
-
-However if you want to add more traders some modding is required to add the new trader classes from the ExpansionTraderNPCBase.
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setup-Trader-Object's-NPC's
 
 ### "DisplayName"
 String.
