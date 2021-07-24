@@ -1,0 +1,2 @@
+If you plan in using a different currency then the Nuggest and Bars we provide by default with the Expansion Core mod then you
+need to do some slight adjustments on the Exchange Market settings as also on the Trader settings files to get them working as indended:
