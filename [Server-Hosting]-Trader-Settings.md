@@ -25,6 +25,11 @@ String.
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
 ### "Items"
+Array<String>.
+
+String array of item class names that this trader will accept as currencies.
+
+### "Items"
 Map<String, Bool>.
 
 A map array of items the trader will display when using this trader.
