@@ -15,3 +15,5 @@ For more detailed information of all the settings you can change on the market p
 [[Server Hosting] Market Categories Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)
 
 [[Server Hosting] Market Zones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
+
+[[Server Hosting] Setup Trader Object's/NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setup-Trader-Object)
