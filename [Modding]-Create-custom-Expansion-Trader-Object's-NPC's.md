@@ -48,3 +48,7 @@ Example for a config.cpp:
         //! Example for a enfusion AI NPC trader
         class ExpansionTraderAIDenis: ExpansionTraderDenis {};
     };
+
+Example code for a NPC trader in the 4_World script module of your mod:
+
+    class ExpansionTraderDenis: ExpansionTraderNPCBase {};
