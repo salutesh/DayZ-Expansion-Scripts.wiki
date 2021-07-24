@@ -19,3 +19,4 @@ For more detailed information of all the settings you can change on the market p
 [[Server Hosting] Setup Trader Object's/NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Object's-NPC's)
 
 # Market Modding
+[[Modding] Create custom Expansion Trader Object's NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Create-custom-Expansion-Trader-Object's-NPC's)
