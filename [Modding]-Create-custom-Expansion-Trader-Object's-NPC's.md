@@ -1,3 +1,5 @@
+If you plan to add your custom trader objects for the Expansion Market system you can find some examsples for the needed
+object configuration here as also the needed script class for NPC objects:
 
 Example for a config.cpp:
 
@@ -49,6 +51,12 @@ Example for a config.cpp:
         class ExpansionTraderAIDenis: ExpansionTraderDenis {};
     };
 
-Example code for a NPC trader in the 4_World script module of your mod:
+Script class example for a NPC trader in the 4_World script module of your mod:
 
     class ExpansionTraderDenis: ExpansionTraderNPCBase {};
+
+Script class example for a enfusion AI NPC trader in the 4_World script module of your mod:
+
+    class ExpansionTraderAIFrancis: ExpansionTraderAIBase {};
+
+Static objects dont need any additional script code added within the mod.
