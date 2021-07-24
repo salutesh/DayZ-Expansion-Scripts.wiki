@@ -72,6 +72,8 @@ you can do that by changing the color integer values in this section.
 * "ColorCategoryCorners": **Category element corners color**
 * "ColorCategoryBackground": **Category element backround color**
 
+You can use this site to create the color integer for these settings: https://argb-int-calculator.netlify.app/
+
 ### "MarketAmmoBoxes"
 Config Class.  
 
