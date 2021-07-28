@@ -26,18 +26,18 @@ String
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
 ### "Currencies"
-Array <String>
+Array [String]
 
 Class names of the currency items this trader will accept. Need to be a valid currency item with a configuration in
 the exchange class.
 
 ### "Items"
-Array <String>
+Array [String]
 
 String array of item class names that this trader will accept as currencies.
 
 ### "Items"
-Map <String, Bool>
+Map [String, Bool]
 
 A map array of items the trader will display when using this trader.
 The bolean controlls when ever the item also can be sold to this trader or not.
