@@ -32,9 +32,10 @@ Class names of the currency items this trader will accept. Need to be a valid cu
 the exchange class.
 
 ### "Items"
-Array [String]
+Map [String, Bool]
 
-String array of item class names that this trader will accept as currencies.
+String array of item class names of the market items this trader will display.
+If the Boolean is set to 0 the item can only be sold but not purchased.
 
 ### "Items"
 Map [String, Bool]
