@@ -176,7 +176,7 @@ EXPANSION_NOTIFICATION_ICON_T_Worms
 ```
 
 ### COLOR_HERE
-The color must be in ARGB. By default expansion have 14 colors configured.
+The color must be in ARGB. By default expansion have 14 colors configured but you can also use this site to generate any kind of color integer for your color: https://argb-int-calculator.netlify.app/
 ```
 COLOR_EXPANSION_ITEM_HIGHLIGHT_TEXT
 COLOR_EXPANSION_ITEM_NORMAL_TEXT
