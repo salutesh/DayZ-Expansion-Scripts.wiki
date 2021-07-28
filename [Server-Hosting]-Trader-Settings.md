@@ -24,6 +24,12 @@ String.
 
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
+### "Currencies"
+Array<String>.
+
+Class names of the currency items this trader will accept. Need to be a valid currency item with a configuration in
+the exchange class.
+
 ### "Items"
 Array<String>.
 
