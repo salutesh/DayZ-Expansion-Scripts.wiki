@@ -9,10 +9,9 @@ ExpansionNotification("Title Text", "My notification message").Fail(identity);  
 ExpansionNotification("Title Text", "My notification message").Info(identity);     // Example for a info message in expansion
 
 // Examples for a message where you can controll color/icon and the time how long the message gets displayed
+ExpansionNotification(new StringLocaliser("Title Text"), new StringLocaliser("My notification message"), ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity); // Format to use the Expansion StringLocaliser
 
-ExpansionNotification(new StringLocaliser("Title Text"), new StringLocaliser("My notification message"), ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity);
-
-ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity);
+ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity);  // Format to use normal string text
 ```
 
 ### ICON
