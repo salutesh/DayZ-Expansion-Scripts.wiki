@@ -51,7 +51,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 
 DayZ Expansion mod alongside its main features has many smaller features and changes to the base game so it would be impossible to list all of those smaller changes and features, but you will discover them when playing the game.
 
-### ➤ Integrated mods
+### ➤ Integrated Mods
 
 (or similar mods Expansion already have in some way)
 
