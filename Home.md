@@ -46,7 +46,6 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Allowing player to attach to your vehicle](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
 * [How to use the Expansion Notification](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
 * [Vehicle Player Attachment](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
-* [Expansion Notification System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
 
 ![features](https://i.imgur.com/xIrXezp.png)
 
@@ -56,17 +55,17 @@ DayZ Expansion mod alongside its main features has many smaller features and cha
 
 (or similar mods Expansion already have in some way)
 
-* Builderitems
+* Builder Items
 * Gravecross
-* KillFeed
+* Kill Feed
 * Notifications
 * [Horn](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide#horn)
 * Autorun
-* No stamina
-* MoreGuns
-* Street lights
+* No Stamina
+* More Guns
+* Street Lights
 * [Car Keys](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide#car-keys)
-* CodeLock
+* Code Lock
 * Map UI and 2D/3D Markers
 * Global/Transport/Party Chat
 
@@ -91,17 +90,17 @@ DayZ Expansion mod alongside its main features has many smaller features and cha
 
 ### ➤⠀Base Building
 
-* Wall
-* Gate
-* Door
-* Floor
-* Hatch
-* Ramp
-* Stairs
-* Window
-* Safes
+* Wood Wall
+* Wood Gate
+* Wood Door
+* Wood Floor
+* Wood Hatch
+* Wood Ramp
+* Wood Stairs
+* Wood Window
+* 3 Safes
 * Stove
-* Tents
+* 2 Tents
 * Helipad
 * Gunrack
 * Barbed Wire
@@ -122,20 +121,20 @@ DayZ Expansion mod alongside its main features has many smaller features and cha
 ### ➤⠀Items
 
 * GPS
-* Flags
+* A lot of Flags
 * Lumber
 * Codelocks
 * Explosives
-* Car keys
-* Spray cans
-* Igniter plug
-* Hydraulic hoses
+* Car Keys
+* Spray-Cans
+* Igniter Plug
+* Hydraulic Hoses
 * ANPEQ Laser
 
 ### ➤⠀Food
 
-* Different types of bread
-* Different types of cheese
+* Different types of Bread
+* Different types of Cheese
 
 ### ➤⠀Weapons
 
@@ -158,29 +157,35 @@ DayZ Expansion mod alongside its main features has many smaller features and cha
 * DT-11
 * AWM
 * Kar 98
-* LongHorn
+* Long Horn
 
 ### ➤⠀Animals
 
-* Wild Hare
+* Wild Hare (Rabbit)
 
 ### ➤⠀Misc
 
+* Market/Trader System
 * Global, Admin, Party and Transport Chat
 * [Airdrops](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
 * Notification System
 * Territories System
-* Auto-run System
+* Parties/Groups System
+* Auto-Run System
 * No Stamina System
 * [Spawn Selection](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Configuring-Spawn-Selection) System
 * [Safezone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-safezones) System
-* [Mission](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-mission-events) System
+* [Missions System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-mission-events) System
 * Book ([Server Info](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab), [Rules](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Rule-Book-Tab), player stats, party management , territory management) System
-* [Skin](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-skins) System
+* [Skin System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-skins) System
 * Map UI and 2D/3D Markers System
-* KillFeed System
+* Kill Feed System
 * Towing System
 * Player Attachement
+* Icon System
+* Custom Mapping System
+
+And a lot of more internal frameworks and systems!
 
 ![feedback](https://i.imgur.com/Acaxhte.png)
 
