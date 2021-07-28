@@ -369,19 +369,23 @@ COLOR_EXPANSION_NOTIFICATION_MISSION
 The timer is a simple integrer (int) number. This value is the amount of seconds it will stay on the screen of the player. We recommend you to use a number between 5 and 10.
 
 ### PLAYER_IDENTITY
-You need to enter the **player identity** to send him the notification. In offline mode you can target your own player with this two lines:
-```
-PlayerBase player;
-GetGame().SelectPlayer( NULL, player );
-```
-(Obviously this will create issues in multiplayer if you use the same method)
+You need to enter the **players identity** to send the notification from the server to a client if you execute the notication code from sever side.
+If the notification gets executed on server side and no player identity is given the message gets send to all active clients.
 
-and send a notification to yourself in your code with
+Example for server side execution to a single active player:
 ```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "HELLO WORLD" ), new StringLocaliser( "Let's go to another quest !" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5, player.GetIdentity() );
+PlayerIdentity playerIdentity;
+ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
 ```
 
-If you want to send a global notification to everyone you can also do
+Example for server side execution to all active player:
 ```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "HELLO WORLD" ), new StringLocaliser( "Let's go to another quest !" ), EXPANSION_NOTIFICATION_ICON_ERROR, COLOR_EXPANSION_NOTIFICATION_ERROR, 5 );
+PlayerIdentity playerIdentity;
+ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
+```
+
+Example for client side execution to the player:
+```
+PlayerIdentity playerIdentity;
+ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
