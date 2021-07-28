@@ -46,7 +46,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Allowing player to attach to your vehicle](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
 * [How to use the Expansion Notification](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
 * [Vehicle Player Attachment](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
-* [Using Expansion's Notification System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
+* [Expansion Notification System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
 
 ![features](https://i.imgur.com/xIrXezp.png)
 
