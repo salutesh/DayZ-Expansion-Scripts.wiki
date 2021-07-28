@@ -378,7 +378,7 @@ PlayerIdentity playerIdentity;
 ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
 ```
 
-Example for server side execution to all active player:
+Example for server side execution to all active players:
 ```
 PlayerIdentity playerIdentity;
 ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
