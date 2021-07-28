@@ -34,12 +34,6 @@ the exchange class.
 ### "Items"
 Map [String, Bool]
 
-String array of item class names of the market items this trader will display.
-If the Boolean is set to 0 the item can only be sold but not purchased.
-
-### "Items"
-Map [String, Bool]
-
 A map array of items the trader will display when using this trader.
 The bolean controlls when ever the item also can be sold to this trader or not.
 
