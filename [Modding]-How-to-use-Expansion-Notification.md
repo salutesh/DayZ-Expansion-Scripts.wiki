@@ -1,12 +1,17 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
 ## How does it work ?
+
 ```
-GetNotificationSystem().CreateNotification( new StringLocaliser( "A string will work" ), new StringLocaliser( "But Also a locazlied string" ), ICON_HERE, COLOR_HERE, TIMER, PLAYER_IDENTITY);
+ExpansionNotification("Title Text", "My notification message").Success(identity);
+ExpansionNotification("Title Text", "My notification message").Fail(identity);
+ExpansionNotification("Title Text", "My notification message").Info(identity);
+
+ExpansionNotification(new StringLocaliser("Title Text"), new StringLocaliser("My notification message"), ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity);
 ```
 
-### ICON_HERE
-The icon need to be in a **edds** or **paa** format. Expansion provide by default 165 icons you can use.
+### ICON
+The icon need to be in a **edds** or **paa** format. Expansion provide by default 165 icons you can use with these static path definitions:
 ```
 EXPANSION_NOTIFICATION_ICON_POSITION
 EXPANSION_NOTIFICATION_ICON_ERROR
@@ -175,7 +180,171 @@ EXPANSION_NOTIFICATION_ICON_T_WildPork
 EXPANSION_NOTIFICATION_ICON_T_Worms
 ```
 
-### COLOR_HERE
+You can also use the Expansions icon system in this case:
+
+```
+    ExpansionIcons.GetPath("Boat")
+```
+
+```
+"Arrow"
+"Error"
+"Airdrop"
+"Car"
+"Deliver"
+"Radiation"
+"Trader"
+"Water 1"
+"Infected 1"
+"Infected 2"
+"Skull 1"
+"Helicopter"
+"Base"
+"Boat"
+"Fishing"
+"Territory"
+"Bear"
+"Claw"
+"Drip"
+"Ear"
+"Eye"
+"Fireplace"
+"Heart"
+"Hook"
+"Info"
+"Knife"
+"Marker"
+"Map Marker"
+"Menu"
+"Moon"
+"Pen"
+"Persona"
+"Pill"
+"Questionmark"
+"Skull 2"
+"Skull 3"
+"Star"
+"Sun"
+"Tent"
+"Thermometer"
+"Water 2"
+"Book 1"
+"Book 2"
+"Ellipse"
+"Square"
+"Grab"
+"Open Hand"
+"Map"
+"Note"
+"Orientation"
+"Radio"
+"Shield"
+"Snow"
+"Group"
+"Vehicle Crash"
+
+"Animal Skull"
+"Apple"
+"Apple Core"
+"Arrows"
+"Axe"
+"Backpack"
+"Bandage"
+"Batteries"
+"Berries"
+"Kitchen Knife Big"
+"Binoculars"
+"Bolt"
+"Bonfire"
+"Bottle"
+"Bow"
+"Broken Lighter"
+"Can Of Beans Big"
+"Can Of Beans Small"
+"Car Keys"
+"Carrot"
+"Chain Saw"
+"Chicken"
+"Chocolate"
+"Cigarets"
+"Cloth"
+"Compass"
+"Corn"
+"Crowbar"
+"Cow"
+"Dinosaur Skull"
+"Dry Wood"
+"Eatable Flowers"
+"Electrical Tape"
+"Empty Can"
+"Fish"
+"Flare"
+"Flare Gun"
+"Flare Gun Ammo"
+"Flashlight"
+"Fox"
+"Frying Pan"
+"Gas"
+"Gas Mask"
+"Golf Club"
+"Goose"
+"Grenade"
+"Guitar"
+"Gun"
+"Gun Bullets"
+"Hammer"
+"Herbal Medicine"
+"Home Made Grenade"
+"Human Skull"
+"Insect"
+"Kitchen Knife"
+"Ladder"
+"Lantern"
+"Lighter"
+"Machette"
+"Paper Map"
+"Matches"
+"Medic Box"
+"Mushrooms"
+"Nails"
+"Paper"
+"Pills"
+"Pipe Wrench"
+"Powder"
+"Pumpkin"
+"Rabbit"
+"Racoon"
+"Radio"
+"Rat"
+"Rock 1"
+"Rock 2"
+"Rope"
+"Saw"
+"Scrap Metal"
+"Screwdriver"
+"Shotgun"
+"Shotgun Bullets"
+"Shovel"
+"Soda"
+"Tent Small"
+"Walkie Talkie"
+"Water Jug"
+"Wild Pork"
+"Worms"
+
+"Discord"
+"Reddit"
+"Steam"
+"GitHub"
+"Homepage"
+"Forums"
+"Twitter"
+"YouTube"
+"Patreon"
+"Guilded"
+```
+
+### COLOR
 The color must be in ARGB. By default expansion have 14 colors configured but you can also use this site to generate any kind of color integer for your color: https://argb-int-calculator.netlify.app/
 ```
 COLOR_EXPANSION_ITEM_HIGHLIGHT_TEXT
