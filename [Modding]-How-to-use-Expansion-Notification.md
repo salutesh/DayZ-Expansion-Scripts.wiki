@@ -182,9 +182,7 @@ EXPANSION_NOTIFICATION_ICON_T_Worms
 
 You can also use the Expansions icon system in this case:
 
-```
     ExpansionIcons.GetPath("Boat")
-```
 
 ```
 "Arrow"
