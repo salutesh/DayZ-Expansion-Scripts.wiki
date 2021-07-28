@@ -9,25 +9,25 @@ Bool.
 - 1 = Enables the Marke module and its systems.
 
 ### "LandSpawnPositions"
-Array ref ExpansionMarketSpawnPosition
+Array [ref ExpansionMarketSpawnPosition].
 
 Spawn positions and direction for land vehicle spawn zones for land vehicle traders.
 Need to have at least one entry in a radius of 120m to the related vehicle trader.
 
 ### "AirSpawnPositions"
-Array ref ExpansionMarketSpawnPosition 
+Array [ref ExpansionMarketSpawnPosition].
 
 Spawn positions and direction for land vehicle spawn zones for land arcraft vehicle traders.
 Need to have at least one entry in a radius of 120m to the related vehicle trader.
 
 ### "WaterSpawnPositions"
-Array ref ExpansionMarketSpawnPosition  
+Array [ref ExpansionMarketSpawnPosition].
 
 Spawn positions and direction for land vehicle spawn zones for land water vehicle traders.
 Need to have at least one entry in a radius of 120m to the related vehicle trader.
 
 ### "NetworkCategories"
-Array ref ExpansionMarketNetworkCategory  
+Array [ref ExpansionMarketNetworkCategory].
 
 This array contains all the market categories with there names and IDs.
 Dont touch this setting as its automaticly generated from the market categories unless you added a new market categorie to the settings.
