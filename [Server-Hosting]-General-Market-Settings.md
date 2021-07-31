@@ -121,6 +121,11 @@ Integer.
 
 Max amount of money the players can deposit in the ATM party account/deposit.
 
+### "SellPricePercent"
+Float.
+
+Controlls the sell price difference of all market items.
+By default this value is 75.0 so 75% of the buy price.
 
 # Raw file
 
