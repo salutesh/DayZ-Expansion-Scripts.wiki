@@ -34,6 +34,11 @@ Float.
 Radius of the market zone.
 This will be used to defiine and set the size of the trader zone in the world.
 
+### "PricePercent"
+Float.
+
+This controlls the buy price for all market item in only this zone.
+By default this value is on 100.0 so 100% of the buy price of an market item.
 
 ### "Stock"
 Map<String, Integer>.
