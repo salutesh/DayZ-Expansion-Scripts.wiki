@@ -7,26 +7,29 @@ All the trader objects and NPCs need to be placed in the servers missions direco
 
 Every trader object/NPC need the following configuration:
 
-    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|BallisticHelmet_Black,GorkaEJacket_Flat,GorkaPants_Flat,HikingBoots_Black,TacticalGloves_Black
+    <TraderEntityClassName>.<TraderFileName>|<Position>|<Orientation>|<Gear> trader definition (one line per trader entity)
+    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue
 
-* [String] ***ClassName.TraderName***
+* [String] ***TraderEntityClassName***
 
 The first section of this name includes the object/NPC class name (in this example ExpansionTraderDenis) and the traders configuration name (Weapons). We need to combine both parameters like in the example (ExpansionTraderDenis.Weapons) so this parameter is valid.
 The TraderName paramenter here need to be the same as one of the configured TraderName's from the trader settings files:
 For futher information abozut the trader settings please take a look at out wiki page for the trader settings:
 https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings#tradername
 
-* [Vector] ***Position***
+* [String] ***TraderEntityClassName***
 
-Position of the object/NPC in the world.
+* [Vector] ***TraderFileName***
 
-* [Vector] ***Directon***
+JSON file name (without JSON extension) in ExpansionMod\Traders in server profile. Determines what the trader can sell/buy.
+
+* [Vector] ***Orientation***
 
 The direction the object/npc will faceing.
 
-* [Array String] ***Gear and Attachments***
+* [Array String] ***Gear***
 
-This controlls the gear the NPC will wear at the end when he has been placed in the world.
+List of items that should be in trader entity's inventory (i.e. clothes), delimited by comma (,). Attachment on items are possible by separating them from the main item with a plus sign +. E.g. BeanieHat_Pink,Jeans_Blue,TShirt_Red,AKM+Mag_AKM_30Rnd+KobraOptic,Mag_AKM_30Rnd (note that giving weapons to traders will only work correctly for eAI traders)
 ***Do not spawn any weapons on NPCs if you dont use the AI version of the NPCs.***
 
 
