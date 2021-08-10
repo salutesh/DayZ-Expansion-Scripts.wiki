@@ -1,9 +1,13 @@
-If you plan in using a different currency then the Nuggest and Bars we provide by default with the Expansion Core mod then you
-need to do some slight adjustments on the Exchange Market settings as also on the Trader settings files to get them working as indended:
+If you plan on using different currency (or currencies) than the gold/silver bars and nuggets we provide by default with the Expansion Core mod, then you
+need to make some slight adjustments to the Exchange category configuration as well as the individual Trader settings files.
 
 # Exchange/Currency Settings
 
-To define the worth values for you currency you need to define them for each currency item that you plan to use in the Market Exchange category located in your servers profile directory (YOURS_SERVER_PROFILE_DIRECTORY/ExpansionMod/Market/Exchange.JSON):
+To define the values for your currencies, you need to add each currency item that you plan to use to the Exchange category located in your servers profile directory (YOUR_SERVER_PROFILE_DIRECTORY/ExpansionMod/Market/Exchange.JSON). Note that you can have several exchanges with different currencies if desired, the only requirement is that each category JSON filename must start with the string "Exchange" (without quotes, case insensitive) so it can be recognized by the system.
+
+You can define as many currency items as you want/need here. There is no limit.
+
+Example:
 
     {
         "m_Version": 4,
@@ -52,33 +56,32 @@ To define the worth values for you currency you need to define them for each cur
         ]
     }
 
-* ***ClassName***
+`ClassName`
 
 The class name of the currency item you want to add.
-Does not need to be typed in lowercase like in the example above but will be converted to lowercase once this file has been loaded by the server. 
+Case insensitive, does not need to be lowercase like in the example above. 
 
-* ***MaxPriceThreshold and MinPriceThreshold***
+`MaxPriceThreshold` and `MinPriceThreshold`
 
-Defines the worth of the item.
-MaxPriceThreshold and MinPriceThreshold always need to have the same values like in the example above but  you can use and define as many currency
-as you want here. There is no limit.
+Defines the value of the item.
 
-* ***MaxStockThreshold and MinStockThreshold***
+MaxPriceThreshold and MinPriceThreshold always need to have the same values like in the example above.
 
-Need to be 1 or the item will not be recogniced as a static market item that can be used as a currency!
+`MaxStockThreshold` and `MinStockThreshold`
 
-* ***PurchaseType***
+Needs to be 1, or else the exchange of currency at an exchange trader will not work as expected!
 
-Need to be 0 for currency items!
+`PurchaseType`
 
-Leave the other parameters empty like in the example above as we dont need them for currency.
+Needs to be 0 for currency items!
+
+Leave the other parameters empty, like in the example above, as we don't need them for currency.
 
 # Trader Settings
 
-To define on what kind of trader type the currency can be used we need to add the disired curreny items to the Currencies array of each trader
-where we want to allow players to use it.
-The Market Trader settings files are located in your servers profile directory (YOURS_SERVER_PROFILE_DIRECTORY/ExpansionMod/Traders/).
-For further information about the trader settings please take a look at the Wiki page for these settings:
+To define which type of currency will be accepted by each trader, we need to add the desired currency items to the `Currencies` array of the individual traders.
+The Market Trader settings files are located in your servers profile directory (YOUR_SERVER_PROFILE_DIRECTORY/ExpansionMod/Traders/).
+For further information about the trader settings, please take a look at this Wiki page:
 
 https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings
 
