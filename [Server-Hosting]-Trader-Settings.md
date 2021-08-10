@@ -14,7 +14,7 @@ Contains the .json file name of the trader setting file, always has to be the sa
 We use this name to get this configuration of the trader when ever we create the trader object/NPC.
 For further information please take a look at the setup guide for the trader object's/NPC's:
 
-https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setup-Trader-Object's-NPC's
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Object's-NPC's
 
 ### "TraderName"
 String
