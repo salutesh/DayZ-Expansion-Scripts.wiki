@@ -17,6 +17,11 @@ String.
 
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
+### `TraderIcon`
+String.
+
+Icon of the trader that will be displayed on the top of the market menu when using this trader. You can find a list of valid icon IDs at (TODO: Add link here)
+
 ### `"Currencies"`
 Array [String].
 
