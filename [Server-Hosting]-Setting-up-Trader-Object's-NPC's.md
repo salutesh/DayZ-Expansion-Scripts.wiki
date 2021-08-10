@@ -12,9 +12,9 @@ Every trader object/NPC need the following configuration:
 
 * [String] ***TraderEntityClassName***
 
-The first section of this name includes the object/NPC class name (in this example ExpansionTraderDenis) and the traders configuration name (Weapons). We need to combine both parameters like in the example (ExpansionTraderDenis.Weapons) so this parameter is valid.
-The TraderName paramenter here need to be the same as one of the configured TraderName's from the trader settings files:
-For futher information abozut the trader settings please take a look at out wiki page for the trader settings:
+The first section of this name includes the object/NPC class name (in this example ExpansionTraderDenis) and the traders configuration file name (Weapons). We need to combine both parameters like in the example (ExpansionTraderDenis.Weapons) so this parameter is valid.
+The TraderFileName paramenter here need to be the same as one of the configured trader JSON files from the trader settings folder.
+For futher information about the trader settings please take a look at out wiki page for the trader settings:
 https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings#m_filename
 
 * [String] ***TraderEntityClassName***
