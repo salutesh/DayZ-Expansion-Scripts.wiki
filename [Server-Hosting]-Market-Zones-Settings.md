@@ -7,11 +7,6 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"m_FileName"`
-String.
-
-Contains the .json file name of the market zone setting file, always has to be the same as the file name.
-
 ### `"m_ZoneName"`
 String.
 
