@@ -1,50 +1,54 @@
-Last updated the 22th of June 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated 2021-08-10 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
-### "m_Version"
+### `"m_Version"`
 Integer.
 
-Contains the current setting version number, never change this value unless you know what you are doing.
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### "m_FileName"
+### `"m_FileName"`
 String.
 
 Contains the .json file name of the market zone setting file, always has to be the same as the file name.
 
-### "m_ZoneName"
+### `"m_ZoneName"`
 String.
 
-Market zone name, can be what ever you want.
+Market zone name, can be what ever you want. Currently only used for debug logging.
 
-### "m_DisplayName"
+### `"m_DisplayName"`
 String.
 
-Market zone display name, can be what ever you want. So far this gets displayed no where.
+Market zone display name, can be what ever you want. Used for logging.
 
-### "Position"
+### `"Position"`
 Vector.
 
-Center vector position of the market zone in the work.
-This will be used to define and calculate the trader zone in the world.
+Center position of the market zone in the game world.
 
-### "Radius"
+### `"Radius"`
 Float.
 
-Radius of the market zone.
-This will be used to defiine and set the size of the trader zone in the world.
+Used to define the size of the trader zone in the game world.
 
-### "PricePercent"
+### `"BuyPricePercent"`
 Float.
 
-This controlls the buy price for all market item in only this zone.
-By default this value is on 100.0 so 100% of the buy price of an market item.
+This controls the buy price for all market items in this specific zone.
+By default this value is 100% of the buy price as calculated from an item's stock, min price, max price, and min/max stock thresholds (see market categories settings).
 
-### "Stock"
+### `"SellPricePercent"`
+Float.
+
+This controls the sell price for all market items in this specific zone.
+By default this value is -1.0, meaning the global value from market settings will be used, but can be overridden by setting this to the desired percentage.
+
+### `"Stock"`
 Map<String, Integer>.
 
-This map contains all the items that can be purchased in this market zone and contains the current stock of the item.
-You can set a default stock for each item or set them to 0 for a empty stock.
+Contains all the items that can be purchased in this market zone and the current stock of each item.
+You can set the stock for each individual item or set it to 0 (meaning traders in this zone will only start selling the item after players have sold at least one of the respective item to the trader).
 
 # Raw files
 
