@@ -1,11 +1,11 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
-The Expasnion Mod Market system is a player driven and stock based market system where players can gear up for there next great adventure or get rid of there loot for the exchange of a currency. 
+The Expansion Mod Market is a player driven and stock based market system where players can gear up for their next great adventure, or get rid of unneeded loot in exchange for currency. 
 
-Everything from the prices to the stock, the content of each trader and much more can be configured and controlled by the server hosters.
+Everything from the prices to the stock, the items each trader has and much more can be configured and controlled by the server hosters.
 
 # Market Settings
-For more detailed information of all the settings you can change on the market please visit the following links:  
+For more detailed information of all the settings you can change on the market, please visit the following links:  
 
 [[Server Hosting] General Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)  
 
