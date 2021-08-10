@@ -16,9 +16,9 @@ For more detailed information of all the settings you can change on the market, 
 [[Server Hosting] Market Zones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
 
 # Mission Setup
-[[Server Hosting] Setup Trader Object's/NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
+[[Server Hosting] Setup Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
 
 [[Server Hosting] Setting up Custom Market Currencies](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies)
 
 # Market Modding
-[[Modding] Create custom Expansion Trader Object's NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Create-custom-Expansion-Trader-Object's-NPC's)
+[[Modding] Creating Custom Expansion Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
