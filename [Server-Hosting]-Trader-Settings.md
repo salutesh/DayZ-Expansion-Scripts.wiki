@@ -33,9 +33,9 @@ The integer value controls whether an item can be only be bought (`0`), bought a
 ***
 
 
-For further information please take a look at the setup guide for the trader objects/NPCs:
+For further information please take a look at the setup guide for the trader entities/NPCs:
 
-https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Object's-NPC's
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs
 
 # Raw files
 
