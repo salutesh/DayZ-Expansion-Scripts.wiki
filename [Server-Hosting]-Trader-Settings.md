@@ -1,40 +1,41 @@
-Last updated the 22th of June 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated 2021-08-10 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
-### "m_Version"
-Integer
+### `"m_Version"`
+Integer.
 
-Contains the current setting version number, never change this value unless you know what you are doing.
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### "m_FileName"
-String
+### `"TraderName"`
+String.
 
-Contains the .json file name of the trader setting file, always has to be the same as the file name.
-We use this name to get this configuration of the trader when ever we create the trader object/NPC.
-For further information please take a look at the setup guide for the trader object's/NPC's:
+Currently used to choose a trader icon in the market menu and for logging.
 
-https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Object's-NPC's
-
-### "TraderName"
-String
-
-### "DisplayName"
-String
+### `"DisplayName"`
+String.
 
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
-### "Currencies"
-Array [String]
+### `"Currencies"`
+Array [String].
 
-Class names of the currency items this trader will accept. Need to be a valid currency item with a configuration in
-the exchange class.
+Class names of the currency items this trader will accept. Needs to be a valid currency item with a configuration in
+an Exchange market category (ExpansionMod\Market\Exchange.JSON).
 
-### "Items"
-Map [String, Bool]
+### `"Items"`
+Map [String, Integer].
 
-A map array of items the trader will display when using this trader.
-The bolean controlls when ever the item also can be sold to this trader or not.
+A list of items the trader can sell/buy.
+The integer value controls whether an item can be only be bought (`0`), bought and sold (`1`), or only sold (`2`) at this specific trader.
+
+
+***
+
+
+For further information please take a look at the setup guide for the trader objects/NPCs:
+
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Object's-NPC's
 
 # Raw files
 
