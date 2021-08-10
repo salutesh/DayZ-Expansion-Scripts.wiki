@@ -17,10 +17,10 @@ String.
 
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
-### `TraderIcon`
+### `"TraderIcon"`
 String.
 
-Icon of the trader that will be displayed on the top of the market menu when using this trader. You can find a list of valid icon IDs at (TODO: Add link here)
+Icon of the trader that will be displayed on the top of the market menu when using this trader. You can find a list of valid icon names at https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers#m_iconname
 
 ### `"Currencies"`
 Array [String].
