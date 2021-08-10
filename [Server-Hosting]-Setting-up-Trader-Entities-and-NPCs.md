@@ -14,7 +14,7 @@ Every trader entity/NPC needs an entry (one line per trader entity) in one or se
 
 Example:
 
-    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue,BeanieHat_Red
+    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue
 
 `TraderEntityClassName`
 
