@@ -46,7 +46,7 @@ String. Parameter for the logo of the server. Need to be in EDDS format and insi
 ### "RuleCategories"
 Array. This where you will organize and list your rules for your server. A guide will be available later.
 
-Example:
+Example provided by The_13abyKnight:
 ```
 ...
 "CreateBookmarks": 0,
