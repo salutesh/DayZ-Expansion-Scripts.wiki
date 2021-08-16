@@ -56,7 +56,7 @@
 
 - [Modders Support and Requests](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Modders-Support-and-Requests)
 
-- [Create custom Expansion Trader Object's NPC's]https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
+- [Create custom Expansion Trader Object's NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
 
 # Server Hosting:
 
