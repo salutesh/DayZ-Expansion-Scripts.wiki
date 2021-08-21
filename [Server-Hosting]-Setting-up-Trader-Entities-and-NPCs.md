@@ -1,6 +1,6 @@
 **IMPORTANT:**
 
-To enable loading of trader NPCs, use an Expansion mission and set `loadTraderNPCs` to `true` in your **Expansion.`<MapName>`\init.c**!
+To enable loading of trader entities/NPCs, use an Expansion mission and set `loadTraderNPCs` to `true` in your **Expansion.`<MapName>`\init.c**!
 
 All trader entities/NPCs need to be configured using `.map` files in one of the following directories:
 
