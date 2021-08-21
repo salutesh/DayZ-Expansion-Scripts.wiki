@@ -1,11 +1,5 @@
 ![airdrop](https://i.imgur.com/TZpLHYq.png)
 
-# DISCLAIMER
-Since the latest Expansion update (1.5.1195 for DayZ 1.11), the airdrop system have been changed quite a lot. This tutorial is now outdated for some parts.
-
-I will write a updated version when I will have the time to work on this !
-
-
 ## Adding a airdrop
 
 First go to your server Expansion settings and open the MissionSettings.json file `\Profile (or config)\ExpansionMod\Settings`
@@ -32,68 +26,79 @@ Now go to `\Profile (or config)\ExpansionMod\Missions` and create a file with th
 ## Configuring a airdrop
 
 Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the following lines :
-```
+```json
 {
     "Enabled": 1,
-    "Weight": 150,
+    "Weight": 294.0,
     "MissionMaxTime": 1200,
     "MissionName": "Name_of_my_mission",
     "Difficulty": 0,
     "Objective": 0,
     "Reward": "",
     "ShowNotification": 1,
-    "Height": 750,
-    "Speed": 25,
-    "Container": "ExpansionAirdropContainer_Military",
+    "Height": 450.0,
+    "Speed": 25.0,
+    "Container": "ExpansionAirdropContainer",
     "DropLocation": {
-        "x": 5043,
-        "Z": 2505,
-        "Name": "Name to display",
-        "Radius": 100
+        "x": 5043.0,
+        "z": 2505.0,
+        "Name": "My Location Name I will display on the notification",
+        "Radius": 100.0
     },
     "Loot": [
-    {
-        "Name": "AK74",
-        "Variants": [],
-        "Attachments": [
-            "KobraOptic",
-            "AK_WoodHndgrd",
-            "AK74_WoodBttstck"
-        ],
-        "Chance": 0.30
-    },
-    {
-        "Name": "MedicalScrubsHat_Blue",
-        "Variants": [
-            {
-                "Chance": 0.33333,
-                "Name": "MedicalScrubsHat_White"
-            },
-            {
-                "Chance": 0.33333,
-                "Name": "MedicalScrubsHat_Green"
-            }
-        ],
-        "Attachments": [],
-        "Chance": 0.24
-    },
-    {
-        "Name": "Bear_Pink",
-        "Variants": [],
-        "Attachments": [],
-        "Chance": 0.70
-    }
-
+        {
+            "Name": "AKS74U",
+            "Attachments": [
+                "AKS74U_Bttstck"
+            ],
+            "Chance": 0.07999999821186066,
+            "Variants": [],
+            "Max": -1
+        },
+        {
+            "Name": "FirstAidKit",
+            "Attachments": [
+                "BandageDressing",
+                "BandageDressing",
+                "BandageDressing",
+                "BandageDressing",
+                "BandageDressing",
+                "BandageDressing"
+            ],
+            "Chance": 0.3799999952316284,
+            "Variants": [
+                {
+                    "Name": "FirstAidKit",
+                    "Attachments": [
+                        "BandageDressing",
+                        "SalineBagIV"
+                    ],
+                    "Chance": 0.13157899677753449
+                },
+                {
+                    "Name": "FirstAidKit",
+                    "Attachments": [],
+                    "Chance": 0.13157899677753449
+                }
+            ],
+            "Max": -1
+        },
+        {
+            "Name": "Bear_Pink",
+            "Attachments": [],
+            "Chance": 0.70,
+            "Variants": [],
+            "Max": 2
+        }
     ],
     "Infected": [
-        "ZmbM_HermitSkinny_Base",
         "ZmbM_HermitSkinny_Beige",
         "ZmbM_HermitSkinny_Black",
         "ZmbM_HermitSkinny_Green",
         "ZmbM_HermitSkinny_Red"
     ],
-    "ItemCount": 5,
-    "InfectedCount": 10
+    "ItemCount": 30,
+    "InfectedCount": 25
 }
 ```
 ### "Weight"
@@ -135,6 +140,49 @@ Array. Where the airdrop will be dropped, what name will be displayed in the not
 
 ### "Loot"
 What loot could spawn inside the airdrop. You have to give the Name of the Classname, his chance of spawning (1.00 = 100%) and his attachements if you want it to spawn with items attached to it. Please make sure the last `}` of the loot list doesn't have the `,` in `},` like in the example !
+
+In a quick glance, this is how it can look like.
+```json
+{
+    "Name": "My_ClassName",
+    "Attachments": [],
+    "Chance": 0.5,
+    "Variants": [],
+    "Max": 10
+}
+```
+
+But if we want to go more complex with attachments on the items and variants (so we don't write the same config for the same item but with different colors for example)
+```json
+{
+    "Name": "My_ClassName",
+    "Attachments": [
+        "classname_withaCommaAtTheEnd",
+        "classname_withaCommaAtTheEnd",
+        "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
+    ],
+    "Chance": 0.07,
+    "Variants": [
+        {
+            "Name": "My_ClassName",
+            "Attachments": [
+                "classname_withaCommaAtTheEnd",
+                "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
+            ],
+            "Chance": 0.13157899677753449
+        },
+        {
+            "Name": "My_ClassName",
+            "Attachments": [
+                "classname_withaCommaAtTheEnd",
+                "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
+            ],
+            "Chance": 0.13157899677753449
+        }
+    ],
+    "Max": -1
+}
+```
 
 ### "Infected"
 A list of AI that will spawn around the airdrop once landed. Zombies or animals for example.
