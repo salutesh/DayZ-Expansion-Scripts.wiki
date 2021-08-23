@@ -112,6 +112,57 @@ Bool.
 - 0 = The player will not get his kit after building his territory flag.
 - 1 = The player will get his kit back after building the first stage of the territory flag.
 
+### "BuildZoneRequiredCustomMessage"
+String. The message that gets displayed to players when the try to build in a non build zone.
+
+### "BuildZoneRequiredCustomMessage"
+Array of non building zones.
+
+Example:
+
+    "Zones": [
+        {
+            "Name": "Airstrip Trader",
+            "Center": [
+                6305.0,
+                26.0,
+                9521.0
+            ],
+            "Radius": 4000.0,
+            "Items": [],
+            "IsWhitelist": 1,
+            "CustomMessage": ""
+        },
+        {
+            "Name": "Jalovisko Trader Camp",
+            "Center": [
+                8583.669921875,
+                29.0,
+                10515.0
+            ],
+            "Radius": 2000.0,
+            "Items": [],
+            "IsWhitelist": 1,
+            "CustomMessage": ""
+        },
+        {
+            "Name": "Tara Harbor Boat Trader",
+            "Center": [
+                8043.4501953125,
+                10.0,
+                7593.4501953125
+            ],
+            "Radius": 2000.0,
+            "Items": [],
+            "IsWhitelist": 1,
+            "CustomMessage": ""
+        }
+    ],
+
+### "ZonesAreNoBuildZones"
+Bool. If enabled the configured non building zones are marking the areas where players cant build.
+If disabled the zones are building zones, witch means players can only build in the configured zones.
+
 Since this is currently the last setting you don't need the comma at the end !
 
 # Raw file
