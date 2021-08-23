@@ -2,11 +2,15 @@
 
 ## Downloading the mods
 - [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
-- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768)
+- [Dabs Framework](https://steamcommunity.com/workshop/filedetails/?id=2545327648)
+- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768) (required if you use DayZ-Expansion-Bundle or DayZ-Expansion)
 - [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
 - [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222)
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
-- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
+- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322) (required if you use DayZ-Expansion-Bundle, DayZ-Expansion or DayZ-Expansion-Vehicles)
+- [DayZ-Expansion-Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
+- [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799) (required if you use DayZ-Expansion)
+- [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) (this mod is a bundle of expansion mods, however DayZ-Expansion-Licensed is not included so you will still need it)
 
 **Download and install the mods listed above** where your server is installed (as shown in the first picture).
 
@@ -18,7 +22,7 @@ Inside each mods you should find a "key" folder with a bikey for each mods (if t
 
 Now you need to add the mods to your mod list. You maybe have a panel to load a mod in your server. But if this is not the case, you will probably need to edit a command line. Something similar to this:
 
-`-mod=@CF;@Community-Online-Tools;@DayZ-Expansion-Core;@DayZ-Expansion;@DayZ-Expansion-Vehicles;@DayZ-Expansion-Licensed`
+`-mod=@CF;@Community-Online-Tools;@DayZ-Expansion-Core;@DayZ-Expansion;@DayZ-Expansion-Book;@DayZ-Expansion-Market;@DayZ-Expansion-Vehicles;@DayZ-Expansion-Licensed`
 
 Make sure they all have the same name in this command line than in your server directory root. If a mod folder is named Community-Online-Tools, the command line will need to have the same name.
 
