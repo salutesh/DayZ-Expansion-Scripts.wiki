@@ -135,6 +135,8 @@ String. What container will be used for the airdrop. By default you can choose b
 * ExpansionAirdropContainer_Medical
 * ExpansionAirdropContainer
 
+Please note, if the name is "Random" it will ignore all the parameters and will use randomly one of the presets configured in your airdropsettings.json
+
 ### "DropLocation"
 Array. Where the airdrop will be dropped, what name will be displayed in the notification "Airdrop have been dropped at MyNameHere" and the radius is where the airdrop should land around the coordinates given.
 
