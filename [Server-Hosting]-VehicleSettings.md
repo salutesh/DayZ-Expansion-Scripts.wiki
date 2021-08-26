@@ -84,14 +84,14 @@ Bool.
 
 ### "DisableVehicleDamage"
 Bool.
-- 0 = The Vehicles can take damage from anything.
-- 1 = The vehicles can't take damage from impact and won't knock out the crew (not bullet proof)
+- 0 = The Vehicles can take damage from anything (collision damage multipliers apply).
+- 1 = The vehicles can't take damage (collision and bullet proof)
 
 ### "VehicleCrewDamageMultiplier"
-Float. Damage multiplier for the crew. How fast they will blackout or die. 1 is default and 0 is no damage
+Float. Collision damage multiplier for the crew. How fast they will blackout or die. 0 is no damage, 1 is vanilla damage, above 1 is stronger than vanilla.
 
 ### "VehicleSpeedDamageMultiplier"
-Float. Damage multiplier for the speed of the car. Above 0 is weaker and below 0 is stronger.
+Float. Collision damage multiplier for the speed of the car. 0 is no damage, 1 is vanilla damage, above 1 is stronger than vanilla.
 
 # Raw file
 
