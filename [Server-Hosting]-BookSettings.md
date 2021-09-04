@@ -153,6 +153,41 @@ String. You can also use this setting to display a custom secondary information 
 ]
 ```
 
+### `"Links"`
+Array. Contain a list of social links.
+
+### `"Links"` -> `"Name"`
+String. The name to display
+
+### `"Links"` -> `"URL"`
+String. The URL used for this link
+
+### `"Links"` -> `"IconName"`
+String. The icon to display. A list will be provided later
+
+### `"Links"` -> `"IconColor"`
+String. The color of the icon
+
+Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want to apply on your Icon!
+
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
+
+- R: Red
+- G: Green
+- B: Blue
+- A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
+
+You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
+
+```json
+{
+    "Name": "Feedback",
+    "URL": "https://exp.thurston.pw/",
+    "IconName": "Forums",
+    "IconColor": -14473430
+}
+```
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/BookSettings.json
