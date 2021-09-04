@@ -38,4 +38,4 @@ Please make sure the last } of the loot list doesn't have the , in }, like in th
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/AirdropSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/AirdropSettings.json
