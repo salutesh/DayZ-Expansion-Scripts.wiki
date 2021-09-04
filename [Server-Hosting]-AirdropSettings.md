@@ -4,35 +4,94 @@ NOTE: Since DayZ 1.11 we have released a update changing a lot of things with th
 
 ***
 
-### "ServerMarkerOnDropLocation"
+### `"m_Version"`
+Integer.
+
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
+
+### `"ServerMarkerOnDropLocation"`
 Bool.
+
 - 0 = No marker will be created to show the exact location of the airdrop drop point.
 - 1 = The server will create a marker on the map on the airdrop drop location (where the crate will land).
 
-### "Server3DMarkerOnDropLocation"
+### `"Server3DMarkerOnDropLocation"`
 Bool. If "ServerMarkerOnDropLocation" is set to 0 you can ignore this setting.
+
 - 0 = The marker will not be displayed in 3D.
 - 1 = The marker will be also in 3D.
 
-### "ShowAirdropTypeOnMarker"
+### `"ShowAirdropTypeOnMarker"`
 Bool. If "ServerMarkerOnDropLocation" is set to 0 you can ignore this setting.
+
 - 0 = The marker name will not have the airdrop type in his name.
 - 1 = The marker name will specify what type of airdrop it is (Military, Medical, Basebuilding for example).
 
-### "Height"
+### `"HeightIsRelativeToGroundLevel"`
+Bool.
+
+- 0 = The plane will not try to adapt his altitude based on the elevation of the ground.
+- 1 = The plane will try to adapt his altitude based on the elevation of the ground.
+
+### `"Height"`
 Float. The altitude the plane will fly at.
 
-### "Speed"
+### `"FollowTerrainFraction"`
+Float. From 0 to 1. How accurate the plane will follow the ground elevation (if HeightIsRelativeToGroundLevel is set to 1)
+
+### `"Speed"`
 Float. The speed of the plane. This will not change the speed of the crate falling.
 
-### "ItemCount"
-The amount of items the dropped crate will have.
+### `"Radius"`
+Float. The radius in meters where the plane will drop the crate.
 
-### "Containers"
-What loot could spawn inside this classname.
+### `"InfectedSpawnRadius"`
+Float. The radius in meters where the infecteds will spawn around the crate once landed.
+
+### `"InfectedSpawnInterval"`
+Float. Time in ms before another infected spawn.
+
+### `"ItemCount"`
+Float. The amount of items the dropped crate will have.
+
+### `"Containers"`
+Array. A list of airdrop containers with their loot and types of infecteds.
+
+### `"Containers"` -> `"Container"`
+String. The classname of the container.
+
+### `"Containers"` -> `"Usage"`
+Integrer.
+
+0 = missions & player called (can be spawned in RANDOM airdrops and by players)
+1 = only missions (can only be spawned in RANDOM airdrops)
+2 = only player called
+
+### `"Containers"` -> `"Weight"`
+Float. The classname of the container.
+
+### `"Containers"` -> `"Loot"`
+Array. A list of items that can spawn in this crate
 - Name: You have to give the exact Classname of the item
 - Attachments: his attachements if you want it to spawn with items attached to it.
 - Chance: The chance of spawning (1.00 = 100% and 0.00 = 0%)
+- Variants: Variants of the items. It could be different colors of the same item, or different attachments for the same gun.
+- Max: The maximum amount of time this item is allowed to be spawned in the container. -1 will skip this condition
+
+### `"Containers"` -> `"Infected"`
+Array. A list of infected classnames
+
+### `"Containers"` -> `"ItemCount"`
+Integrer. How many items can spawn in this container
+
+### `"Containers"` -> `"InfectedCount"`
+Integrer. How many infecteds can spawn at this container
+
+### `"Containers"` -> `"SpawnInfectedForPlayerCalledDrops"`
+Boolean.
+
+- 0 = Infecteds won't spawn if it's a player called airdrop
+- 1 = Infecteds will also spawn if it's a player called airdrop
 
 Please make sure the last } of the loot list doesn't have the , in }, like in the example !
 
