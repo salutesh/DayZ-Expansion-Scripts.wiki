@@ -1,5 +1,5 @@
 In your vehiclename.c add the following :
-
+```c
 	#ifdef EXPANSIONMODVEHICLE
 	override bool CanObjectAttach( Object obj )
 	{
@@ -19,7 +19,7 @@ In your vehiclename.c add the following :
 		return false;
 	}
 	#endif
-
+```
 Here is an example from our UAZ car !
 
 ![CanObjectAttach example](https://i.imgur.com/JoSRgNm.png)
