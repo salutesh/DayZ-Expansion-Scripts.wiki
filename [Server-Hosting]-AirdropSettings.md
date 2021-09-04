@@ -1,6 +1,4 @@
-Last updated the 18th of September 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
-
-NOTE: Since DayZ 1.11 we have released a update changing a lot of things with this file. This page is now uncomplete and will be updated as soon as I can
+Last updated the 04th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
