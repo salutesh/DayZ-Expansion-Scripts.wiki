@@ -224,6 +224,37 @@ String. A paragraph.
 ]
 ```
 
+### `"CraftingCategories"`
+Array. A list of crafting categories.
+
+### `"CraftingCategories"` -> `"CategoryName"`
+String. The title of this category.
+
+### `"DescrCraftingCategoriesptions"` -> `"Results"`
+Array. A list of craftable items for this category
+
+```json
+"CraftingCategories": [
+    {
+        "CategoryName": "The three must know crafts",
+        "Results": [
+            "fireplace",
+            "splint",
+            "improvisedsuppressor"
+        ]
+    },
+    {
+        "CategoryName": "Fishing",
+        "Results": [
+            "bait",
+            "bonebait",
+            "bonehook",
+            "improvisedfishingrod"
+        ]
+    }
+]
+```
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/BookSettings.json
