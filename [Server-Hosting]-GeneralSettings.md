@@ -1,4 +1,4 @@
-Last updated the 8th of January 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -154,6 +154,35 @@ Bool.
 
 - 0 = The news feed in the pause menu will be removed
 - 1 = The news feed in the pause menu will be enabled
+
+### `"SystemChatColor"`
+Integrer. Chat color of the System side chat
+
+### `"AdminChatColor"`
+Integrer. Chat color of the System admin chat
+
+### `"GlobalChatColor"`
+Integrer. Chat color of the System global chat
+
+### `"DirectChatColor"`
+Integrer. Chat color of the System direct (local) chat
+
+### `"PartyChatColor"`
+Integrer. Chat color of the System party chat
+
+### `"TransmitterChatColor"`
+Integrer. Chat color of the System Transmitter (PE announcer) chat
+
+Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want!
+
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
+
+- R: Red
+- G: Green
+- B: Blue
+- A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
+
+You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
 
 # Raw file
 
