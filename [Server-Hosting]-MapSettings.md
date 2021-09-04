@@ -108,6 +108,38 @@ Bool.
 
 Array. Allow server owners to display server markers on the map. See [this tutorial](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers) for more explaination.
 
+### `"EnableHUDCompass"`
+Bool.
+
+- 0 = The HUD compass will be disabled
+- 1 = Players will have a HUD compass on the top of their screen.
+
+### `"NeedCompassItemForHUDCompass"`
+Bool.
+
+- 0 = The Item compass is not needed
+- 1 = To see the HUD compass, the player need a compass in his inventory
+
+### `"NeedGPSItemForHUDCompass"`
+Bool.
+
+- 0 = The Item GPS is not needed
+- 1 = To see the HUD compass, the player need a GPS in his inventory
+
+### `"CompassColor"`
+Integrer. The color of the Compass HUD
+
+Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want!
+
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
+
+- R: Red
+- G: Green
+- B: Blue
+- A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
+
+You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/MapSettings.json
