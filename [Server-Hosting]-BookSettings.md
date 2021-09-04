@@ -166,7 +166,7 @@ String. The URL used for this link
 String. The icon to display. A list will be provided later
 
 ### `"Links"` -> `"IconColor"`
-String. The color of the icon
+Integrer. The color of the icon
 
 Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want to apply on your Icon!
 
@@ -186,6 +186,42 @@ You can use [this website to generate the RGBA color](https://htmlcolors.com/rgb
     "IconName": "Forums",
     "IconColor": -14473430
 }
+```
+
+### `"Descriptions"`
+Array. A list of description categories.
+
+### `"Descriptions"` -> `"CategoryName"`
+String. The title of this category.
+
+### `"Descriptions"` -> `"Descriptions"`
+Array. A list of description for this category
+
+### `"Descriptions"` -> `"Descriptions"` -> `"DescriptionText"`
+String. A paragraph.
+
+```json
+"Descriptions": [
+    {
+        "CategoryName": "My First Category",
+        "Descriptions": [
+            {
+                "DescriptionText": "My first paragraph !"
+            },
+            {
+                "DescriptionText": "And my second paragraph :)"
+            }
+        ]
+    },
+    {
+        "CategoryName": "My Second Category",
+        "Descriptions": [
+            {
+                "DescriptionText": "And this paragraph is in a new category"
+            }
+        ]
+    }
+]
 ```
 
 # Raw file
