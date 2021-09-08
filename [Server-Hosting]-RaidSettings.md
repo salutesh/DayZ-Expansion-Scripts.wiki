@@ -139,4 +139,4 @@ Integrer.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settins/RaidSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/RaidSettings.json
