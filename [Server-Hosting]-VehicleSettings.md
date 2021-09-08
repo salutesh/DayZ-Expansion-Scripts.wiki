@@ -7,7 +7,7 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"VehicleSync"` - Working in progress. Keep this setting to 1
+### `"VehicleSync"` - Work in progress. Keep this setting to 1
 Integrer.
 
 - 0 = Vehicles will be simulated by the Server and only the server.
