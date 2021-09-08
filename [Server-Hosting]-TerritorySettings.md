@@ -1,29 +1,37 @@
-Last updated the 20th of September 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 8th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
-### "EnableTerritories"
+
+### `"m_Version"`
+Integer.
+
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
+
+### `"EnableTerritories"`
 Bool.
+
 - 0 = The Territory flag will only have the vanilla functionnality.
 - 1 = Will enable Expansion Territory system.
 
-### "UseWholeMapForInviteList"
+### `"UseWholeMapForInviteList"`
 Bool.
+
 - 0 =  The player can only invite players in his territory if they are near him.
 - 1 = The player can invite anyone in his territory, even if they are on the other side of the map.
 
-### "TerritorySize"
+### `"TerritorySize"`
 Float. the radius of territory in meters.
 
-### "TerritoryPerimterSize"
+### `"TerritoryPerimterSize"`
 Float. A perimeter surrounding a territory to prevent other territories to be built in. It will prevent territories to overlap if the value set is the same as TerritorySize or higher.
 ![perimeter sheet](https://i.imgur.com/gJX5Ula.png)
 
-### "MaxMembersInTerritory"
+### `"MaxMembersInTerritory"`
 Integer. The max amount of members allowed per territories. If <= 0, unlimited territory size.
 
-### "MaxTerritoryPerPlayer"
+### `"MaxTerritoryPerPlayer"`
 Integer. The max amount of territories allowed per player. If <= 0, unlimited territory allowed.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/TerritorySettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/TerritorySettings.json
