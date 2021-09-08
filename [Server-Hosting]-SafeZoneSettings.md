@@ -1,33 +1,105 @@
-Last updated the 20th of September 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 8th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
-### "Enabled"
+### `"m_Version"`
+Integer.
+
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
+
+### `"Enabled"`
 Bool.
+
 - 0 = Safezones will be turned off.
 - 1 = Safezones will be enabled, however they still need to be configured.
 
-### "EnableVehicleinvincibleInsideSafeZone"
+### `"FrameRateCheckSafeZoneInMs"`
+Integrer. How often in ms the server need to check if the player is inside a Safezone.
+
+### `"CircleZones"`
+Array. A list of Circles Zones acting as safezones.
+
+```json
+{
+    "Type": 1,
+    "Center": [
+        3728.27001953125,
+        403.0,
+        6003.60009765625
+    ],
+    "Radius": 500.0
+}
+```
+
+### `"CircleZones"` -> `"Type"`
+Integrer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a CircleZones it's 1
+
+### `"CircleZones"` -> `"Center"`
+Vector. The position of the Zone in a 3D space (X,Y,Z)
+
+### `"CircleZones"` -> `"Radius"`
+Float. The size of this zone in meters.
+
+### `"PolygonZones"`
+Array. A list of Polygones Zones acting as safezones.
+
+```json
+{
+    "Type": 2,
+    "Positions": [
+        [
+            12288.900390625,
+            142.39999389648438,
+            12804.400390625
+        ],
+        [
+            12068.400390625,
+            139.8000030517578,
+            12923.400390625
+        ],
+        [
+            11680.599609375,
+            141.10000610351563,
+            12650.599609375
+        ],
+        [
+            11805.2998046875,
+            146.3000030517578,
+            12258.900390625
+        ],
+        [
+            12327.7001953125,
+            140.0,
+            12453.7998046875
+        ]
+    ]
+}
+```
+
+### `"PolygonZones"` -> `"Type"`
+Integrer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
+
+### `"PolygonZones"` -> `"Positions"`
+Array of Vectors. A list of positions of the Zone in a 3D space (X,Y,Z)
+
+### `"DisableVehicleDamageInSafeZone"`
 Bool.
+
 - 0 = Vehicles will take damage even when inside safezones.
 - 1 = Vehicles can't be damaged inside safezones.
 
-### "FrameRateCheckSafeZoneInMs"
-Integrer. How often in ms the server need to check if the player is inside a Safezone.
+### `"EnableForceSZCleanup"`
+Bool.
 
-### "CircleZones"
-Array. 
-- Type: Tell which type of safezone it is (circular or polygon) by indicating 1 or 2. For a CircleZones it's 1
-- Center: where the zone should be on the map
-- Radius: Size of the zone
+- 0 = Items on the ground won't be removed automatically if in a safezone (same faith for zombies).
+- 1 = Any items and zombies in a safezone will be removed.
 
-### "PolygonZones"
-Array.
-- Type: Tell which type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
-- Positions: A array of positions to draw this polygon.
-- CenterPolygon: where the zone should be on the map
-- RadiusPolygon: Size of the zone
+### `"ForceSZCleanupInterval"`
+Integrer. How often the items/zombies cleanup will be done in safezones. This time is in miliseconds (ms)
+
+### `"ItemLifetimeInSafeZone"`
+Integrer. Items spawning in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/SafeZoneSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SafeZoneSettings.json
