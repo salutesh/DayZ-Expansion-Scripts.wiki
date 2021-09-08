@@ -152,7 +152,7 @@ Array. List of positions
 },
 ```
 
-# Starting Gear
+# Starting Gear:
 ### `"EnableStartingGear"`
 Bool.
 
