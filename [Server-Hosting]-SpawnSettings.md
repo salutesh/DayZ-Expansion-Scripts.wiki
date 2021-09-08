@@ -1,19 +1,26 @@
-Last updated the 19th of November 2020 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 8th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
+### `"m_Version"`
+Integer.
+
+Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
+
 # Starting Clothing:
-### "EnableCustomClothing"
+### `"EnableCustomClothing"`
 Bool.
+
 - 0 = The player will spawn with the vanilla default clothing items attached to his character
 - 1 = The player will spawn with the configured clothing items in this file
 
-### "SetRandomHealth"
+### `"SetRandomHealth"`
 Bool.
+
 - 0 = All the clothing items with that the player spawns are in a pristine condition
 - 1 = All the clothing items with that the player spawns are in a random condition
 
-### "Headgear"
+### `"Headgear"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -21,7 +28,7 @@ Need to be headgear attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Glasses"
+### `"Glasses"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -29,7 +36,7 @@ Need to be eyewear attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Masks"
+### `"Masks"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -37,7 +44,7 @@ Need to masks attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Tops"
+### `"Tops"`
 Array.
 - List of class names used for custom clothing.
 
@@ -45,7 +52,7 @@ Need to be top/shirts/jackets attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Vests"
+### `"Vests"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -53,7 +60,7 @@ Need to be vests attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Gloves"
+### `"Gloves"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -61,7 +68,7 @@ Need to be gloves attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Pants"
+### `"Pants"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -69,7 +76,7 @@ Need to be pants/shorts attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Belts"
+### `"Belts"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -77,7 +84,7 @@ Need to be belt attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Shoes"
+### `"Shoes"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -85,7 +92,7 @@ Need to be shoes attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Armbands"
+### `"Armbands"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -93,7 +100,7 @@ Need to be armbands attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-### "Backpacks"
+### `"Backpacks"`
 Array.
 - List of class names used for the custom clothing.
 
@@ -101,135 +108,162 @@ Need to be backpacks attachments/items!
 If the array only contains one item class name it the characters will always spawn with this item when "UseCustomClothing" is enabled
 otherwise, the item will be selected randomly.
 
-
-# Starting Gear
-### "EnableStartingGear"
-Bool.
-- 0 = The player will spawn with the vanilla default gear.
-- 1 = The player will spawn with the configured gear in this file.
-
-### "UseUpperGear"
-Bool.
-- 0 = The "UpperGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "UpperGear" will be added into the inventory of the player in his Upper inventory (shirt inventory).
-
-### "UsePantsGear"
-Bool.
-- 0 = The "PantsGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "PantsGear" will be added into the inventory of the player in his Pant inventory.
-
-### "UseBackpackGear"
-Bool.
-- 0 = The "BackpackGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "BackpackGear" will be added into the inventory of the player in his backpack inventory.
-
-### "UseVestGear"
-Bool.
-- 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
-
-### "UseVestGear"
-Bool.
-- 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
-
-### "UsePrimaryWeapon"
-Bool.
-- 0 = The "PrimaryWeapon" will not be used. Player will not spawn with a primary weapon.
-- 1 = The item defined at "PrimaryWeapon" will be added into the inventory of the player in his primary weapon slot.
-
-### "UseSecondaryWeapon"
-Bool.
-- 0 = The "SecondaryWeapon" will not be used. Player will not spawn with a secondary weapon.
-- 1 = The item defined at "SecondaryWeapon" will be added into the inventory of the player in his secondary weapon slot.
-
-### "UpperGear"
-Array. 
-- List of class names used for the upper gear.
-
-### "PantsGear"
-Array. 
-- List of class names used for the pants gear.
-
-### "BackpackGear"
-Array.
-- List of class names used for the backpack gear.
-
-### "VestGear"
-Array.
-- List of class names used for the vest gear.
-
-### "PrimaryWeapon"
-Array.
-- Item that gets attached to the player's primary weapon slot. Need to be a Fire- or Meele Weapon like an Axe.
-
-### "PrimaryWeaponAttachments"
-Array.
-- List of class names used for the primary weapon.
-These items get attached to the player's primary weapon defined in the "PrimaryWeapon" config.
-Make sure the attachments fit on this weapon. If this weapon is a melee weapon it cant fit any attachments!
-
-### "SecondaryWeapon"
-Array.
-- Item that gets attached to the player's secondary weapon slot. Need to be a Fire- or Meele Weapon like an Axe.
-
-### "SecondaryWeaponAttachments"
-Array.
-- List of class names used for the secondary weapon.
-These items get attached to the player's secondary weapon defined in the "SecondaryWeapon" config.
-Make sure the attachments fit on this weapon. If this weapon is a melee weapon it cant fit any attachments!
-
-### "ApplyEnergySources"
-Bool.
-- 0 = Nothing happens here.
-- 1 = All gear items with that the player character spawned get a V9 batterie when they can fit and need one.
-
-### "SetRandomHealth"
-Bool.
-- 0 = All the gear items with that the player spawns are in a pristine condition.
-- 1 = All the gear items with that the player character spawned are in a random condition.
-
 # Spawn Selection:
 
-### "EnableSpawnSelection"
+### `"EnableSpawnSelection"`
 Bool.
+
 - 0 = Players will spawn randomly on the map like in vanilla.
 - 1 = Players will be able to choose where to spawn on the map according the config done bellow.
 
-### "SpawnSelectionScreenMenuID"
+### `"SpawnSelectionScreenMenuID"`
 Integrer. The ID of the menu. If you are a modder, it will allow you to create custom menus.
 
-### "SpawnOnTerritory"
+### `"SpawnOnTerritory"`
 Bool.
+
 - 0 = Players can't respawn at their territories.
 - 1 = You can respawn at your territory.
 
-### "SpawnLocations"
+### `"SpawnLocations"`
 Array. List of spawn locations
 
-### "Name"
+### `"Name"`
 String. The name of the location
 
-### "Positions"
+### `"Positions"`
 Array. List of positions
 
-    "SpawnLocations": [
-        {
-            "Name": "My Location Name",
-            "Positions": [
-                [
-                    100,    | Potential spawn 1
-                    2,      | If only one Position is set, the player will always spawn at this position
-                    50      | Also, the first spawn position will be used to create the 2d marker on the map
-                ],
-                [
-                    250,    |
-                    2.75,   | Potential spawn 2
-                    100     |
-                ]
-            ]
-        },
+```
+{
+    "Name": "My Location Name",
+    "Positions": [
+        [
+            100,    | Potential spawn 1
+            2,      | If only one Position is set, the player will always spawn at this position
+            50      | Also, the first spawn position will be used to create the 2d marker on the map
+        ],
+        [
+            250,    |
+            2.75,   | Potential spawn 2
+            100     |
+        ]
+    ]
+},
+```
+
+# Starting Gear
+### `"EnableStartingGear"`
+Bool.
+
+- 0 = The player will spawn with the vanilla default gear.
+- 1 = The player will spawn with the configured gear in this file.
+
+### `"UseUpperGear"`
+Bool.
+
+- 0 = The "UpperGear" will not be used. Nothing from this list will spawn on the player character.
+- 1 = The items from "UpperGear" will be added into the inventory of the player in his Upper inventory (shirt inventory).
+
+### `"UsePantsGear"`
+Bool.
+
+- 0 = The "PantsGear" will not be used. Nothing from this list will spawn on the player character.
+- 1 = The items from "PantsGear" will be added into the inventory of the player in his Pant inventory.
+
+### `"UseBackpackGear"`
+Bool.
+
+- 0 = The "BackpackGear" will not be used. Nothing from this list will spawn on the player character.
+- 1 = The items from "BackpackGear" will be added into the inventory of the player in his backpack inventory.
+
+### `"UseVestGear"`
+Bool.
+
+- 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
+- 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
+
+### `"UseVestGear"`
+Bool.
+
+- 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
+- 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
+
+### `"UsePrimaryWeapon"`
+Bool.
+
+- 0 = The "PrimaryWeapon" will not be used. Player will not spawn with a primary weapon.
+- 1 = The item defined at "PrimaryWeapon" will be added into the inventory of the player in his primary weapon slot.
+
+### `"UseSecondaryWeapon"`
+Bool.
+
+- 0 = The "SecondaryWeapon" will not be used. Player will not spawn with a secondary weapon.
+- 1 = The item defined at "SecondaryWeapon" will be added into the inventory of the player in his secondary weapon slot.
+
+### `"UpperGear"`
+Array. 
+- List of Items used for the upper gear.
+
+Example :
+
+```json
+{
+    "ClassName": "Rag",
+    "Quantity": 4,
+    "Attachments": []
+},
+{
+    "ClassName": "FNX45",
+    "Quantity": 1,
+    "Attachments": [
+        "Mag_FNX45_15Rnd",
+        "PistolSuppressor"
+    ]
+}
+```
+
+### `"PantsGear"`
+Array. 
+- List of Items used for the pants gear.
+
+### `"BackpackGear"`
+Array.
+- List of Items used for the backpack gear.
+
+### `"VestGear"`
+Array.
+- List of Items used for the vest gear.
+
+### `"PrimaryWeapon"`
+Array.
+- Item that gets attached to the player's primary weapon slot. Need to be a Fire- or Meele Weapon like an Axe.
+
+### `"SecondaryWeapon"`
+Array.
+- Item that gets attached to the player's secondary weapon slot. Need to be a Fire- or Meele Weapon like an Axe.
+
+### `"ApplyEnergySources"`
+Bool.
+
+- 0 = Nothing happens here.
+- 1 = All gear items with that the player character spawned get a V9 batterie when they can fit and need one.
+
+### `"SetRandomHealth"`
+Bool.
+
+- 0 = All the gear items with that the player spawns are in a pristine condition.
+- 1 = All the gear items with that the player character spawned are in a random condition.
+
+### `"SpawnHealthValue"`
+Integrer. How much Health (not the blood icon) the player will spawn with
+
+### `"SpawnEnergyValue"`
+Integrer. How much Energy (food) the player will spawn with
+
+### `"SpawnWaterValue"`
+Integrer. How much Water (thirst) the player will spawn with
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/SpawnSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SpawnSettings.json
