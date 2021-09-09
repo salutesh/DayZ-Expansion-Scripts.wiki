@@ -11,7 +11,7 @@ Inside this file you should have something similar after scrolling down a bit
 ![Map Settings File](https://i.imgur.com/dDqsQXM.png)
 
 ## How does it work ?
-
+```
     "SpawnLocations": [
         {
             "Name": "My Location Name",
@@ -33,23 +33,23 @@ Inside this file you should have something similar after scrolling down a bit
                 ]
             ]
         },
-
+```
 **REMOVE** the `,` from `},` to the last marker config (look at the [example](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers#some-examples-) at the end of the page).
 
 Same apply for the `],` !
 
-#### Name
+### `Name`
 
-The Name of the location
+The Name of the location which will be displayed while in the menu
 
-#### Positions
+### `Positions`
 
 It's the list of positions for this location. If only one position is available, the player will always spawns at this position.
 
 Also the first position (from top to bottom) will be the one used for the 2d marker preview while in the menu.
 
 ## Some examples !
-
+```json
     "SpawnLocations": [
         {
             "Name": "Svetloyarsk",
@@ -317,3 +317,4 @@ Also the first position (from top to bottom) will be the one used for the 2d mar
             ]
         }
     ]
+```
