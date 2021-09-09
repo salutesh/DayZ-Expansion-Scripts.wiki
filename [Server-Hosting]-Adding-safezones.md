@@ -88,7 +88,7 @@ Add the following lines:
 ```
 - Currently circular safezones can only be `Type` of "1".
 - `Center` is a array where you will need to specify the X Y Z coordinates of your safezone.
-- `Radius` is the size in other words of your safezone (meters).
+- `Radius` is the size of your safezone (meters).
 
 The easiest method we recommend you to do is to go at the location you want to add your safezone and open your admin tool to get this coordinates.
 
