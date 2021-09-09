@@ -41,17 +41,17 @@ Inside this file you should have something similar at the top of this file
 
 **REMOVE** the `,` for the last classname of each "list" of items you will make (look at the [example](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers#some-examples-) at the end of the page).
 
-### EnableCustomClothing
+### `EnableCustomClothing`
 Do we want to spawn with custom clothing ?
 - 1 = Yes, it will use the config from this file
 - 0 = No, it won't use the config from this file
 
-### SetRandomHealth
+### `SetRandomHealth`
 Do we want the clothing to spawn a bit damaged ? (value will be random between pristine and badly damaged, but never ruined)
 - 1 = Yes
 - 0 = No
 
-### EquipementSlots (for example Headgear)
+### `EquipementSlots` (for example Headgear)
 It will be a list of classnames. The player will have one of this items randomly from each lists.
 
 # Inventory Items
@@ -109,34 +109,35 @@ Inside this file you should have something similar near the end of this file
 
 Same applies for the },
 
-### EnableStartingGear
+### `EnableStartingGear`
 Do we want to spawn with custom gear ?
 - 1 = Yes, it will use the config from this file
 - 0 = No, it won't use the config from this file
 
-### UseXXXGear(for example UseUpperGear)
+### `UseXXXGear` (for example UseUpperGear)
 Do we want the gear to spawn in this inventory storage capacity (inside your vest, your backpack, pant, etc)
 - 1 = Will spawn the items configured in XXXGear (for example UpperGear)
 - 0 = Nothing will be spawned
 
-### UsePrimaryWeapon and UseSecondaryWeapon
+### `UsePrimaryWeapon` and `UseSecondaryWeapon`
 Same logic as for UseXXXGear but for the weapon right and left back slots where you can holster a rifle.
 
-### SetRandomHealth
+### `SetRandomHealth`
 Do we want the items to spawn a bit damaged ? (value will be random between pristine and badly damaged, but never ruined)
 - 1 = Yes
 - 0 = No
 
-### ApplyEnergySources
+### `ApplyEnergySources`
 Do we want items that use energy to be spawned with already a battery in it. For example a radio with a 9V battery.
 - 1 = Yes
 - 0 = No
 
-### EquipementSlots (for example UpperGear)
+### `EquipementSlots` (for example UpperGear)
 It will be a list of classnames. The player will spawn with all the items listed.
 
-### PrimaryWeapon and SecondaryWeapon
+### `PrimaryWeapon` and `SecondaryWeapon`
 They are not a list of classnames like we saw before, but this time one single classname config since we can holster on our right shoulder (and left shoulder). Only one item at the time. So it should look like this : 
+
 ```json
     "PrimaryWeapon":
         {
@@ -158,10 +159,10 @@ They are not a list of classnames like we saw before, but this time one single c
         }
 ```
 
-### SpawnHealthValue
+### `SpawnHealthValue`
 Very simple. 0 = dead. 100 = full life.
 
-### SpawnEnergyValue and SpawnWaterValue
+### `SpawnEnergyValue` and `SpawnWaterValue`
 A bit more confusing. 0 will be 0 but 100 won't mean 100%. In this case, assume being "full" is 2000.
 
 ## Some examples !
