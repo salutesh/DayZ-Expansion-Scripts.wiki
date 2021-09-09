@@ -18,18 +18,17 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 
 ### Server Hosting
 * [Server settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
-* [Setting up the server](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server)
-* [Setting up Admin Permissions and Tools](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
-* [Setting up the Server Book Tab - Buttons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BButtons%5D)
-* [Setting up the Server Book Tab - Description](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BDescription%5D)
-* [Setting up the Rule Book Tab](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Rule-Book-Tab)
-* [Setting up Spawn Selection](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Selection)
-* [Setting up Spawn Gear](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Gear)
+* [How to setup a server with Expansion](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server)
+* [Community Online tool, How to be Admin and more](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
+* [How to configure the Expansion Book](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Book)
+* [How to configure the Expansion Market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Market)
+* [How to configure the Expansion Map Markers](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers)
+* [How to configure the Expansion Safezone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Safezone)
+* [How to configure the Expansion NoBuildZone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-NoBuildZone)
+* [How to configure the Expansion SpawnSelection and Gear](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-SpawnSelection-and-Gear)
 * [Updating your mapping to the new method](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Updating-your-mapping-to-the-new-method)
 * [Adding custom map objects](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-mapping)
 * [Adding custom airdrops](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
-* [Adding Safezones](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-safezones)
-* [Adding Server Markers](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers)
 * [Trader Mod unofficial config](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Mod-unofficial-config)
 
 ### Modding
