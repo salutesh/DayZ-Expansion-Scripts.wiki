@@ -6,88 +6,76 @@ First go to your server Expansion settings and open the SafeZoneSettings.json fi
 
 ![Server Expansion Settings Path](https://i.imgur.com/XfGvp38.png)
 
-Inside this file you should have all the already configured safezones for ChernaruPlus. The already configured safezones are :
-- One Circular SafeZone located at NEAF airstrip where the expansion trader will be located in the futur
-- One Polygon SafeZone located at the town "Chernogorsk". Nothing is planned in this area.
-
 The file should look like this :
-
-    {
-        "Enabled": 0,
-        "EnableVehicleinvincibleInsideSafeZone": 1,
-        "FrameRateCheckSafeZoneInMs": 5000,
-        "CircleZones": [
-            {
-                "Type": 1,
-                "Center": [
-                    11849.6,
-                    0,
-                    12471.6
+```json
+{
+    "m_Version": 4,
+    "Enabled": 1,
+    "FrameRateCheckSafeZoneInMs": 5000,
+    "CircleZones": [
+        {
+            "Type": 1,
+            "Center": [
+                3728.27001953125,
+                403.0,
+                6003.60009765625
+            ],
+            "Radius": 500.0
+        },
+        {
+            "Type": 1,
+            "Center": [
+                1143.1400146484376,
+                6.900000095367432,
+                2423.27001953125
+            ],
+            "Radius": 700.0
+        }
+    ],
+    "PolygonZones": [
+        {
+            "Type": 2,
+            "Positions": [
+                [
+                    12288.900390625,
+                    142.39999389648438,
+                    12804.400390625
                 ],
-                "Radius": 500
-            }
-        ],
-        "PolygonZones": [
-            {
-                "Type": 2,
-                "Positions": [
-                    [
-                        6345,
-                        0,
-                        2181
-                    ],
-                    [
-                        6198,
-                        0,
-                        2433
-                    ],
-                    [
-                        6565,
-                        0,
-                        2945
-                    ],
-                    [
-                        7000,
-                        0,
-                        2521
-                    ]
+                [
+                    12068.400390625,
+                    139.8000030517578,
+                    12923.400390625
                 ],
-                "CenterPolygon": [
-                    6561.09,
-                    0,
-                    2540.71
+                [
+                    11680.599609375,
+                    141.10000610351563,
+                    12650.599609375
                 ],
-                "RadiusPolygon": 439.351
-            }
-        ]
-    }
+                [
+                    11805.2998046875,
+                    146.3000030517578,
+                    12258.900390625
+                ],
+                [
+                    12327.7001953125,
+                    140.0,
+                    12453.7998046875
+                ]
+            ]
+        }
+    ],
+    "DisableVehicleDamageInSafeZone": 1,
+    "EnableForceSZCleanup": 1,
+    "ForceSZCleanupInterval": 60000,
+    "ItemLifetimeInSafeZone": 900.0
+}
+```
 
-### "Enabled"
-Bool. Enable Safezone when set to 1.
+## Adding a Circular Safezone
 
-### "EnableVehicleinvincibleInsideSafeZone"
-Bool. When enabled, Vehicle damage is disabled.
+Add the following lines:
 
-### "FrameRateCheckSafeZoneInMs"
-Integrer. How often in ms the server need to check if the player is inside a Safezone.
-
-### "CircleZones"
-Array. 
-- Type: Tell which type of safezone it is (circular or polygon) by indicating 1 or 2. For a CircleZones it's 1
-- Center: where the zone should be on the map
-- Radius: Size of the zone
-
-### "PolygonZones"
-Array.
-- Type: Tell which type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
-- Positions: A array of positions to draw this polygon.
-- CenterPolygon: where the zone should be on the map
-- RadiusPolygon: Size of the zone
-
-## Adding a circular safezone
-
-Add the following lines (you have a picture to show how it should be done)
-
+```json
     {
         "Type": 1,
         "Center": [
@@ -97,15 +85,19 @@ Add the following lines (you have a picture to show how it should be done)
         ],
         "Radius": 500
     },
+```
+- Currently circular safezones can only be `Type` of "1".
+- `Center` is a array where you will need to specify the X Y Z coordinates of your safezone.
+- `Radius` is the size in other words of your safezone (meters).
 
-- Currently circular safezones can only be **Type** of "1".
-- **Center** is a array where you will need to specify the X Y Z coordinates of your safezone.
-- **Radius** is the size in other words of your safezone.
+The easiest method we recommend you to do is to go at the location you want to add your safezone and open your admin tool to get this coordinates.
 
-## Adding a Polygon safezone
+Think to remove the `,` in `},` at the last bracket.
+
+## Adding a Polygon Safezone
 
 Add the following lines (you have a picture to show how it should be done)
-
+```json
     {
         "Type": 2,
         "Positions": [
@@ -129,150 +121,14 @@ Add the following lines (you have a picture to show how it should be done)
                 0,
                 2521
             ]
-        ],
-        "CenterPolygon": [
-            6561.09,
-            0,
-            2540.71
-        ],
-        "RadiusPolygon": 439.351
-    },
-
-- Currently circular safezones can only be **Type** of "2".
-- **Positions** is a array where you will need to specify the X Y Z coordinates of your safezone. Since this is a polygon, you need to add multiple positions like in this example to create a polygon shape safezone.
-- **CenterPolygon** is a array where you will need to specify the X Y Z coordinates of the center your safezone. In case the Positions somehow fail to work, this will act as a failsafe.
-- **RadiusPolygon** is the size in other words of your safezone. In case the Positions somehow fail to work, this will act as a failsafe.
-
-Think to remove the , in }, at the last bracket. At the end of the page a couple of examples will be shown to help you if you are lost
-
-## Some Examples
-
-    {
-    "Enabled": 0,
-    "EnableVehicleinvincibleInsideSafeZone": 1,
-    "FrameRateCheckSafeZoneInMs": 5000,
-    "CircleZones": [
-            {
-                "Type": 1,
-                "Center": [
-                    11849.6,
-                    0,
-                    12471.6
-                ],
-                "Radius": 500
-            },
-            {
-                "Type": 1,
-                "Center": [
-                    6200,
-                    0,
-                    9410
-                ],
-                "Radius": 250
-            },
-            {
-                "Type": 1,
-                "Center": [
-                    4378.2,
-                    0,
-                    10951.1
-                ],
-                "Radius": 100
-            }
-        ],
-        "PolygonZones": [
-            {
-                "Type": 2,
-                "Positions": [
-                    [
-                        6345,
-                        0,
-                        2181
-                    ],
-                    [
-                        6198,
-                        0,
-                        2433
-                    ],
-                    [
-                        6565,
-                        0,
-                        2945
-                    ],
-                    [
-                        7000,
-                        0,
-                        2521
-                    ]
-                ],
-                "CenterPolygon": [
-                    6561.09,
-                    0,
-                    2540.71
-                ],
-                "RadiusPolygon": 439.351
-            },
-            {
-                "Type": 2,
-                "Positions": [
-                    [
-                        4545,
-                        0,
-                        2181
-                    ],
-                    [
-                        4298,
-                        0,
-                        2433
-                    ],
-                    [
-                        4865,
-                        0,
-                        2945
-                    ],
-                    [
-                        5000,
-                        0,
-                        2521
-                    ]
-                ],
-                "CenterPolygon": [
-                    6200,
-                    0,
-                    9410
-                ],
-                "RadiusPolygon": 250
-            },
-            {
-                "Type": 2,
-                "Positions": [
-                    [
-                        6345,
-                        0,
-                        2181
-                    ],
-                    [
-                        6198,
-                        0,
-                        2433
-                    ],
-                    [
-                        6565,
-                        0,
-                        2945
-                    ],
-                    [
-                        7000,
-                        0,
-                        2521
-                    ]
-                ],
-                "CenterPolygon": [
-                    4378.2,
-                    0,
-                    10951.1
-                ],
-                "RadiusPolygon": 100
-            }
         ]
-    }
+    },
+```
+- Currently polygon safezones can only be `Type` of "2".
+- `Positions` is a array where you will need to specify the X Y Z coordinates of your safezone. Since this is a polygon, you need to add multiple positions like in this example to create a polygon shape safezone.
+
+The easiest method we recommend you to do is to go at the location you want to add your safezone and open your admin tool to get this coordinates.
+
+You can also use the DayZ Editor mod if it's easier for you.
+
+Think to remove the `,` in `},` at the last bracket.
