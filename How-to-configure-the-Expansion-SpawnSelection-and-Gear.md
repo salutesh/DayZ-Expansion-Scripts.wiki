@@ -1,4 +1,4 @@
 WORK IN PROGRESS
 
-* [Setting up Spawn Selection](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Selection)
-* [Setting up Spawn Gear](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Gear)
+* [How to configure the Spawn Selection](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Selection)
+* [How to configure the Spawn Gear and Outfits](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Spawn-Gear)
