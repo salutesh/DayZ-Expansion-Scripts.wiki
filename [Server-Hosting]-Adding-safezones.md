@@ -103,22 +103,22 @@ Add the following lines (you have a picture to show how it should be done)
         "Positions": [
             [
                 6345,
-                0,
+                140.0,
                 2181
             ],
             [
                 6198,
-                0,
+                140.0,
                 2433
             ],
             [
                 6565,
-                0,
+                140.0,
                 2945
             ],
             [
                 7000,
-                0,
+                140.0,
                 2521
             ]
         ]
