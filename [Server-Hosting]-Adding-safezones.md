@@ -71,7 +71,7 @@ The file should look like this :
 }
 ```
 
-## Adding a Circular Safezone
+# Adding a Circle Safezone
 
 Add the following lines:
 
@@ -79,9 +79,9 @@ Add the following lines:
     {
         "Type": 1,
         "Center": [
-            11849.6,
-            0,
-            12471.6
+            3728.27001953125,
+            403.0,
+            6003.60009765625
         ],
         "Radius": 500
     },
@@ -94,7 +94,7 @@ The easiest method we recommend you to do is to go at the location you want to a
 
 Think to remove the `,` in `},` at the last bracket.
 
-## Adding a Polygon Safezone
+# Adding a Polygon Safezone
 
 Add the following lines (you have a picture to show how it should be done)
 ```json
