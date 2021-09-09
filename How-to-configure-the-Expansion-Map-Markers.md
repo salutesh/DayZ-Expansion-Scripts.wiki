@@ -12,6 +12,7 @@ Inside this file you should have something similar except you don't have the lin
 
 ## How does it work ?
 
+```json
     {
         "m_UID": "MyUniqueID101",
         "m_Visibility": 6,
@@ -20,39 +21,41 @@ Inside this file you should have something similar except you don't have the lin
         "m_IconName": "IconName",
         "m_Color": -13710223,
         "m_Position": [
-            X,
-            Y,
-            Z
+            1268.0012,
+            0,
+            2420.145
         ]
     },
+```
 
 **REMOVE** the `,` from `},` to the last marker config (look at the [example](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers#some-examples-) at the end of the page)
 
-#### m_UID
+## `m_UID`
 
-The UID is the unique identity of a marker, this mean it need a unique ID to be valid. This ID can have numbers or letters.
+The UID is the **u**nique **id**entity of a marker, this mean it need to be unique to be valid. This ID can have numbers or letters.
 
-#### m_Visibility
+## `m_Visibility`
 
-**We recommend you to keep it to 6** since his behavior is affected by the other settings and might not do what you really expect from this setting.
+`We recommend you to keep it to 6` since his behavior is affected by the other settings and might not do what you really expect from this setting.
 
 - 0 = Not visible.
 - 2 = Visible on the World (If "m_Is3D" is set to 1, you should probably put "m_Visibility" to 2).
 - 4 = Visible on the Map only.
 - 6 = Visible on the Map and on the World (If "m_Is3D" is set to 1, you should probably put "m_Visibility" to 2).
 
-#### m_Is3D
+## `m_Is3D`
 
-If set to 1, your marker will be seen by everyone within the world. Be caution this can be quickly be a pain for players to have too much 3d markers displayed on their screen.
+- 0 = Only visible on the 2d map
+- 1 = visible in 3D while playing and on the 2d map
 
-#### m_Text
+## `m_Text`
 
-This is where you will write the name of your marker !
+This text will be displayed next to the marker name. You can also keep it empty if you want.
 
-#### m_IconName
+## `m_IconName`
 
-What Icon will be used for the marker. Good news is, it's easy to know which one to use since they are in the correct order ingame :)
-
+What Icon will be used for the marker. Good news is, it's easy to know which one to use since they are in the correct order ingame (until we add new icons and I will need to redo this list) :)
+```
     "Arrow"
     "Error"
     "Airdrop"
@@ -195,8 +198,8 @@ What Icon will be used for the marker. Good news is, it's easy to know which one
     "Water Jug"
     "Wild Pork"
     "Worms"
-
-#### m_Color
+```
+## `m_Color`
 
 The color of the marker, use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want to apply on your marker !
 
@@ -209,26 +212,15 @@ Enter the RGBA values and then click on the button "ARGB → int" to generate th
 
 You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
 
-#### m_Position
+## `m_Position`
 
-The position of the marker in XYZ coordinates.
+The position of the marker in X Y Z coordinates.
+
+Any admin tools and editors should be able to give you this values. You could go where you want your marker to be and check your player position for example.
 
 ## Some examples !
-
+```json
     {
-        "EnableMap": 1,
-        "UseMapOnMapItem": 1,
-        "ShowPlayerPosition": 1,
-        "ShowMapStats": 1,
-        "CanCreateMarker": 1,
-        "CanCreate3DMarker": 1,
-        "CanOpenMapWithKeyBinding": 1,
-        "EnableHUDGPS": 1,
-        "NeedGPSItemForKeyBinding": 1,
-        "NeedMapItemForKeyBinding": 1,
-        "EnableServerMarkers": 1,
-        "ShowNameOnServerMarkers": 1,
-        "ShowDistanceOnServerMarkers": 1,
         "ServerMarkers": [
             {
                 "m_UID": "Green Mountain Trader",
@@ -271,3 +263,4 @@ The position of the marker in XYZ coordinates.
             }
         ]
     }
+```
