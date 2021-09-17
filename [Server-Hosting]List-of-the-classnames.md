@@ -1,6 +1,6 @@
 ![Weaponary](https://i.imgur.com/Ux80A0e.png)
 
-Sidenote: The ANPEQ15 currently can **only** work in singleplayer due to a modding limitation.
+Sidenote: The ANPEQ15 currently can **only** work in singleplayer.
 * Expansion_ANPEQ15_Green
 * Expansion_ANPEQ15_Red
 * ExpansionDeltapointOptic
@@ -76,11 +76,6 @@ Sidenote: The ANPEQ15 currently can **only** work in singleplayer due to a moddi
 * ExpansionUh1h
 * ExpansionMerlin
 * ExpansionGyrocopter
-
-**Picture of Plane here**
-
-* ExpansionAn2
-* ExpansionC130
 
 ![Boats](https://i.imgur.com/4UkjiLk.jpg)
 
