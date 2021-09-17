@@ -2,24 +2,18 @@
 
 ## Downloading the mods
 
-All you have to do is to subscribe to the following mods from steam :
+Download all the mods required to run [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) mod. They should be listed on the side of the page.
 
-- [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
-- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768)
-- [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222)
-- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
-- [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
-- [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
+![required items workshop](https://i.imgur.com/ka2HZDK.png)
 
-
-
+If you want to play on a modded map, make sure you have the map downloaded !
 
 ## Getting the mission
 ##### 1. Download the lastest missions
 
 Download the lastest missions at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases) and extract the content of the zip file.
 
-##### 2. Inside this folder you should have two folder named "ExpansionCOM.ChernarusPlus" and "ExpansionCOM.ChernarusPlusGloom". Copy this two files !
+##### 2. Open the folder for the map you wish to play on and copy the missions with the word "COM" in it (COM is **only** for offline mod and not servers)
 
 ![Mission files](https://i.imgur.com/43frfQV.png)
 
