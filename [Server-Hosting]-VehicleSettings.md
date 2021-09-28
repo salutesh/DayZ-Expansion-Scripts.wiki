@@ -114,11 +114,11 @@ Float. Collision damage multiplier for the speed of the car. 0 is no damage, 1 i
 ### `"CanChangeLock"`
 Bool.
 
-- 0 = TODO
-- 1 = TODO
+- 0 = Disabled, you cannot change the lock of a vehicle (key).
+- 1 = You can change the lock of a vehicle (key).
 
 ### `"ChangeLockTools"`
-Array. A list of classnames (items) allowed to lockpick cars.
+Array. A list of classnames (items) allowed to change the lock of a vehicle.
 
 ### `"ChangeLockTimeSeconds"`
 Integrer. Time it will take to change the lock in seconds (s)
@@ -127,11 +127,11 @@ Integrer. Time it will take to change the lock in seconds (s)
 Float. How much damage the tool will take when executing the action (in percentage, from 0 to 100)
 
 ### `"PlacePlayerOnGroundOnReconnectInVehicle"`
-Integrer.
+Integrer. If the player crash (or server crash). Should the player be placed on the ground ?
 
-- 0 = TODO
-- 1 = TODO
-- 2 = TODO
+- 0 = disabled
+- 1 = Always
+- 2 = Only on server restarts
 
 ### `"VehiclesConfig"`
 Array. A list of classnames (vehicles) and their config for player attachment and their weight (used for towing)
