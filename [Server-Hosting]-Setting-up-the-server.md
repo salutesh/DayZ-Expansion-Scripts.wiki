@@ -1,16 +1,18 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
-## Downloading the mods
+![](https://cdn.discordapp.com/attachments/523890175563137037/892388758622707782/DayZ-Expansion-Infographic.png)
+
+## Downloading the mods you need/want
 - [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
 - [Dabs Framework](https://steamcommunity.com/workshop/filedetails/?id=2545327648)
-- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768) (required if you use DayZ-Expansion-Bundle or DayZ-Expansion)
+- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768)
 - [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
 - [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222)
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
-- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322) (required if you use DayZ-Expansion-Bundle, DayZ-Expansion or DayZ-Expansion-Vehicles)
+- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
 - [DayZ-Expansion-Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
-- [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799) (required if you use DayZ-Expansion)
-- [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) (this mod is a bundle of expansion mods, however DayZ-Expansion-Licensed is not included so you will still need it)
+- [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799)
+- [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
 
 **Download and install the mods listed above** where your server is installed (as shown in the first picture).
 
