@@ -1,4 +1,4 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 28th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -66,7 +66,7 @@ Integrer.
 2 = only player called
 
 ### `"Containers"` -> `"Weight"`
-Float. The classname of the container.
+Float. How likely this container will be spawned.
 
 ### `"Containers"` -> `"Loot"`
 Array. A list of items that can spawn in this crate
