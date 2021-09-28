@@ -1,4 +1,4 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 28th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -112,15 +112,6 @@ Bool.
 
 - 0 = Will use the current DayZ vanilla aiming system.
 - 1 = enable DayZ Alpha style for the cursor. This setting is needed for the laser sight attachement to be accurate.
-
-### `"EnablePlayerTags"`
-Bool.
-
-- 0 = This feature will be disabled. If you are a RolePlay server you might want to turn this off.
-- 1 = When looking at a player, a "player tag" will be visible. This player tag concist of a icon and the name of the player.
-
-### `"PlayerTagViewRange"`
-Integrer. The distance requiried to see the player tag. The value is in meters, in other words 5 is 5 meters.
 
 ### `"EnableAutoRun"`
 Bool.
