@@ -14,7 +14,7 @@
 - [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799)
 - [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
 
-**Download and install the mods listed above** where your server is installed (as shown in the first picture).
+**Install the mods** where your server is installed (as shown in the first picture).
 
 Inside each mods you should find a "key" folder with a bikey for each mods (if the key already exist this is fine). Copy all this keys and paste them inside your keys folder (Also in your root directory of your server)
 
