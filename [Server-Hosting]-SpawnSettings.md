@@ -256,13 +256,13 @@ Bool.
 - 1 = All the gear items with that the player character spawned are in a random condition.
 
 ### `"SpawnHealthValue"`
-Integrer. How much Health (not the blood icon) the player will spawn with
+Float. How much Health (not the blood icon) the player will spawn with
 
 ### `"SpawnEnergyValue"`
-Integrer. How much Energy (food) the player will spawn with
+Float. How much Energy (food) the player will spawn with
 
 ### `"SpawnWaterValue"`
-Integrer. How much Water (thirst) the player will spawn with
+Float. How much Water (thirst) the player will spawn with
 
 # Raw file
 
