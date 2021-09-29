@@ -27,6 +27,8 @@ Contains all the items and associated information for price and stock control.
 * **`"Variants"`:** Array [String]. Contains all the class names of the items that will be displayed as a variant for this base item.
 If you have for example different color variations for an item, then you can add these items into this array and they will be displayed in a dropdown menu in the detailed market item section whenever the base item has been selected. By default a variant will take over the configuration of the base item. If you want to have a different min/max price or min/max stock threshold configuration for a variant, then it also needs its own entry in the "Items" array with the desired configuration.
 
+If you want an item to have static (infinite) stock, set both `MinStockThreshold` and `MaxStockThreshold` to 1.
+
 # Raw files
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/Market
