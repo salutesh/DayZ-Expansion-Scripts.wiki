@@ -1,3 +1,7 @@
+[Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
+
+***
+
 If you plan on using different currency (or currencies) than the gold/silver bars and nuggets we provide by default with the Expansion Core mod, then you
 need to make some slight adjustments to the Exchange category configuration as well as the individual Trader settings files.
 
