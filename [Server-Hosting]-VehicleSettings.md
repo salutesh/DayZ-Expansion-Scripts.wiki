@@ -145,14 +145,10 @@ Bool.
 - 0 = Players won't be able to attach on the vehicle
 - 1 = Players can attach on this vehicle while it's moving
 
-### `"VehiclesConfig"` -> `"Weight"`
-Float. The weight of the vehicle, used to know if a vehicle can tow another vehicle.
-
 ```json
 {
     "ClassName": "OffroadHatchback",
-    "CanPlayerAttach": 0,
-    "Weight": 1350.0
+    "CanPlayerAttach": 0
 }
 ```
 
