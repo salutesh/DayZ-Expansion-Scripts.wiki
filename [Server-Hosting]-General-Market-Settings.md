@@ -1,4 +1,4 @@
-Last updated the 22th of June 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -12,6 +12,12 @@ Boolean.
 
 - 0 = Disables the Market system.
 - 1 = Enables the Market system.
+
+### `"MaxVehicleDistanceToTrader"`
+Maximum distance of a normal size vehicle (car/heli/boat) you own or have driven for it to show in a vehicle trader as sellable.
+
+### `"MaxLargeVehicleDistanceToTrader"`
+Maximum distance of a large size vehicle (e.g. aircraft carrier) you own or have driven for it to show in a vehicle trader as sellable.
 
 ### `"LandSpawnPositions"`
 Array of spawn positions and directions for land vehicle spawn zones (e.g. cars).
