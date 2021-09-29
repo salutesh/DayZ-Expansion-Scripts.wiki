@@ -1,3 +1,7 @@
+[Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
+
+***
+
 **IMPORTANT:**
 
 To enable loading of trader entities/NPCs, use an Expansion mission and make sure `loadTraderNPCs` is set to `true` in your **Expansion.`<MapName>`\init.c** (this will be the default if you use an up-to-date mission, but you may have to enable it yourself if you use an older one)!
