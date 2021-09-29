@@ -14,14 +14,13 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Crafting Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Crafting-Guide)
 * [Basebuilding Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Basebuilding-Guide)
 * [Vehicle Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide)
-* [Market Documentation](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
 ### Server Hosting
 * [Server settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
 * [How to setup a server with Expansion](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server)
 * [Community Online tool, How to be Admin and more](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
 * [How to configure the Expansion Book](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Book) - OUTDATED
-* [How to configure the Expansion Market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Market) - NOT AVAILABLE (work in progress)
+* [How to configure the Expansion Market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 * [How to configure the Expansion Map Markers](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers)
 * [How to configure the Expansion Safezone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Safezone)
 * [How to configure the Expansion NoBuildZone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-NoBuildZone) - NOT AVAILABLE (work in progress)
