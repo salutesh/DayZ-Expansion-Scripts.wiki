@@ -1,4 +1,4 @@
-Last updated 2021-08-10 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -27,6 +27,11 @@ Array [String].
 
 Class names of the currency items this trader will accept. Needs to be a valid currency item with a configuration in
 an Exchange market category (ExpansionMod\Market\Exchange.JSON).
+
+### `"Categories"`
+Array [String].
+
+Filenames (without JSON extension) of market categories in ExpansionMod\Market that this trader should show. Can be used instead of or in addition to `Items`.
 
 ### `"Items"`
 Map [String, Integer].
