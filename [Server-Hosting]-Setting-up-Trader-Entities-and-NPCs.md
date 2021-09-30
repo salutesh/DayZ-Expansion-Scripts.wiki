@@ -48,7 +48,6 @@ The direction the trader entity/NPC will be facing.
 `Gear`
 
 List of items that should be in the trader entity's inventory (i.e. clothes), delimited by comma (`,`). Attachments on items are possible by separating them from the main item with plus signs `+`. E.g. `BeanieHat_Pink,Jeans_Blue,TShirt_Red,AKM+Mag_AKM_30Rnd+KobraOptic,Mag_AKM_30Rnd`
-***Note that giving weapons to traders will only work correctly for eAI traders, so do not spawn any weapons on NPCs if you don't use the AI versions!***
 
 
 ***
