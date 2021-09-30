@@ -37,7 +37,7 @@ Filenames (without JSON extension) of market categories in ExpansionMod\Market t
 Map [String, Integer].
 
 A list of items the trader can sell/buy.
-The integer value controls whether an item can be only be bought (`0`), bought and sold (`1`), or only sold (`2`) at this specific trader.
+The integer value controls whether an item can be only be bought (`0`), bought and sold (`1`), or only sold (`2`) at this specific trader. A special value of `3` is also possible, which means the item should not be shown in the trader menu normally and is only sellable/purchasable as attachment.
 
 
 ***
