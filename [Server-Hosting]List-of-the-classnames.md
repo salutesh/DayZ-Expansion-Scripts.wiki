@@ -10,6 +10,7 @@ Sidenote: The ANPEQ15 currently can **only** work in singleplayer.
 * Expansion_PMII25Optic
 * ExpansionReflexMRSOptic
 * Expansion_M1A_RailAtt
+* Expansion_MP5_RailAtt
 * ExpansionSatchel
 * Expansion_Crossbow
 * ExpansionRPG7
@@ -23,6 +24,7 @@ Sidenote: The ANPEQ15 currently can **only** work in singleplayer.
 * Expansion_MPX
 * Expansion_VityazSN
 * Expansion_MP5
+* Expansion_MP5SD
 * Expansion_MP7
 * Expansion_Kedr
 * Expansion_M14
