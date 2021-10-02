@@ -40,7 +40,9 @@ Integrer.
 - 0 = disabled. You can pair any keys to your already paired car.
 - 1 = limited uses before becoming a normal car key (MasterKeyUses)
 - 2 = renewable with a electronicalrepairkit or a keygrinder (will also use MasterKeyUses)
-- 3 = renewable with a keygrinder (will also use MasterKeyUses). Currently only configured for MuchCarKeys, a futur update will also add a Expansion Grinder.
+- 3 = renewable with a keygrinder (will also use MasterKeyUses).
+
+P.S. Expansion provide his own "KeyGrinder" but we have added compability to the KeyGrinder from the mod MuchCarKeys in case if you want to
 
 ### `"MasterKeyUses"`
 Integrer. Amount of times the masterkey can pair unpaired keys.
