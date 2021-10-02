@@ -1,4 +1,4 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 2nd of October 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 
 ***
@@ -183,11 +183,34 @@ Example:
         }
     ],
 ```
+
 ### `"ZonesAreNoBuildZones"`
 Bool.
 
 - 0 = If disabled the zones are building zones, witch means players can only build in the configured zones.
 - 1 = If enabled the configured non building zones are marking the areas where players cant build.
+
+### `"CodelockAttachMode"`
+Integrer.
+
+- 0 = Expansion BaseBuilding only
+- 1 = Expansion BaseBuilding + Fence
+- 2 = Expansion BaseBuilding + Fence + Tents
+- 3 = Expansion BaseBuilding + Tents
+
+### `"DismantleFlagMode"`
+Integrer.
+
+- -1 = Only members of the territory can dismantle with their bare hands
+- 0 = Anyone can dismantle with their bare hands
+- 1 = Anyone can dismantle but only with specific tools
+
+### `"FlagMenuMode"`
+Integrer.
+
+- 0 = The player will not be able to create a territory.
+- 1 = The player will be able to create a territory to protect his base.
+- 2 = The player will be able to create a territory to protect his base but he won't be able to customize his flag from the flag menu.
 
 # Raw file
 
