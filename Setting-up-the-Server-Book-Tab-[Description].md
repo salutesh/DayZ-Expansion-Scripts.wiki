@@ -35,7 +35,7 @@ Inside this file you should have something similar like the following lines:
     }
 ]
 ```
-**REMOVE** the `,` from `},` on the last server button config entry.
+**REMOVE** the `,` from `},` at the last DescriptionText and Descriptions entry.
 
 
 ### `"Descriptions"`
