@@ -1,3 +1,5 @@
+![Server Info tab](https://i.imgur.com/OsQFusx.png)
+
 ## Where do you need to go ?
 
 Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Settings` and open the `BookSettings.json`
