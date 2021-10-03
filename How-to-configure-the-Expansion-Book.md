@@ -1,5 +1,3 @@
-![](https://i.imgur.com/UPUpaBx.png)
-
 # Server Informations Tab
 
 - [Side Buttons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BButtons%5D)
