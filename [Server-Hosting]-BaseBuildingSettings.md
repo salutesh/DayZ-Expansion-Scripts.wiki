@@ -62,13 +62,6 @@ Bool.
 - 0 = After dismantling the flag pole, you will get back your kit.
 - 1 = You won't get your flag kit back after dismantling.
 
-### `"DismantleFlagRequireTools"`
-Integrer.
-
-- -1 = Only territory members can dismantle the flag pole.
-- 0 = You can dismantle the flag pole with your hands.
-- 1 = You need tools to dismantle the flag pole.
-
 ### `"DismantleOutsideTerritory"`
 Bool.
 
