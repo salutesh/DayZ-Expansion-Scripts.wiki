@@ -1,5 +1,7 @@
 [Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
+NOTE that traders will only act as traders if they are within the radius of a traderzone. See [Market Zones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
+
 ***
 
 ### `"m_Version"`
