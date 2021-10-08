@@ -20,12 +20,12 @@ Market zone display name, can be what ever you want. Used for logging.
 ### `"Position"`
 Vector.
 
-Center position of the market zone in the game world.
+Center position of the market zone in the game world. NOTE that zones are spheres, so altitude needs to be set correctly!
 
 ### `"Radius"`
 Float.
 
-Used to define the size of the trader zone in the game world.
+Used to define the size of the trader zone in the game world. Traders will only act as traders if they are within the radius of a traderzone.
 
 ### `"BuyPricePercent"`
 Float.
