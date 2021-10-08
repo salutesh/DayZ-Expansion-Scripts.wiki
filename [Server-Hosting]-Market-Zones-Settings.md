@@ -1,5 +1,7 @@
 [Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
+Traders will only act as traders if they are within the radius of a traderzone. NOTE that zones are spheres, so altitude for `Position` needs to be set correctly!
+
 ***
 
 ### `"m_Version"`
@@ -20,12 +22,12 @@ Market zone display name, can be what ever you want. Used for logging.
 ### `"Position"`
 Vector.
 
-Center position of the market zone in the game world. NOTE that zones are spheres, so altitude needs to be set correctly!
+Center position of the market zone in the game world.
 
 ### `"Radius"`
 Float.
 
-Used to define the size of the trader zone in the game world. Traders will only act as traders if they are within the radius of a traderzone.
+Used to define the size of the trader zone in the game world.
 
 ### `"BuyPricePercent"`
 Float.
