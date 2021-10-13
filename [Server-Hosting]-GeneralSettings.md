@@ -52,7 +52,7 @@ Bool. Only work if "EnableGravecross" is enabled.
 - 1 = This will delete the body of the dead player. Why use this ? To only have the Gravecross and not have a naked deadbody next to it.
 
 ### `"GravecrossTimeThreshold"`
-Integrer. Only work if "EnableGravecross" is enabled. How long the Gravecross will stay before it despawn.
+Integrer. Only work if "EnableGravecross" is enabled. How long the Gravecross will stay before it despawn. (in seconds)
 
 ### `"UseCustomMappingModule"`
 Bool. **WARNING** custom mapping have a big impact on server and player performance.
