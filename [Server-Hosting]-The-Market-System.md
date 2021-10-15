@@ -4,21 +4,23 @@ The Expansion Mod Market is a player driven and stock based market system where 
 
 Everything from the prices to the stock, the items each trader has and much more can be configured and controlled by the server hosters.
 
+# Tools
+Please note we are not going to teach you how to use this tools.
+
+- [[DayZeEditor] by shawminator#1073](https://discord.gg/tCR6UKvbFD)
+- [[CE-Editor] by Henrik Lynge](https://github.com/hlyl/CE-editor)
+
+# Mission Setup
+- [[Server Hosting] How to add a new Trader/AI Trader](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
+- [[Server Hosting] How to add your own currency](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies)
+
 # Market Settings
 For more detailed information on all the settings you can change for the market, please visit the following links:  
 
-[[Server Hosting] General Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)  
-
-[[Server Hosting] Traders Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
-
-[[Server Hosting] Market Categories Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)
-
-[[Server Hosting] Market Zones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
-
-# Mission Setup
-[[Server Hosting] Setting up Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
-
-[[Server Hosting] Setting up Custom Market Currencies](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies)
+- [[Server Hosting] General Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)  
+- [[Server Hosting] Traders Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
+- [[Server Hosting] Market Categories Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)
+- [[Server Hosting] Market Zones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
 
 # Market Modding
-[[Modding] Creating Custom Expansion Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
+- [[Modding] Creating Custom Expansion Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
