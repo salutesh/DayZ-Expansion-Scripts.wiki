@@ -374,18 +374,17 @@ If the notification gets executed on server side and no player identity is given
 
 Example for server side execution to a single active player:
 ```
-PlayerIdentity playerIdentity;
+PlayerBase player; //! You need to define player somehow, this is just a example code line with no legit instance to the PlayerBase player variable.
+PlayerIdentity playerIdentity = player.GetIdentity(); //! Get the players identity instance.
 ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
 ```
 
 Example for server side execution to all active players:
 ```
-PlayerIdentity playerIdentity;
 ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
 
 Example for client side execution to the player:
 ```
-PlayerIdentity playerIdentity;
 ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
