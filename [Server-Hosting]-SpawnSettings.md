@@ -183,12 +183,6 @@ Bool.
 - 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
 - 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
 
-### `"UseVestGear"`
-Bool.
-
-- 0 = The "VestGear" will not be used. Nothing from this list will spawn on the player character.
-- 1 = The items from "VestGear" will be added into the inventory of the player in his vest inventory.
-
 ### `"UsePrimaryWeapon"`
 Bool.
 
