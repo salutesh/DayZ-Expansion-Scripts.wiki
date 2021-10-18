@@ -223,42 +223,29 @@ Any admin tools and editors should be able to give you this values. You could go
 {
     "ServerMarkers": [
         {
-            "m_UID": "Green Mountain Trader",
+            "m_UID": "MyUniqueID_Example_01",
             "m_Visibility": 6,
             "m_Is3D": 1,
-            "m_Text": "Green Mountain Trader",
+            "m_Text": "My Trader 3D Marker At Krasnovtav",
             "m_IconName": "Trader",
             "m_Color": -13710223,
             "m_Position": [
-                3697,
-                402.13,
-                5987
+                11882.0,
+                143.0,
+                12466.0
             ]
         },
         {
-            "m_UID": "Eastwatch Trader",
+            "m_UID": "MyUniqueID_Example_02",
             "m_Visibility": 6,
-            "m_Is3D": 1,
-            "m_Text": "Eastwatch Trader",
-            "m_IconName": "Trader",
+            "m_Is3D": 0,
+            "m_Text": "My Boat 2D Marker",
+            "m_IconName": "Boat",
             "m_Color": -13710223,
             "m_Position": [
-                14303,
-                5,
-                13275
-            ]
-        },
-        {
-            "m_UID": "Black Market Trader",
-            "m_Visibility": 6,
-            "m_Is3D": 1,
-            "m_Text": "Black Market Trader",
-            "m_IconName": "Trader",
-            "m_Color": -13710223,
-            "m_Position": [
-                1362,
-                345,
-                9310
+                1756.0,
+                0.0,
+                2027.0
             ]
         }
     ]
