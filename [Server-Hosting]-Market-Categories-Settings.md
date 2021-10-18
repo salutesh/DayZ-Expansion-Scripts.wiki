@@ -29,6 +29,8 @@ If you have for example different color variations for an item, then you can add
 
 If you want an item to have static (infinite) stock, set both `MinStockThreshold` and `MaxStockThreshold` to 1.
 
+If you want an item to have static price, set both `MinPriceThreshold` and `MaxPriceThreshold` to the same value.
+
 # Raw files
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/Market
