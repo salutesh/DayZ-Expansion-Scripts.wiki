@@ -33,7 +33,7 @@ an Exchange market category (ExpansionMod\Market\Exchange.JSON).
 ### `"Categories"`
 Array [String].
 
-Filenames (without JSON extension) of market categories in ExpansionMod\Market that this trader should show. Can be used instead of or in addition to `Items`. Also supports the same buy/sell integers (see below) as `Items`, but has to be entered in a slightly different way (instead of "CategoryFilename", use "CategoryFilename:<value>").
+Filenames (without JSON extension) of market categories in ExpansionMod\Market that this trader should show. Can be used instead of or in addition to `Items`. Also supports the same buy/sell integers (see below) as `Items`, but has to be entered in a slightly different way (instead of `"CategoryFilename"`, use `"CategoryFilename:<value>"`).
 
 ### `"Items"`
 Map [String, Integer].
