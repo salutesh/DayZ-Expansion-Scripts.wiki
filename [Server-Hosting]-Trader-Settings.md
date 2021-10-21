@@ -46,6 +46,14 @@ The integer value controls whether an item can be only be bought (`0`), bought a
 - 2 = Can only be sold to this trader, but not bought
 - 3 = Not visible but still available for item customisation (weapons, vests, backpacks) and attachments
 
+Example:
+
+```json
+    "Items": {
+        "expansioncarkey": 0,
+        "engineoil": 2
+    }
+```
 
 ***
 
