@@ -14,22 +14,25 @@ Boolean.
 - 1 = Enables the Market system.
 
 ### `"MaxVehicleDistanceToTrader"`
-Maximum distance of a normal size vehicle (car/heli/boat) you own or have driven for it to show in a vehicle trader as sellable.
+Maximum distance of a normal size vehicle (car/heli/boat) you own or have driven for it to show in a vehicle trader as sellable, and max distance of vehicle spawn zone.
 
 ### `"MaxLargeVehicleDistanceToTrader"`
-Maximum distance of a large size vehicle (e.g. aircraft carrier) you own or have driven for it to show in a vehicle trader as sellable.
+Maximum distance of a large size vehicle (e.g. aircraft carrier) you own or have driven for it to show in a vehicle trader as sellable, and max distance of vehicle spawn zone.
+
+### `"LargeVehicles"`
+Array of vehicle class names that should use `MaxLargeVehicleDistanceToTrader` instead of `MaxVehicleDistanceToTrader`.
 
 ### `"LandSpawnPositions"`
 Array of spawn positions and directions for land vehicle spawn zones (e.g. cars).
-Needs to have at least one entry in a radius of no more than 120m from a vehicle trader.
+Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"AirSpawnPositions"`
 Array of spawn positions and directions for air vehicle spawn zones (e.g. helis).
-Needs to have at least one entry in a radius of no more than 120m from a vehicle trader.
+Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"WaterSpawnPositions"`
 Array of spawn positions and directions for water vehicle spawn zones (e.g. boats).
-Needs to have at least one entry in a radius of no more than 120m from a vehicle trader.
+Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"NetworkCategories"`
 Used only internally.
