@@ -13,8 +13,8 @@ Please note we are not going to teach you how to use this tools.
 # Mission Setup
 - [[Server Hosting] How to add a new Trader/AI Trader](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
 - [[Server Hosting] How to add your own Currency](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies)
-- [[Server Hosting] How to add a new Item](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-a-new-Item)
-- [[Server Hosting] How to add a new Category](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-a-new-Category)
+- [[Server Hosting] How to add a new Item](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-a-new-Item-to-the-market)
+- [Server Hosting] How to add a new Category - SOON
 
 # Market Settings
 For more detailed information on all the settings you can change for the market, please visit the following links:  
