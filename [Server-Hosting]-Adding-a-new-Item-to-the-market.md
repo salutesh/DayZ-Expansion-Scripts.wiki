@@ -1,0 +1,126 @@
+[Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
+
+***
+
+To add a new item you will need to follow **two** steps.
+- 1 ) Add the item in **ONE** of the categories available in the `Market` folder. This section is used to store all the informations related to the item and it's category.
+- 2 ) Add the item in the `Traders` you want to display this item. (this step can be skipped if you are using the **Categories** config instead of the **Items** in this files (explained later in this guide).
+
+# 1) Adding your item to the MARKET folder
+
+Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Market` and open `MyCategoryIWishToModify.json`. In this example we will add a new automatic weapon to the Assault_Rifles.json
+
+The file you wish to modify should be similar to this example but with more items in it:
+```json
+{
+    "m_Version": 4,
+    "DisplayName": "My Category Name",
+    "Items": [
+        {
+            "ClassName": "MyItem_ClassName",
+            "MaxPriceThreshold": 2000,
+            "MinPriceThreshold": 1000,
+            "MaxStockThreshold": 100,
+            "MinStockThreshold": 1,
+            "PurchaseType": 0,
+            "SpawnAttachments": [
+                "MyAttachments_ClassName",
+                "MyAttachments_ClassName2"
+            ],
+            "Variants": []
+        },
+        {
+            "ClassName": "akm",
+            "MaxPriceThreshold": 3000,
+            "MinPriceThreshold": 1500,
+            "MaxStockThreshold": 100,
+            "MinStockThreshold": 1,
+            "PurchaseType": 0,
+            "SpawnAttachments": [
+                "ak_woodbttstck",
+                "ak_woodhndgrd",
+                "mag_akm_30rnd"
+            ],
+            "Variants": []
+        }
+    ]
+}
+```
+
+All you need to add in this file to have your new item in the **Market** are the following lines:
+```
+{
+    "ClassName": "MyItem_ClassName",
+    "MaxPriceThreshold": 2000,
+    "MinPriceThreshold": 1000,
+    "MaxStockThreshold": 100,  <== To make this item have a static stock, have this number equal (the same as) MinStockThreshold
+    "MinStockThreshold": 1,
+    "PurchaseType": 0,  <== Change to 1 if it's a vehicle
+    "SpawnAttachments": [
+        "MyAttachments_ClassName", <== if your item doesn't have attachments, simply remove this two lines
+        "MyAttachments_ClassName2"  <== remove the comma if it's the last item from your list
+    ],
+    "Variants": []
+},  <== remove the comma if it's the last item from your list
+```
+
+# 2) Adding your item to the TRADERS folder
+
+Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Traders` and open `MyTraderIWishToModify.json`. In this example we will add a new automatic weapon to the Weapons.json
+
+```json
+{
+    "m_Version": 7,
+    "TraderName": "Weapons",
+    "DisplayName": "My Weapon Trader",
+    "TraderIcon": "Shotgun",
+    "Currencies": [
+        "expansiongoldbar",
+        "expansiongoldnugget",
+        "expansionsilverbar",
+        "expansionsilvernugget"
+    ],
+    "Categories": ["Assault_Rifles:1","Buttstocks:3"],
+    "Items": {
+        "mag_akm_30rnd": 3,
+        "ak_woodbttstck": 3,
+        "ak_woodhndgrd": 3,
+        "akm": 1,
+        "MyItem_ClassName": 1,
+        "MyAttachments_ClassName": 3,
+        "MyAttachments_ClassName2": 3
+    }
+}
+```
+
+There are two ways to add a new item to a trader. The manual way and the automatic way !
+
+The manual (items) solution will always override the automatic (categories) way.
+
+## Manual way
+
+```
+"Items": {
+    "mag_akm_30rnd": 3,
+    "ak_woodbttstck": 3,
+    "ak_woodhndgrd": 3,
+    "akm": 1,
+    "MyItem_ClassName": 1,
+    "MyAttachments_ClassName": 3,
+    "MyAttachments_ClassName2": 3,  <== remove the comma if it's the last item from your list
+}
+```
+
+This numbers mean:
+- 0 = Can only be bought from this trader, but not sold
+- 1 = Buy and Sell
+- 2 = Can only be sold to this trader, but not bought
+- 3 = Not visible but still available for item customisation (weapons, vests, backpacks) and attachments
+
+## Automatic way
+
+In this case, we are not going to add the item but the category name. And more exactly the name of the file containing the category (for example: **Assault_Rifles.json** and **Buttstocks.json**)
+
+```
+"Categories": ["Assault_Rifles:1","Buttstocks:3"],
+```
