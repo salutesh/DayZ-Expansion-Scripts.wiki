@@ -64,6 +64,8 @@
 
 - [Creating custom Expansion Trader Entities and NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
 
+- [Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
+
 # Server Hosting:
 
 - [Airdrop Missions](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
