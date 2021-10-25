@@ -7,10 +7,12 @@ modded class ExpansionIcons
     {
         super.Generate();
 
-        //! "<Name>, "<LocalizedName>", "<Path>"
-        AddIcon("My Icon 1", "My Icon 1", "Path/To/Your/Icon1");
-        AddIcon("My Icon 2", "My Icon 2", "Path/To/Your/Icon2");
+        //! "<Name>, "<Localisation>", "<Path>"
+        AddIcon("My Icon 1", "", "Path/To/Your/Icon1");
+        AddIcon("My Icon 2", "", "Path/To/Your/Icon2");
         //! Etc.
     }
 }
 ```
+
+Note that localisation is currently not used, so just leave it empty.
