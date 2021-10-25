@@ -28,7 +28,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Updating your mapping to the new method](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Updating-your-mapping-to-the-new-method)
 * [Adding custom map objects](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-mapping)
 * [Adding custom airdrops](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
-* [Trader Mod unofficial config](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Mod-unofficial-config)
+* [DrJones Trader Mod unofficial config](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Mod-unofficial-config)
 
 ### Modding
 * [Expansion Scripts repository](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/experimental/DayZExpansion)
@@ -162,7 +162,7 @@ DayZ Expansion mod alongside its main features has many smaller features and cha
 
 ### ➤⠀Misc
 
-* Market/Trader System
+* [Market/Trader System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 * Global, Admin, Party and Transport Chat
 * [Airdrops](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
 * Notification System
