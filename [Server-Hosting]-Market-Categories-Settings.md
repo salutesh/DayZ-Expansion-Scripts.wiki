@@ -34,7 +34,6 @@ Contains all the items and associated information for price and stock control.
 * **`"MinPriceThreshold"`:** Integer. Minimal price the item can have (when stock is at maximum).
 * **`"MaxStockThreshold"`:** Integer. Maximum stock the item can have overall in the market.
 * **`"MinStockThreshold"`:** Integer. Minimal stock the item can have in the market.
-* **`"PurchaseType"`:** Integer. 0 - Normal Item | 1 - Vehicle
 * **`"SpawnAttachments"`:** Array [String]. Contains all the class names of items that will be attached by default when the player decides to buy the item with its default attachments. This also works with weapons if you want to create default weapon loadouts.
 * **`"Variants"`:** Array [String]. Contains all the class names of the items that will be displayed as a variant for this base item.
 If you have for example different color variations for an item, then you can add these items into this array and they will be displayed in a dropdown menu in the detailed market item section whenever the base item has been selected. By default a variant will take over the configuration of the base item. If you want to have a different min/max price or min/max stock threshold configuration for a variant, then it also needs its own entry in the "Items" array with the desired configuration.
