@@ -12,6 +12,18 @@ String.
 
 Display name of the market category that will be used within the market menu.
 
+### `"Icon"`
+String.
+
+Icon of the category that will be displayed. You can find a list of valid icon names at https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers#m_iconname
+
+### `"Color"`
+String.
+
+The Hex color code for this category.
+
+https://www.color-hex.com/ (without the # )
+
 ### `"Items"`
 Array of items.
 
