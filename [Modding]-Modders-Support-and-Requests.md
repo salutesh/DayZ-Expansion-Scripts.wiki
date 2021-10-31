@@ -49,8 +49,9 @@ If **you are the author** of this map, [please open a issue](https://github.com/
   - Configured Spawn Selection (based on the author vision)
   - Configured Missions (airdrops)
   - Configured Spawn Gear/Outfits (if needed)
+  - Configured Market, Safezone
   - Custom Loading Screen
-  - Support for any futur map based content (traders, hordes, custom mapping)
+  - Support for any futur map based content (hordes, custom mapping)
 
 ####  Maps we are officialy supporting
 - [ChernarusPlus](https://store.steampowered.com/app/221100/DayZ/)
@@ -59,6 +60,8 @@ If **you are the author** of this map, [please open a issue](https://github.com/
 - [Namalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=2289456201)
 - [Chiemsee](https://steamcommunity.com/sharedfiles/filedetails/?id=1580589252) (Requested by the author)
 - [Sandbox](https://steamcommunity.com/sharedfiles/filedetails/?id=1558331009)
+- [TakistanPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=2563233742)
+- [Banov](https://steamcommunity.com/sharedfiles/filedetails/?id=2415195639) (Requested by the author)
 - **Maybe your map** ?
 
 ## Other
