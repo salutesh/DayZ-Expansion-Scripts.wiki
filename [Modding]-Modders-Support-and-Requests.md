@@ -42,7 +42,7 @@ If **you are the author** of this map, [please open a issue](https://github.com/
 - Explanation of how the loot distribution work with your map (for example, what "tier 4" will become for your map)
 
 **Please note**:
-- We are providing a [template](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/tree/master/Expansion%20Template) to import to any maps
+- We are providing a [template](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/tree/master/Template) to import to any maps
 - A map supported officialy will benefit of the following:
   - Configured Expansion mission.
   - Configured ExpansionCOM (offline mode) mission
