@@ -48,6 +48,8 @@ It's the list of positions for this location. If only one position is available,
 
 Also the first position (from top to bottom) will be the one used for the 2d marker preview while in the menu.
 
+if the Y value is set to 0, the game will automatically find the terrain elevation for you. However it will try to spawn the player on the ground, ignoring rocks, trees, buildings !
+
 ## Some examples !
 ```json
     "SpawnLocations": [
@@ -61,7 +63,7 @@ Also the first position (from top to bottom) will be the one used for the 2d mar
                 ],
                 [
                     14407.2998046875,
-                    2.0,
+                    0.0,
                     13253.0
                 ],
                 [
