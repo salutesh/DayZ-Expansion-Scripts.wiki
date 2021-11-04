@@ -32,6 +32,7 @@ Contains all the items and associated information for price and stock control.
 * **`"ClassName"`:** String. Class name of the item/object you want to add to this category.
 * **`"MaxPriceThreshold"`:** Integer. Maximum price the item can have (when stock is at minimum).
 * **`"MinPriceThreshold"`:** Integer. Minimal price the item can have (when stock is at maximum).
+* **`"SellPricePercent"`:** Integer. Percentage of the price to use as sell price. Special value `-1` means use zone setting.
 * **`"MaxStockThreshold"`:** Integer. Maximum stock the item can have overall in the market.
 * **`"MinStockThreshold"`:** Integer. Minimal stock the item can have in the market.
 * **`"SpawnAttachments"`:** Array [String]. Contains all the class names of items that will be attached by default when the player decides to buy the item with its default attachments. This also works with weapons if you want to create default weapon loadouts.
