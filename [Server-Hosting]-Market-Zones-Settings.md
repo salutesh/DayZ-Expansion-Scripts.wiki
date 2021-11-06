@@ -49,4 +49,4 @@ You can set the stock for each individual item or set it to 0 (meaning traders i
 
 # Raw files
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/market/TraderZones
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/TraderZones
