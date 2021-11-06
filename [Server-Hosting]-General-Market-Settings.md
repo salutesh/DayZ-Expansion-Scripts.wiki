@@ -23,15 +23,15 @@ Maximum distance of a large size vehicle (e.g. aircraft carrier) you own or have
 Array of vehicle class names that should use `MaxLargeVehicleDistanceToTrader` instead of `MaxVehicleDistanceToTrader`.
 
 ### `"LandSpawnPositions"`
-Array of spawn positions and directions for land vehicle spawn zones (e.g. cars).
+Array of spawn positions and orientations for land vehicle spawn zones (e.g. cars).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"AirSpawnPositions"`
-Array of spawn positions and directions for air vehicle spawn zones (e.g. helis).
+Array of spawn positions and orientations for air vehicle spawn zones (e.g. helis).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"WaterSpawnPositions"`
-Array of spawn positions and directions for water vehicle spawn zones (e.g. boats).
+Array of spawn positions and orientations for water vehicle spawn zones (e.g. boats).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
 ### `"NetworkCategories"`
@@ -132,7 +132,7 @@ Max amount of money the players can deposit in the ATM party account/deposit.
 Float.
 
 Controls the global sell price difference of all market items.
-By default this value is 75% of the buy price. Note that you can also configure sell price percentage individually for each market zone (see zone settings) to override the global value individually.
+By default this value is 75% of the buy price. Note that you can also configure sell price percentage individually for each market zone (see [zone settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)) or even individual items (see [market categories and items settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)) to override the global value individually.
 
 # Raw file
 
