@@ -45,4 +45,4 @@ If you want an item to have static price, set both `MinPriceThreshold` and `MaxP
 
 # Raw files
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/Market
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Market
