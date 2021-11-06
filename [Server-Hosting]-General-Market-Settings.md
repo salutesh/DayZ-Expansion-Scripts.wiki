@@ -136,4 +136,4 @@ By default this value is 75% of the buy price. Note that you can also configure 
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/market/MarketSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/MarketSettings.json
