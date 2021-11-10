@@ -106,7 +106,7 @@ Bool.
 
 ### `"ServerMarkers"`
 
-Array. Allow server owners to display server markers on the map. See [this tutorial](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-server-markers) for more explaination.
+Array. Allow server owners to display server markers on the map. See [this tutorial](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers) for more explaination.
 
 ### `"EnableHUDCompass"`
 Bool.
