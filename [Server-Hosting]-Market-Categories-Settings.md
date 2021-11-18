@@ -27,7 +27,7 @@ https://www.color-hex.com/ (without the # )
 ### `"InitStockPercent"`
 Float.
 
-Percentage of max stock that each item will be initialized to in each zone on server start (will only take effect for new zone files or zone files that did not have the item yet, or if you remove the item's existing entry from the existing zone file).
+Percentage of max stock that each item will be initialized to in each zone on first server start (will only take effect for new zone files or zone files that did not have the item yet, or if you remove the item's existing entry from the existing zone file).
 
 ### `"Items"`
 Array of items.
