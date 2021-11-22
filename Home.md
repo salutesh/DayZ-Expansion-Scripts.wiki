@@ -9,7 +9,6 @@ The mod consists of many features and modules, almost everything in this mod can
 If you experience any bugs or problems, please join our [Discord](https://discord.gg/jvqw5yS) and report them to us!
 
 ### General Wiki
-* [Setting up offline mode](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-offline-mode)
 * [Classname List](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5DList-of-the-classnames)
 * [Crafting Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Crafting-Guide)
 * [Basebuilding Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Basebuilding-Guide)
