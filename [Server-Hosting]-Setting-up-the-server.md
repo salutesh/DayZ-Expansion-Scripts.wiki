@@ -11,6 +11,7 @@
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
 - [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
 - [DayZ-Expansion-Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
+- [DayZ-Expansion-Name-Tags](https://steamcommunity.com/sharedfiles/filedetails/?id=2576460232)
 - [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799)
 - [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
 
@@ -47,21 +48,9 @@ Make sure your bat file is inside your server folder as shown with the picture a
 
 ## Mission files
 
-Download the latest missions at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases) and extract the content of the zip file (click on _source code_ to download the package).
+Download the latest template at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions).
 
-Take the mission files **without COM in their name**. COM is for offline mode and is not for servers.
-
-![](https://i.imgur.com/yVtrGnb.png)
-
-Copy and paste them inside your mpmission folder of your server. You should have this two new folders in this directory : 
-
-![](https://i.imgur.com/4mLI7NV.png)
-
-Now go back to the dayz server root directory and open your "**serverDZ.cfg**" config file (if you are on a web provider, make sure you can add custom mission or that you have expert mode enabled). You also maybe have a panel to change your selected mission, this should also work.
-
-Inside this file, look for the template and change it to match this screenshot. You can choose to use the non Gloom mission if you want to. Gloom allow for better lighting visuals, this is the only difference !
-
-![](https://i.imgur.com/eS46Rtu.png)
+Then follow the instructions in the file tutorials.txt
 
 ## Server config
 
