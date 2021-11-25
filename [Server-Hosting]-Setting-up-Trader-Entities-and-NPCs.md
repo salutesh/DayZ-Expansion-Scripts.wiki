@@ -2,130 +2,136 @@
 
 ***
 
-**IMPORTANT:**
+# 0) Mission Setup
 
-To enable loading of trader entities/NPCs, use an Expansion mission and make sure `loadTraderNPCs` is set to `true` in your **Expansion.`<MapName>`\init.c** (this will be the default if you use an up-to-date mission, but you may have to enable it yourself if you use an older one)!
+Download this template and follow the instructions meant to make your mission compatible for the expansion market:
 
-All trader entities/NPCs need to be configured using `.map` files in the following directory:
+https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
-**mpmissions/Expansion.`<MapName>`/expansion/traders/MyTrader.map**
+# 1) Setting up a Trader
 
-If you want to use the [Enfusion AI mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513) for trader NPCs, be aware that AI traders have a higher performance impact than static NPCs.
+You will need the following informations for your futur trader:
+- Trader Classname
+- Trader Type (is it a vehicle trader, a weapon trader or a clothing trader for example)
+- Position
+- Orientation
+- The gear (outfit) you will give to your trader (classnames)
 
-* The file is a simple text file that needs to follow our `.map` file format (see below).
-* The file name can be what ever you want.
+You can use the mod [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) while loading the DayZ Expansion Market (and it's required mods) to place and configure your traders.
 
+You can also use any admin tools or map editing tools to do the same steps.
 
-Every trader entity/NPC needs an entry (one line per trader entity) in one or several `.map` files in the following format:
+```TraderClassName.TraderType|Position|Orientation|Gear```
 
-    <TraderEntityClassName>.<TraderFileName>|<Position>|<Orientation>|<Gear>
+```TraderClassName.TraderType|X Y Z|Rotation Yaw Pitch|Gear```
 
 Example:
 
-    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue
+```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
 
-`TraderEntityClassName`
+## 1.A) What are the Trader classnames ?
 
-This is the entity/NPC class name (in this example ExpansionTraderDenis).
-
-`TraderFileName`
-
-This is the trader configuration file name (in this example Weapons), without the JSON extension, that controls what the trader sells/buys. It is separated from the trader entity class name with a dot (`.`), much like a file extensions, but is the trader file's base name instead.
-The TraderFileName parameter here needs to be the same as one of the configured trader JSON files from the trader settings folder (ExpansionMod\Traders).
-For further information, please take a look at our Wiki page about the trader settings:
-https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings
-
-`Position`
-
-Either a single position vector or a list of vectors (delimited by commas `,`) aka waypoints. **Waypoints will only work if the entity is an eAI trader.**
-
-`Orientation`
-
-Single vector.
-
-The direction the trader entity/NPC will be facing.
-
-`Gear`
-
-List of items that should be in the trader entity's inventory (i.e. clothes), delimited by comma (`,`). Attachments on items are possible by separating them from the main item with plus signs `+`. E.g. `BeanieHat_Pink,Jeans_Blue,TShirt_Red,AKM+Mag_AKM_30Rnd+KobraOptic,Mag_AKM_30Rnd`
-
-
-***
+All this classnames can be used as a Trader you can interact with. You can pick as many times the same classname for different traders
 
 List of default static trader entities:
-
-    ExpansionTraderPumpkin
-    ExpansionTraderZucchini
-    ExpansionExchangeMachine
-    ExpansionTraderLockerClosedBlueV1
-    ExpansionTraderLockerClosedBlueV2
-    ExpansionTraderLockerClosedBlueV3
-    ExpansionTraderLockerClosedV1
-    ExpansionTraderLockerClosedV2
-    ExpansionTraderLockerClosedV3
+```
+ExpansionTraderPumpkin
+ExpansionTraderZucchini
+ExpansionExchangeMachine
+ExpansionTraderLockerClosedBlueV1
+ExpansionTraderLockerClosedBlueV2
+ExpansionTraderLockerClosedBlueV3
+ExpansionTraderLockerClosedV1
+ExpansionTraderLockerClosedV2
+ExpansionTraderLockerClosedV3
+```
 
 List of default static trader NPCs:
+```
+ExpansionTraderMirek
+ExpansionTraderDenis
+ExpansionTraderBoris
+ExpansionTraderCyril
+ExpansionTraderElias
+ExpansionTraderFrancis
+ExpansionTraderGuo
+ExpansionTraderHassan
+ExpansionTraderIndar
+ExpansionTraderJose
+ExpansionTraderKaito
+ExpansionTraderLewis
+ExpansionTraderManua
+ExpansionTraderNiki
+ExpansionTraderOliver
+ExpansionTraderPeter
+ExpansionTraderQuinn
+ExpansionTraderRolf
+ExpansionTraderSeth
+ExpansionTraderTaiki
+ExpansionTraderLinda
+ExpansionTraderMaria
+ExpansionTraderFrida
+ExpansionTraderGabi
+ExpansionTraderHelga
+ExpansionTraderIrena
+ExpansionTraderJudy
+ExpansionTraderKeiko
+ExpansionTraderEva
+ExpansionTraderNaomi
+```
 
-    ExpansionTraderMirek
-    ExpansionTraderDenis
-    ExpansionTraderBoris
-    ExpansionTraderCyril
-    ExpansionTraderElias
-    ExpansionTraderFrancis
-    ExpansionTraderGuo
-    ExpansionTraderHassan
-    ExpansionTraderIndar
-    ExpansionTraderJose
-    ExpansionTraderKaito
-    ExpansionTraderLewis
-    ExpansionTraderManua
-    ExpansionTraderNiki
-    ExpansionTraderOliver
-    ExpansionTraderPeter
-    ExpansionTraderQuinn
-    ExpansionTraderRolf
-    ExpansionTraderSeth
-    ExpansionTraderTaiki
-    ExpansionTraderLinda
-    ExpansionTraderMaria
-    ExpansionTraderFrida
-    ExpansionTraderGabi
-    ExpansionTraderHelga
-    ExpansionTraderIrena
-    ExpansionTraderJudy
-    ExpansionTraderKeiko
-    ExpansionTraderEva
-    ExpansionTraderNaomi
+List of default [Enfusion AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513) trader NPCs (require the mod [Enfusion AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513)) :
+```
+ExpansionTraderAIMirek
+ExpansionTraderAIDenis
+ExpansionTraderAIBoris
+ExpansionTraderAICyril
+ExpansionTraderAIElias
+ExpansionTraderAIFrancis
+ExpansionTraderAIGuo
+ExpansionTraderAIHassan
+ExpansionTraderAIIndar
+ExpansionTraderAIJose
+ExpansionTraderAIKaito
+ExpansionTraderAILewis
+ExpansionTraderAIManua
+ExpansionTraderAINiki
+ExpansionTraderAIOliver
+ExpansionTraderAIPeter
+ExpansionTraderAIQuinn
+ExpansionTraderAIRolf
+ExpansionTraderAISeth
+ExpansionTraderAITaiki
+ExpansionTraderAILinda
+ExpansionTraderAIMaria
+ExpansionTraderAIFrida
+ExpansionTraderAIGabi
+ExpansionTraderAIHelga
+ExpansionTraderAIIrena
+ExpansionTraderAIJudy
+ExpansionTraderAIKeiko
+ExpansionTraderAIEva
+ExpansionTraderAINaomi
+```
 
-List of default Enfusion AI trader NPCs:
+## 1.B) How to get the Trader Type ?
 
-    ExpansionTraderAIMirek
-    ExpansionTraderAIDenis
-    ExpansionTraderAIBoris
-    ExpansionTraderAICyril
-    ExpansionTraderAIElias
-    ExpansionTraderAIFrancis
-    ExpansionTraderAIGuo
-    ExpansionTraderAIHassan
-    ExpansionTraderAIIndar
-    ExpansionTraderAIJose
-    ExpansionTraderAIKaito
-    ExpansionTraderAILewis
-    ExpansionTraderAIManua
-    ExpansionTraderAINiki
-    ExpansionTraderAIOliver
-    ExpansionTraderAIPeter
-    ExpansionTraderAIQuinn
-    ExpansionTraderAIRolf
-    ExpansionTraderAISeth
-    ExpansionTraderAITaiki
-    ExpansionTraderAILinda
-    ExpansionTraderAIMaria
-    ExpansionTraderAIFrida
-    ExpansionTraderAIGabi
-    ExpansionTraderAIHelga
-    ExpansionTraderAIIrena
-    ExpansionTraderAIJudy
-    ExpansionTraderAIKeiko
-    ExpansionTraderAIEva
-    ExpansionTraderAINaomi
+Go to `DayZServer\ServerProfile (or config or SC)\ExpansionMod\Traders` and open the desired json file.
+
+At the line 3 you should see the following line:
+
+```"TraderName": "Weapons",```
+
+**Weapons** is your TraderType in this example.
+
+# 2) Adding a Trader
+
+Go to `mpmissions/dayzOffline.MapName/expansion/traders/` and create a file with the format `.map`
+
+For example `MyKamenkaTraders.map`
+
+Inside this file add your new trader you prepared with the step 1 of this guide.
+
+```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
+
+You can add as many traders in this file. One trader = one line
