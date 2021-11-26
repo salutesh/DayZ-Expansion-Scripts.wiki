@@ -41,7 +41,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Adding a Helicopter](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Helicopter)
 * [Allowing player to attach to your vehicle](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
 * [How to use the Expansion Notification](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
-* [Modding] Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
+* [Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
 
 ![features](https://i.imgur.com/xIrXezp.png)
 
