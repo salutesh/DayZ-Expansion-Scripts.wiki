@@ -14,7 +14,7 @@ Bool.
 - 1 = Safezones will be enabled, however they still need to be configured.
 
 ### `"FrameRateCheckSafeZoneInMs"`
-Integer. How often safezone checks for players, zombies and vehicles run. Should be left at default 0 for best responsiveness.
+Integer. How often safezone checks for players, zombies and vehicles run. Should be left at default 0 (= check each tick) for best responsiveness. Granularity is 25ms.
 
 ### `"ActorsPerTick"`
 Integer. How many safezone actors (players, zombies and vehicles combined) are checked each interval (`FrameRateCheckSafeZoneInMs`).
