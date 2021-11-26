@@ -14,7 +14,10 @@ Bool.
 - 1 = Safezones will be enabled, however they still need to be configured.
 
 ### `"FrameRateCheckSafeZoneInMs"`
-Integrer. How often in ms the server need to check if the player is inside a Safezone.
+Integer. How often safezone checks for players, zombies and vehicles run. Should be left at default 0 for best responsiveness.
+
+### `"ActorsPerTick"`
+Integer. How many safezone actors (players, zombies and vehicles combined) are checked each interval (`FrameRateCheckSafeZoneInMs`).
 
 ### `"CircleZones"`
 Array. A list of Circles Zones acting as safezones.
@@ -91,14 +94,11 @@ Bool.
 ### `"EnableForceSZCleanup"`
 Bool.
 
-- 0 = Items on the ground won't be removed automatically if in a safezone (same faith for zombies).
-- 1 = Any items and zombies in a safezone will be removed.
-
-### `"ForceSZCleanupInterval"`
-Integrer. How often the items/zombies cleanup will be done in safezones. This time is in miliseconds (ms)
+- 0 = Items dropped to the ground won't be removed automatically if in a safezone.
+- 1 = Any items dropped to the ground in a safezone will be removed.
 
 ### `"ItemLifetimeInSafeZone"`
-Integrer. Items spawning in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
+Integrer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
 
 # Raw file
 
