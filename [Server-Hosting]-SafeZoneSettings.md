@@ -80,7 +80,7 @@ Array. A list of Polygones Zones acting as safezones.
 ```
 
 ### `"PolygonZones"` -> `"Type"`
-Integrer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
+Integer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
 
 ### `"PolygonZones"` -> `"Positions"`
 Array of Vectors. A list of positions of the Zone in a 3D space (X,Y,Z)
@@ -98,7 +98,7 @@ Bool.
 - 1 = Any items dropped to the ground in a safezone will be removed.
 
 ### `"ItemLifetimeInSafeZone"`
-Integrer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
+Integer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
 
 # Raw file
 
