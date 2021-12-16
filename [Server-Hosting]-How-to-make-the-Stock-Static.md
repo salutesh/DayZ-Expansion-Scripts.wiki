@@ -2,7 +2,7 @@
 
 ***
 
-In this guide, we will explain you what is needed to be changed to make a item stock static and how to make all your items stock static using the software Visual Studio Code. Please note, this is also possible with Notepad++, Sublime and many other text editors, however we will show you only with Visual Studio Code in this Guide.
+In this guide, we will explain you what is needed to be changed to make a item stock static and how to make all your items stock static using the software Visual Studio Code. Please note, this is also possible with Notepad++, SublimeText and many other text editors, however we will show you only with Visual Studio Code in this Guide.
 
 ## 0) Where are my market items configured at ?
 
