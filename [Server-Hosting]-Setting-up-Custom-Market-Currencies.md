@@ -15,7 +15,9 @@ Example: (**Exchange**_Euros.json)
 ```json
 {
     "m_Version": 4,
-    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_EXCHANGE",
+    "TraderName": "Exchange",
+    "DisplayName": "#STR_EXPANSION_MARKET_TRADER_EXCHANGE",
+    "TraderIcon": "Trader",
     "Items": [
         {
             "ClassName": "moneyeuro_1000",
