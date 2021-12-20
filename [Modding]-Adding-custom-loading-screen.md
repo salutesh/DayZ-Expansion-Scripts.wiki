@@ -1,6 +1,8 @@
 [![ExpansionSample-LoadingScreen](https://media.discordapp.net/attachments/718183000969576540/817487620060872704/unknown.png?width=991&height=556)](https://github.com/LieutenantMaster/DayZ-Expansion-LoadingScreen-Sample/)
 
-**Click on the picture above to be redirected on our sample Loading Screen mod.**
+# Source Code
+
+[https://github.com/LieutenantMaster/DayZ-Expansion-LoadingScreen-Sample/](https://github.com/LieutenantMaster/DayZ-Expansion-LoadingScreen-Sample/)
 
 # DISCLAIMER !
 
