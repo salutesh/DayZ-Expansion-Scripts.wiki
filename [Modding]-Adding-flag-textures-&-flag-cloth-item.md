@@ -12,8 +12,6 @@ We are not going to teach you how to create a mod or convert images to .paa/.edd
 
 - [FlagSample.c](#flagsamplec)
 
-- [FlagClothSample.c](#flagclothsamplec)
-
 - [Flag dimensions](#flag-dimensions)
 
 You will need to setup a mod with the usual **config.cpp** for a basic mod. All the files we will create will need to add new flags.
@@ -83,42 +81,36 @@ The hierarchy of the mod we have provided looks like this.
 ## FlagSample.c
 To add a flag texture you need to add the following lines and modifications to your mod within the game script module (3_Game):
 
-	modded class ExpansionStatic
+	modded class ExpansionFlagTextures
 	{
-		override void LoadFlagTextures()
+		override void Load()
 		{
-			super.LoadFlagTextures();
+			super.Load();
 			// This is where you want to add or remove flags !
-			AddFlagTexture("ModName\\data\\flag_name_co.paa", "MyFlagName");
+			Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
 		};
 	};
 To add a flag you need to add the following line:
 
-        AddFlagTexture("ModName\\data\\flag_name_co.paa", "MyFlagName"); //AddFlagTexture(Path to texture, Name);
+	Add("ModName\\data\\flag_name_co.paa", "MyFlagName"); //AddFlagTexture(Path to texture, Name);
 
 If you want to remove a flag that is arleady added by expansion you will need to add the following line to that modification:
 
-	RemoveFlagTexture("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
+	Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 
 This is an example for adding 2 new flags and remove the expansion logo flag from the expansion mod:
 
-	modded class ExpansionStatic
+	modded class ExpansionFlagTextures
 	{
-		override void LoadFlagTextures()
+		override void Load()
 		{
-			super.LoadFlagTextures();
+			super.Load();
 			// This is where you want to add or remove flags !
-			AddFlagTexture("ModName\\data\\flag_name_co.paa", "MyFlagName");
-			AddFlagTexture("ModName\\data\\flag_name2_co.paa", "MyFlagName2");
-			RemoveFlagTexture("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
+			Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
+			Add("ModName\\data\\flag_name2_co.paa", "MyFlagName2");
+			Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 		};
 	};
-
-## FlagClothSample.c
-To add the flag cloth item (#config.cpp contains the configuration) you need to add the class name of that new item to the world script module.
-Simply define your item class with the correct class name like this:
-
-	class Expansion_Flag_BohemiaInteractive extends Flag_Base {};
 
 ## Flag dimensions
 
