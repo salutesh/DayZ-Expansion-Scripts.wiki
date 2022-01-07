@@ -35,6 +35,20 @@ Array [String].
 
 Filenames (without JSON extension) of market categories in ExpansionMod\Market that this trader should show. Can be used instead of or in addition to `Items`. Also supports the same buy/sell integers (see below) as `Items`, but has to be entered in a slightly different way (instead of `"CategoryFilename"`, use `"CategoryFilename:<value>"`).
 
+- 0 = Can only be bought from this trader, but not sold
+- 1 = Buy and Sell
+- 2 = Can only be sold to this trader, but not bought
+- 3 = Not visible but still available for item customisation (weapons, vests, backpacks) and attachments (vehicles)
+
+Example:
+
+```json
+    "Categories": {
+        "Cars:1",
+        "Vehicle_Parts:3"
+    }
+```
+
 ### `"Items"`
 Map [String, Integer].
 
