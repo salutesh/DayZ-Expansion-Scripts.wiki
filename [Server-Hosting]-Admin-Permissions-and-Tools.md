@@ -18,6 +18,8 @@
 
 Firstly, make sure your admin logs are enabled ! How so ? By adding `-adminlog` in your server launch options.
 
+P.S. You can also find this id from the dayzserver_timedate_timedate.rpt logs
+
 ![Server Launch Options](https://i.imgur.com/gHgTNQy.png)
 
 Now your server should generate new logs files in ADM format in your server profile (or config) folder
