@@ -4,9 +4,9 @@
 
 - [Granting someone admin](#granting-someone-admin)
 
-- [Setting up permisisons](#setting-up-permisisons) TODO
+- [Setting up permisisons](#setting-up-permisisons)
 
-- [Setting up roles](#setting-up-roles) TODO
+- [Setting up roles](#setting-up-roles)
 
 - [Troubleshooting](#troubleshooting)
 
@@ -56,9 +56,19 @@ _**Disclaimer**, this part is more advanced and does not require you to do the f
 
 ### 2. How to add specific permissions to a user ?
 
+In `ServerProfile\PermissionsFramework\Permissions` open the file with the GUID of the user you want to edit his permissions.
+
 ## Setting up roles
 
 _**Disclaimer**, this part is more advanced and does not require you to do the following steps to have a functionnal server and/or admin tool_
+
+In `ServerProfile\PermissionsFramework\Roles` create a txt file with the name of your role. In this example we will create a `moderator.txt` file.
+
+Open the `everyone.txt` file, copy all it's content and paste it inside your new file (moderator.txt).
+
+Now change the permissions to your liking !
+
+If you want to assign someone with this role, simply add the file name in his Roles like you did with admin previously !
 
 ## Troubleshooting
 
