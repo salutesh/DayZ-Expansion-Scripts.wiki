@@ -87,12 +87,12 @@ To add a flag texture you need to add the following lines and modifications to y
 		{
 			super.Load();
 			// This is where you want to add or remove flags !
-			Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
+			Add("<path to flag texture>", "Flag Example 1");
 		};
 	};
 To add a flag you need to add the following line:
 
-	Add("ModName\\data\\flag_name_co.paa", "MyFlagName"); //AddFlagTexture(Path to texture, Name);
+	Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
 
 If you want to remove a flag that is arleady added by expansion you will need to add the following line to that modification:
 
