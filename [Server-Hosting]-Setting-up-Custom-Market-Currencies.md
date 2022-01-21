@@ -79,12 +79,6 @@ MaxPriceThreshold and MinPriceThreshold always need to have the same values like
 
 Needs to be 1, or else the exchange of currency at an exchange trader will not work as expected!
 
-`PurchaseType`
-
-Needs to be 0 for currency items!
-
-Leave the other parameters empty, like in the example above, as we don't need them for currency.
-
 # Trader Settings
 
 To define which type of currency will be accepted by each trader, we need to add the desired currency items to the `Currencies` array of the individual traders.
