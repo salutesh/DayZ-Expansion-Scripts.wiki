@@ -14,18 +14,19 @@ You can define as many currency items as you want/need here. There is no limit.
 Example: (**Exchange**_Euros.json)
 ```json
 {
-    "m_Version": 4,
-    "TraderName": "Exchange",
-    "DisplayName": "#STR_EXPANSION_MARKET_TRADER_EXCHANGE",
-    "TraderIcon": "Trader",
+    "m_Version": 8,
+    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_EXCHANGE",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "InitStockPercent": 75,
     "Items": [
         {
             "ClassName": "moneyeuro_1000",
             "MaxPriceThreshold": 1000,
             "MinPriceThreshold": 1000,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 1,
             "MinStockThreshold": 1,
-            "PurchaseType": 0,
             "SpawnAttachments": [],
             "Variants": []
         },
@@ -33,9 +34,9 @@ Example: (**Exchange**_Euros.json)
             "ClassName": "moneyeuro_100",
             "MaxPriceThreshold": 100,
             "MinPriceThreshold": 100,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 1,
             "MinStockThreshold": 1,
-            "PurchaseType": 0,
             "SpawnAttachments": [],
             "Variants": []
         },
@@ -43,9 +44,9 @@ Example: (**Exchange**_Euros.json)
             "ClassName": "moneyeuro_10",
             "MaxPriceThreshold": 10,
             "MinPriceThreshold": 10,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 1,
             "MinStockThreshold": 1,
-            "PurchaseType": 0,
             "SpawnAttachments": [],
             "Variants": []
         },
@@ -53,9 +54,9 @@ Example: (**Exchange**_Euros.json)
             "ClassName": "moneyeuro_1",
             "MaxPriceThreshold": 1,
             "MinPriceThreshold": 1,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 1,
             "MinStockThreshold": 1,
-            "PurchaseType": 0,
             "SpawnAttachments": [],
             "Variants": []
         }
