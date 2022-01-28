@@ -11,7 +11,7 @@ It is important that the file name starts with `Airdrop_`!
 
 ## Configuring a airdrop
 
-Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the following lines :
+Inside your Airdrop_MyCustomDrop.json file you just created copy and paste the following lines :
 ```json
 {
     "Enabled": 1,
