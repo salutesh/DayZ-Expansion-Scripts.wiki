@@ -1,5 +1,6 @@
 Last updated the 2nd of October 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
+Unlike most other settings that may not map-specific, you can find the BaseBuildingSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
 
 ***
 
