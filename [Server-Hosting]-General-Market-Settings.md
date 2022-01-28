@@ -1,6 +1,6 @@
 [Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
-Unlike most other settings that may not map-specific, you can find the MarketSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
+Unlike most other settings that may not be map-specific, you can find the MarketSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
 
 ***
 
