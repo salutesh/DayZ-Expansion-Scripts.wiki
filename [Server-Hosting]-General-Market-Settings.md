@@ -1,5 +1,7 @@
 [Return to the overview "The Market System"](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
+Unlike most other settings that may not map-specific, you can find the MarketSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
+
 ***
 
 ### `"m_Version"`
@@ -80,13 +82,6 @@ The format is hexadecimal RRGGBBAA or RGBA (alpha is optional).
 
 You can use this site to generate the hex color values for these settings: https://color.adobe.com/de/create/color-wheel
 (if you want alpha transparency, you have to add it manually after the first six digits)
-
-### `"MarketAmmoBoxes"`
-Array of ammo boxes and respective ammo.  
-
-This configuration necessary so the ammo filters can work properly.
-If you would like to add new custom ammo types with their ammo boxes to the filter system, then you need to add the
-ammo class name and the matching ammo box class name so the filter can display the ammo box of that ammo type when applied and the players weapon can chamber that ammo.
 
 ### `"CurrencyIcon"`:
 String.
