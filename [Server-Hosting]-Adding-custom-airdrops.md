@@ -2,26 +2,12 @@
 
 ## Adding a airdrop
 
-First go to your server Expansion settings and open the MissionSettings.json file `\Profile (or config)\ExpansionMod\Settings`
+Go to `\mpmissions\dayzOffline.<mapanme>\expansion\missions` and create a file named `Airdrop_<yourcustomname>.json`
+e.g.
 
-![Server Expansion Settings Path](https://i.imgur.com/FXjTRN8.png)
+Airdrop_MyCustomDrop.json
 
-Inside this file you should have all the already configured airdrops for ChernaruPlus. The `TimeBetweenMissions` is in miliseconds !
-
-![MissionSettings file](https://i.imgur.com/r8xjgjp.png)
-
-Add the following lines (you have a picture to show how it should be done)
-
-        {
-            "MissionType": "ExpansionMissionEventAirdrop",
-            "MissionPath": "$profile:ExpansionMod\\Missions\\NameOfMyCustomAirdrop.json"
-        },
-
-![Configured mission settings](https://i.imgur.com/TOaQuVC.png)
-
-Now go to `\Profile (or config)\ExpansionMod\Missions` and create a file with the name you choosed to
-
-![creating a json file](https://i.imgur.com/MLJNdqM.png)
+It is important that the file name starts with `Airdrop_`!
 
 ## Configuring a airdrop
 
@@ -52,8 +38,9 @@ Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the 
                 "AKS74U_Bttstck"
             ],
             "Chance": 0.07999999821186066,
-            "Variants": [],
-            "Max": -1
+            "QuantityPercent": -1,
+            "Max": -1,
+            "Variants": []
         },
         {
             "Name": "FirstAidKit",
@@ -66,6 +53,8 @@ Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the 
                 "BandageDressing"
             ],
             "Chance": 0.3799999952316284,
+            "QuantityPercent": -1,
+            "Max": -1,
             "Variants": [
                 {
                     "Name": "FirstAidKit",
@@ -80,15 +69,15 @@ Inside your NameOfMyCustomAirdrop.json file you just created copy and paste the 
                     "Attachments": [],
                     "Chance": 0.13157899677753449
                 }
-            ],
-            "Max": -1
+            ]
         },
         {
             "Name": "Bear_Pink",
             "Attachments": [],
             "Chance": 0.70,
-            "Variants": [],
-            "Max": 2
+            "QuantityPercent": -1,
+            "Max": 2,
+            "Variants": []
         }
     ],
     "Infected": [
@@ -149,8 +138,9 @@ In a quick glance, this is how it can look like.
     "Name": "My_ClassName",
     "Attachments": [],
     "Chance": 0.5,
-    "Variants": [],
-    "Max": 10
+    "QuantityPercent": -1,
+    "Max": 10,
+    "Variants": []
 }
 ```
 
@@ -164,6 +154,8 @@ But if we want to go more complex with attachments on the items and variants (so
         "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
     ],
     "Chance": 0.07,
+    "QuantityPercent": -1,
+    "Max": -1,
     "Variants": [
         {
             "Name": "My_ClassName",
@@ -181,8 +173,7 @@ But if we want to go more complex with attachments on the items and variants (so
             ],
             "Chance": 0.13157899677753449
         }
-    ],
-    "Max": -1
+    ]
 }
 ```
 
