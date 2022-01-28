@@ -2,7 +2,7 @@
 
 ## Adding a airdrop
 
-Go to `\mpmissions\dayzOffline.<mapanme>\expansion\missions` and create a file named `Airdrop_<yourcustomname>.json`
+Go to `mpmissions\dayzOffline.<mapanme>\expansion\missions` in your server directory and create a file named `Airdrop_<yourcustomname>.json`
 e.g.
 
 Airdrop_MyCustomDrop.json
