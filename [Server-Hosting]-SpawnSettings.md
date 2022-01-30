@@ -118,9 +118,6 @@ Bool.
 - 0 = Players will spawn randomly on the map like in vanilla.
 - 1 = Players will be able to choose where to spawn on the map according the config done bellow.
 
-### `"SpawnSelectionScreenMenuID"`
-Integrer. The ID of the menu. If you are a modder, it will allow you to create custom menus.
-
 ### `"SpawnOnTerritory"`
 Bool.
 
