@@ -1,4 +1,4 @@
-Last updated the 28th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 03rd of Febuary 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -73,8 +73,9 @@ Array. A list of items that can spawn in this crate
 - Name: You have to give the exact Classname of the item
 - Attachments: his attachements if you want it to spawn with items attached to it.
 - Chance: The chance of spawning (1.00 = 100% and 0.00 = 0%)
-- Variants: Variants of the items. It could be different colors of the same item, or different attachments for the same gun.
+- QuantityPercent: -1 will be it's default value (100%). -2 will use the quantmin and quandmax from your types.xml and any values between 0 and 100 will be the quantity in percentage.
 - Max: The maximum amount of time this item is allowed to be spawned in the container. -1 will skip this condition
+- Variants: Variants of the items. It could be different colors of the same item, or different attachments for the same gun.
 
 ### `"Containers"` -> `"Infected"`
 Array. A list of infected classnames
