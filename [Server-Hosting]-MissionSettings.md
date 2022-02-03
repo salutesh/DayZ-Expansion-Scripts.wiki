@@ -1,4 +1,4 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 3rd of Febuary 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -30,4 +30,4 @@ Integrer. Minimum required of players to start a mission.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/MissionSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/MissionSettings.json
