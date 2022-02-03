@@ -201,4 +201,4 @@ Integrer.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/BaseBuildingSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/BaseBuildingSettings.json
