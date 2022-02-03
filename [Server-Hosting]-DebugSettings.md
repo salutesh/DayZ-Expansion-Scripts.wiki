@@ -1,4 +1,6 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 3rd of Febuary 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+
+This file is only for technical use, if you are not a modder it is recommended to ignore this file.
 
 ***
 
@@ -34,4 +36,4 @@ Integrer.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/DebugSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/DebugSettings.json
