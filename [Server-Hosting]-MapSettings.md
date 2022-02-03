@@ -1,4 +1,4 @@
-Last updated the 4th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 3rd of February 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 Unlike most other settings that may not be map-specific, you can find the MapSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
 
@@ -144,4 +144,4 @@ You can use [this website to generate the RGBA color](https://htmlcolors.com/rgb
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/MapSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MapSettings.json
