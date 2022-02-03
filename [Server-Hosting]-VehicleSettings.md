@@ -1,4 +1,4 @@
-Last updated the 29th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 3rd of Febuary 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
 
@@ -7,7 +7,7 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"VehicleSync"` - Work in progress. Keep this setting to 1
+### `"VehicleSync"` - Work in progress. Currently disabled
 Integrer.
 
 - 0 = Vehicles will be simulated by the Server and only the server.
@@ -135,8 +135,29 @@ Integrer. If the player crash (or server crash). Should the player be placed on 
 - 1 = Always
 - 2 = Only on server restarts
 
+### `"RevvingOverMaxRPMRuinsEngineInstantly"`
+Bool.
+
+- 0 = Disabled, the engine won't be damaged.
+- 1 = Going beyond the red bar from your RPM gauge will ruin the vehicle engine. (vanilla)
+
+### `"VehicleDropsRuinedDoors"`
+Bool.
+
+- 0 = Disabled (vanilla)
+- 1 = If a car door is ruined, this door will detach from the vehicle and fall down.
+
+### `"ExplodingVehicleDropsAttachments"`
+Bool.
+
+- 0 = Disabled (vanilla)
+- 1 = All the attachments of this vehicle will be detached and will fall.
+
+### `"ForcePilotSyncIntervalSeconds"`
+Float. How often the server should force the pilot (driver) to be synced with the server.
+
 ### `"VehiclesConfig"`
-Array. A list of classnames (vehicles) and their config for player attachment and their weight (used for towing)
+Array. A list of classnames (vehicles) and their config for player attachment
 
 ### `"VehiclesConfig"` -> `"ClassName"`
 String. The classname of the vehicle
