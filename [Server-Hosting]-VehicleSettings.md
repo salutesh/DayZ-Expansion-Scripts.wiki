@@ -7,12 +7,16 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"VehicleSync"` - Work in progress. Currently disabled
-Integrer.
+### `"VehicleSync"` - Work in progress.
+Integer.
 
-- 0 = Vehicles will be simulated by the Server and only the server.
-- 1 = Vehicles will be simulated by the Server prediciting player actions. To make it easy to understand, it's Client and server sync. 
-- 2 = Vehicles will be simulated by the client (player).
+- 0 = Server will try to sync to client.
+- 1 = Client will try to sync to server ("clientside vehicles").
+
+### `"ForcePilotSyncIntervalSeconds"` - Experimental option, likely to be removed at some point.
+Float.
+
+Time interval to try and sync pilot in seconds. Set to 0 to disable.
 
 ### `"VehicleRequireKeyToStart"`
 Bool.
@@ -34,7 +38,7 @@ Bool.
 - 1 = Allow players to access the inventory of the vehicle even if this vehicle is locked.
 
 ### `"MasterKeyPairingMode"`
-Integrer.
+Integer.
 
 - -1 = infinite master pairing uses
 - 0 = disabled. You can pair any keys to your already paired car.
@@ -45,7 +49,7 @@ Integrer.
 P.S. Expansion provide his own "KeyGrinder" but we have added compability to the KeyGrinder from the mod MuchCarKeys in case if you want to
 
 ### `"MasterKeyUses"`
-Integrer. Amount of times the masterkey can pair unpaired keys.
+Integer. Amount of times the masterkey can pair unpaired keys.
 
 ### `"CanPickLock"`
 Bool.
@@ -57,13 +61,13 @@ Bool.
 Array. A list of classnames (items) allowed to lockpick cars.
 
 ### `"PickLockChancePercent"`
-Integrer. The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**)
+Integer. The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**)
 
 ### `"PickLockTimeSeconds"`
 Integrer. How many seconds it will take to do the lock pick action
 
 ### `"PickLockToolDamagePercent"`
-Integrer. How much damage the tool will take when completing the action. In percentage (**from 0 to 100**).
+Integer. How much damage the tool will take when completing the action. In percentage (**from 0 to 100**).
 
 ### `"VehicleLockedAllowInventoryAccess"`
 Bool.
@@ -123,13 +127,13 @@ Bool.
 Array. A list of classnames (items) allowed to change the lock of a vehicle.
 
 ### `"ChangeLockTimeSeconds"`
-Integrer. Time it will take to change the lock in seconds (s)
+Integer. Time it will take to change the lock in seconds (s)
 
 ### `"PickLockToolDamagePercent"`
 Float. How much damage the tool will take when executing the action (in percentage, from 0 to 100)
 
 ### `"PlacePlayerOnGroundOnReconnectInVehicle"`
-Integrer. If the player crash (or server crash). Should the player be placed on the ground ?
+Integer. If the player crash (or server crash). Should the player be placed on the ground ?
 
 - 0 = disabled
 - 1 = Always
