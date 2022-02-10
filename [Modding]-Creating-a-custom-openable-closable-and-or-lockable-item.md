@@ -2,7 +2,7 @@ Creating a custom openable/closable and/or lockable item has become very easy wi
 
 # Simple examples
 
-An example for a container item that can be opened/closed and will allow access to its inventory accordingly (we will be using an existing item as a base, the vanilla SeaChest):
+An example for a container item that can be opened/closed and will allow access to its inventory accordingly (we will be using an existing item as a base, the vanilla SeaChest, note that this also means there will be no open/close animation because the SeaChest doesn't have them):
 
 config.cpp
 ```csharp
