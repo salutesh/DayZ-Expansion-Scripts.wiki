@@ -44,6 +44,7 @@
 
 # Expansion Modding:
 
+- [Adding a custom openable/closable or lockable item](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-a-custom-openable-closable-and-or-lockable-item)
 - [Adding a Boat](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Boat)
 
 - [Adding a Helicopter](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Helicopter)
