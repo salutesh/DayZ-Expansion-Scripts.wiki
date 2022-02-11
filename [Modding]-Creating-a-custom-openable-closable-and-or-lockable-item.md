@@ -32,6 +32,8 @@ class CfgVehicles
 	class SeaChest;
 	class ExpansionLockableChest: SeaChest
 	{
+		//! @note Att_CominationLock will also work if you want to support RoomService's CodeLock mod
+		//! as well, but then you should disable the vanilla CombinationLocks from spawning
 		attachments[] = {"Att_ExpansionCodeLock"};
 	};
 };
@@ -53,6 +55,8 @@ class CfgVehicles
 	class SeaChest;
 	class ExpansionOpenableLockableChest: SeaChest
 	{
+		//! @note Att_CominationLock will also work if you want to support RoomService's CodeLock mod
+		//! as well, but then you should disable the vanilla CombinationLocks from spawning
 		attachments[] = {"Att_ExpansionCodeLock"};
 		expansionIsOpenable = 1;
 	};
@@ -75,14 +79,20 @@ If you want certain actions to be only available when a player is aiming at a sp
 ```csharp
 class MyCustomOpenableLockableContainer: Container_Base
 {
+#ifdef EXPANSIONMODBASEBUILDING
     override bool ExpansionCanOpen(string selection)
     {
-        return selection == "my_custom_lid_selection";  //! Player can only open/close if looking at the lid
+        return selection == "my_custom_lid_selection";  //! Can only open/close if looking at lid
     }
 
     override bool ExpansionHasCodeLock(string selection)
     {
-        return selection == "my_custom_codelock_selection";  //! Player can only interact with the attached codelock if looking at it
+        return selection == "my_custom_codelock_selection";  //! Can only interact with codelock if looking at it
     }
+#else
+    //! If Expansion isn't loaded, you'll have to implement opening/closing/locking yourself
+#endif
 }
 ```
+
+The `#ifdef` is there so you can make your modded item work without Expansion as well.
