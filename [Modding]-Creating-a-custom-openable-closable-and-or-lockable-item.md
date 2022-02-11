@@ -82,11 +82,15 @@ class MyCustomOpenableLockableContainer: Container_Base
 #ifdef EXPANSIONMODBASEBUILDING
     override bool ExpansionCanOpen(PlayerBase player, string selection)
     {
+        if (!super.ExpansionCanOpen(player, selection))
+            return false;
         return selection == "my_custom_lid_selection";  //! Can only open/close if looking at lid
     }
 
     override bool ExpansionHasCodeLock(string selection)
     {
+        if (!super.ExpansionHasCodeLock(selection))
+            return false;
         return selection == "my_custom_codelock_selection";  //! Can only interact with codelock if looking at it
     }
 #else
