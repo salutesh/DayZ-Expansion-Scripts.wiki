@@ -1,4 +1,4 @@
-Creating a custom openable/closable and/or lockable item has become very easy with Expansion 1.6.53.
+Creating a custom openable/closable and/or lockable item, or adding that support to an existing item, has become very easy with Expansion 1.6.53.
 
 # Simple examples
 
