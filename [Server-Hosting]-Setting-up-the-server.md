@@ -1,5 +1,3 @@
-![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
-
 ![mods infographic](https://cdn.discordapp.com/attachments/537245663256379392/943645348616888320/DayZ-Expansion-Infographic-COT-optional.png)
 
 ## Downloading the mods you need/want
