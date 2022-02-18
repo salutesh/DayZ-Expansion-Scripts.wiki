@@ -101,7 +101,7 @@ https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Tra
 # ATM Currencies
 
 To define which type of currency will be accepted by the ATM, we need to add the desired currency items to the `Currencies` array of the MarketSettings.
-The MarketSettings file is located in your mission directory (`mpmissions/dayzoffline.mapname/expansion/Settings/`).
+The MarketSettings file is located in your mission directory (`mpmissions/dayzoffline.mapname/expansion/settings/`).
 
 Example:
 ```json
