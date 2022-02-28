@@ -45,7 +45,7 @@ Don't touch this setting as it's automatically generated and will be overwritten
 Colors to be used for the market menu.
 
 If you would like to customize the style of the menu you can do that by changing the color values in this section.
-The format is hexadecimal RRGGBBAA or RGBA (alpha is optional).
+The format is hexadecimal RRGGBBAA, hexadecimal RGBA, or decimal R G B A with range 0-255 (alpha is optional in all cases).
 
 * `"BaseColorVignette"`: **Vignette background color of the menu**
 * `"BaseColorHeaders"`: **Color for all the header elements**
