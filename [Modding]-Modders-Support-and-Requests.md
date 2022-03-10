@@ -43,9 +43,8 @@ If **you are the author** of this map, [please open a issue](https://github.com/
 
 **Please note**:
 - We are providing a [template](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/tree/master/Template) to import to any maps
-- A map supported officialy will benefit of the following:
+- A map supported officialy can benefit of the following:
   - Configured Expansion mission.
-  - Configured ExpansionCOM (offline mode) mission
   - Configured Spawn Selection (based on the author vision)
   - Configured Missions (airdrops)
   - Configured Spawn Gear/Outfits (if needed)
