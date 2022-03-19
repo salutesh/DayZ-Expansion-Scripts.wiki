@@ -58,6 +58,22 @@ Array. A list of airdrop containers with their loot and types of infecteds.
 ### `"Containers"` -> `"Container"`
 String. The classname of the container.
 
+We are currently providing 12 different containers skins
+```
+ExpansionAirdropContainer
+ExpansionAirdropContainer_Grey
+ExpansionAirdropContainer_Blue
+ExpansionAirdropContainer_Olive
+ExpansionAirdropContainer_Medical
+ExpansionAirdropContainer_Military
+ExpansionAirdropContainer_Military_GreenCamo
+ExpansionAirdropContainer_Military_MarineCamo
+ExpansionAirdropContainer_Military_OliveCamo
+ExpansionAirdropContainer_Military_OliveCamo2
+ExpansionAirdropContainer_Military_WinterCamo
+ExpansionAirdropContainer_Basebuilding
+```
+
 ### `"Containers"` -> `"Usage"`
 Integrer.
 
@@ -76,6 +92,36 @@ Array. A list of items that can spawn in this crate
 - QuantityPercent: -1 will be it's default value (100%). -2 will use the quantmin and quandmax from your types.xml and any values between 0 and 100 will be the quantity in percentage.
 - Max: The maximum amount of time this item is allowed to be spawned in the container. -1 will skip this condition
 - Variants: Variants of the items. It could be different colors of the same item, or different attachments for the same gun.
+
+Example:
+```json
+"Loot": [
+    {
+        "Name": "FirstAidKit",
+        "Attachments": [
+            "BandageDressing"
+        ],
+        "Chance": 0.38,
+        "QuantityPercent": -1,
+        "Max": -1,
+        "Variants": [
+            {
+                "Name": "FirstAidKit",
+                "Attachments": [
+                    "BandageDressing",
+                    "SalineBagIV"
+                ],
+                "Chance": 0.13
+            },
+            {
+                "Name": "FirstAidKit",
+                "Attachments": [],
+                "Chance": 0.13
+            }
+        ]
+    },
+],
+```
 
 ### `"Containers"` -> `"Infected"`
 Array. A list of infected classnames
