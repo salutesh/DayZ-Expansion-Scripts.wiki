@@ -1,6 +1,6 @@
 ![airdrop](https://i.imgur.com/TZpLHYq.png)
 
-## Adding a airdrop
+## Creating the file
 
 Go to `mpmissions\dayzOffline.<mapanme>\expansion\missions` in your server directory and create a file named `Airdrop_<yourcustomname>.json`
 e.g.
@@ -9,7 +9,42 @@ Airdrop_MyCustomDrop.json
 
 It is important that the file name starts with `Airdrop_`!
 
-## Configuring a airdrop
+## Configuring the file
+
+### A) Random Airdrop
+
+Random airdrops will take a random container (airdrop type) from the **airdropsettings.json** (from server profile/expansionmod/settings/) and will use this file as a new potential location to spawn one of the configured crate from the **airdropsettings.json**
+
+We recommend you to configure the containers (loot) from the **airdropsettings.json** but this is not mandatory or required, you can also do it the manual way (B).
+
+Inside your Airdrop_Random_MyLocation.json file you just created copy and paste the following lines :
+```json
+{
+    "Enabled": 1,
+    "Weight": 294.0,
+    "MissionMaxTime": 1200,
+    "MissionName": "Random_MyLocation",
+    "Difficulty": 0,
+    "Objective": 0,
+    "Reward": "",
+    "ShowNotification": 1,
+    "Height": 450.0,
+    "Speed": 25.0,
+    "Container": "Random",
+    "DropLocation": {
+        "x": 5043.0,
+        "z": 2505.0,
+        "Name": "My Location Name I will display on the notification",
+        "Radius": 100.0
+    },
+    "Loot": [],
+    "Infected": [],
+    "ItemCount": -1,
+    "InfectedCount": -1
+}
+```
+
+### B) Unique Airdrop
 
 Inside your Airdrop_MyCustomDrop.json file you just created copy and paste the following lines :
 ```json
@@ -17,7 +52,7 @@ Inside your Airdrop_MyCustomDrop.json file you just created copy and paste the f
     "Enabled": 1,
     "Weight": 294.0,
     "MissionMaxTime": 1200,
-    "MissionName": "Name_of_my_mission",
+    "MissionName": "MyCustomDrop",
     "Difficulty": 0,
     "Objective": 0,
     "Reward": "",
