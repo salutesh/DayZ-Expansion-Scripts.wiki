@@ -89,7 +89,10 @@ Array. A list of items that can spawn in this crate
 - Name: You have to give the exact Classname of the item
 - Attachments: his attachements if you want it to spawn with items attached to it.
 - Chance: The chance of spawning (1.00 = 100% and 0.00 = 0%)
-- QuantityPercent: -1 will be it's default value (100%). -2 will use the quantmin and quandmax from your types.xml and any values between 0 and 100 will be the quantity in percentage.
+- QuantityPercent:
+  - 0 to 100 will be the quantity of this item in percent. ( My desired quantity / Max quantity of the item ) * 100 = My Percentage
+  - -1 will be it's default value (100%).
+  - -2 will use the quantmin and quandmax from your types.xml and any values between 0 and 100 will be the quantity in percentage.
 - Max: The maximum amount of time this item is allowed to be spawned in the container. -1 will skip this condition
 - Variants: Variants of the items. It could be different colors of the same item, or different attachments for the same gun.
 
