@@ -28,13 +28,55 @@ Array of vehicle class names that should use `MaxLargeVehicleDistanceToTrader` i
 Array of spawn positions and orientations for land vehicle spawn zones (e.g. cars).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
+Example
+```json
+            "Position": [
+                11903.400390625,
+                140.0,
+                12455.099609375
+            ],
+            "Direction": [
+                24.0,
+                0.0,
+                0.0
+            ]
+```
+
 ### `"AirSpawnPositions"`
 Array of spawn positions and orientations for air vehicle spawn zones (e.g. helis).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
 
+Example
+```json
+            "Position": [
+                11903.400390625,
+                140.0,
+                12455.099609375
+            ],
+            "Direction": [
+                24.0,
+                0.0,
+                0.0
+            ]
+```
+
 ### `"WaterSpawnPositions"`
 Array of spawn positions and orientations for water vehicle spawn zones (e.g. boats).
 Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanceToTrader>` or `<MaxLargeVehicleDistanceToTrader>` from a vehicle trader.
+
+Example
+```json
+            "Position": [
+                11903.400390625,
+                140.0,
+                12455.099609375
+            ],
+            "Direction": [
+                24.0,
+                0.0,
+                0.0
+            ]
+```
 
 ### `"NetworkCategories"`
 Used only internally.
@@ -131,4 +173,4 @@ By default this value is 75% of the buy price. Note that you can also configure 
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/MarketSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MarketSettings.json
