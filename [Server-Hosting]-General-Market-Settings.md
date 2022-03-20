@@ -35,7 +35,7 @@ Example
                 140.0,
                 12455.099609375
             ],
-            "Direction": [
+            "Orientation": [
                 24.0,
                 0.0,
                 0.0
@@ -53,7 +53,7 @@ Example
                 140.0,
                 12455.099609375
             ],
-            "Direction": [
+            "Orientation": [
                 24.0,
                 0.0,
                 0.0
@@ -71,7 +71,7 @@ Example
                 140.0,
                 12455.099609375
             ],
-            "Direction": [
+            "Orientation": [
                 24.0,
                 0.0,
                 0.0
