@@ -11,11 +11,13 @@ It is important that the file name starts with `Airdrop_`!
 
 ## Configuring the file
 
+You can configure your file in two different ways:
+
+- A) Random airdrops will take a random container (airdrop type) from the `airdropsettings.json` (from your server profile/expansionmod/settings/) and will use this file as a new potential location to spawn one of the configured crate from the `airdropsettings.json`. This soluion is very usefull if you want to have one place with all the loot configured and one place for all the airdrop locations instead of configuring all your new airdrops with the same loot all over again.
+
+- B) Unique Airdrop will have everything configured inside your new file, loot, amount of zombies, crate skin and so on. If you want to do a "unique" airdrop at a specific location, this method is more likely to the one you are looking for.
+
 ### A) Random Airdrop
-
-Random airdrops will take a random container (airdrop type) from the **airdropsettings.json** (from server profile/expansionmod/settings/) and will use this file as a new potential location to spawn one of the configured crate from the **airdropsettings.json**
-
-We recommend you to configure the containers (loot) from the **airdropsettings.json** but this is not mandatory or required, you can also do it the manual way (B).
 
 Inside your Airdrop_Random_MyLocation.json file you just created copy and paste the following lines :
 ```json
@@ -179,6 +181,11 @@ In a quick glance, this is how it can look like.
 }
 ```
 
+#### "Loot" => "QuantityPercent"
+- -2 => will use the quantmin and quantmax of this item from your types.xml
+- -1 => will default to 100% quantity of that item (full mag, full water bottle, 99 nails, etc)
+- 0 to 100 => how full the item is in percentage. `( Desired Quantity / Max Quantity ) * 100 = QuantityPercent`
+
 But if we want to go more complex with attachments on the items and variants (so we don't write the same config for the same item but with different colors for example)
 ```json
 {
@@ -213,7 +220,7 @@ But if we want to go more complex with attachments on the items and variants (so
 ```
 
 ### "Infected"
-A list of AI that will spawn around the airdrop once landed. Zombies or animals for example.
+A list of AI that will spawn around the airdrop once landed. Zombies or Animals for example.
 
 ### "ItemCount"
 The amount of items the airdrop will have in it
