@@ -182,4 +182,4 @@ Bool.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/VehicleSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/VehicleSettings.json
