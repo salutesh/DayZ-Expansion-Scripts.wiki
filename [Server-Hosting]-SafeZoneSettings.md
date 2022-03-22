@@ -100,8 +100,23 @@ Bool.
 - 1 = Any items dropped to the ground in a safezone will be removed.
 
 ### `"ItemLifetimeInSafeZone"`
-Integer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in seconds (s)
+Integer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in second(s)
+
+### `"ForceSZCleanup_ExcludedItems"`
+Array. A list of classnames which cannot be impacted by the safezone cleanup system.
+
+```json
+"ForceSZCleanup_ExcludedItems": [
+    "ClassName",
+    "ClassName",
+    "ClassName",
+    "ClassName"
+],
+```
+
+### `"ActorsPerTick"`
+Integrer. Liquidrock please explain me what this setting is for so I can update the wiki, you forgot to document your changes in the code
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SafeZoneSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/SafeZoneSettings.json
