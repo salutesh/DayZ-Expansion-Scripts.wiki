@@ -40,6 +40,7 @@ Contains all the items and associated information for price and stock control.
 * **`"SellPricePercent"`:** Integer. Percentage of the price to use as sell price. Special value `-1` means use zone setting.
 * **`"MaxStockThreshold"`:** Integer. Maximum stock the item can have overall in the market.
 * **`"MinStockThreshold"`:** Integer. Minimal stock the item can have in the market.
+* **`"QuantityPercent"`:** Integer. From 0 to 100 will be the percentage of the quantity of the item (mag, liquid, ammo, etc). -1 will default to 100%
 * **`"SpawnAttachments"`:** Array [String]. Contains all the class names of items that will be attached by default when the player decides to buy the item with its default attachments. This also works with weapons if you want to create default weapon loadouts.
 * **`"Variants"`:** Array [String]. Contains all the class names of the items that will be displayed as a variant for this base item.
 If you have for example different color variations for an item, then you can add these items into this array and they will be displayed in a dropdown menu in the detailed market item section whenever the base item has been selected. By default a variant will take over the configuration of the base item. If you want to have a different min/max price or min/max stock threshold configuration for a variant, then it also needs its own entry in the "Items" array with the desired configuration.
@@ -50,4 +51,4 @@ If you want an item to have static price, set both `MinPriceThreshold` and `MaxP
 
 # Raw files
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Market
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Market
