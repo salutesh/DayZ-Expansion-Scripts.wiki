@@ -4,10 +4,6 @@
 
 Go to `mpmissions\dayzOffline.<mapname>\expansion\settings` and open the `MapSettings.json`
 
-Inside this file you should have something similar except you don't have the lines highlighted in white yet
-
-![Map Settings File](https://i.imgur.com/A1V5Bog.png)
-
 ## How does it work ?
 
 ```json
@@ -15,14 +11,15 @@ Inside this file you should have something similar except you don't have the lin
     "m_UID": "MyUniqueID101",
     "m_Visibility": 6,
     "m_Is3D": 1,
-    "m_Text": "My Marker Name",
+    "m_Text": "My Marker Name !",
     "m_IconName": "IconName",
     "m_Color": -13710223,
     "m_Position": [
-        1268.0012,
-        0,
-        2420.145
-    ]
+        11882.0,
+        143.0,
+        12466.0
+    ],
+    "m_Locked": 0
 },
 ```
 
@@ -211,10 +208,12 @@ Enter the RGBA values and then click on the button "ARGB → int" to generate th
 You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
 
 ## `m_Position`
-
 The position of the marker in X Y Z coordinates.
 
 Any admin tools and editors should be able to give you this values. You could go where you want your marker to be and check your player position for example.
+
+## `m_Locked`
+Can this marker be edited, usefull if you want players to force the visibility of a marker for example.
 
 ## Some examples !
 ```json
