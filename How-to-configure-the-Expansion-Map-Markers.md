@@ -2,9 +2,7 @@
 
 ## Where do you need to go ?
 
-Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Settings` and open the `MapSettings.json`
-
-![Expansion Server Settings Path](https://i.imgur.com/Bste9wW.png)
+Go to `mpmissions\dayzOffline.<mapname>\expansion\settings` and open the `MapSettings.json`
 
 Inside this file you should have something similar except you don't have the lines highlighted in white yet
 
