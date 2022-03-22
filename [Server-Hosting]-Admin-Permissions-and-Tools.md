@@ -18,7 +18,7 @@
 
 Firstly, make sure your admin logs are enabled ! How so ? By adding `-adminlog` in your server launch options.
 
-P.S. You can also find this id from the dayzserver_timedate_timedate.rpt logs
+P.S. You can also find this id from the dayzserver_timedate_timedate.rpt logs but will be a lot more messy.
 
 ![Server Launch Options](https://i.imgur.com/gHgTNQy.png)
 
