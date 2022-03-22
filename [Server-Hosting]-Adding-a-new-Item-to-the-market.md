@@ -13,15 +13,20 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Market` and open `MyCat
 The file you wish to modify should be similar to this example but with more items in it:
 ```json
 {
-    "m_Version": 4,
+    "m_Version": 9,
     "DisplayName": "My Category Name",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "InitStockPercent": 75.0,
     "Items": [
         {
             "ClassName": "MyItem_ClassName",
             "MaxPriceThreshold": 2000,
             "MinPriceThreshold": 1000,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 100,
             "MinStockThreshold": 1,
+            "QuantityPercent": -1,
             "SpawnAttachments": [
                 "MyAttachments_ClassName",
                 "MyAttachments_ClassName2"
@@ -32,8 +37,10 @@ The file you wish to modify should be similar to this example but with more item
             "ClassName": "akm",
             "MaxPriceThreshold": 3000,
             "MinPriceThreshold": 1500,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 100,
             "MinStockThreshold": 1,
+            "QuantityPercent": -1,
             "SpawnAttachments": [
                 "ak_woodbttstck",
                 "ak_woodhndgrd",
@@ -51,8 +58,10 @@ All you need to add in this file to have your new item in the **Market** are the
     "ClassName": "MyItem_ClassName",
     "MaxPriceThreshold": 2000,
     "MinPriceThreshold": 1000,
+    "SellPricePercent": -1,
     "MaxStockThreshold": 100,  <== To make this item have a static stock, have this number equal (the same as) MinStockThreshold
     "MinStockThreshold": 1,
+    "QuantityPercent": -1,
     "SpawnAttachments": [
         "MyAttachments_ClassName", <== if your item doesn't have attachments, simply remove this two lines
         "MyAttachments_ClassName2"  <== remove the comma if it's the last item from your list
