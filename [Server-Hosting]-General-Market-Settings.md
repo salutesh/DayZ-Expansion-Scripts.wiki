@@ -171,6 +171,19 @@ Float.
 Controls the global sell price difference of all market items.
 By default this value is 75% of the buy price. Note that you can also configure sell price percentage individually for each market zone (see [zone settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)) or even individual items (see [market categories and items settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)) to override the global value individually.
 
+### `"Currencies"`
+Array. A list of currencies which can be stored in the player bank account from a ATM
+
+```json
+"Currencies": [
+    "expansiongoldbar",
+    "expansiongoldnugget",
+    "expansionsilverbar",
+    "expansionsilvernugget"
+]
+```
+
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MarketSettings.json
