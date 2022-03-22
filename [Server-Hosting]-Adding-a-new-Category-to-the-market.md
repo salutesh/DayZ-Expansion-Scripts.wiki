@@ -9,17 +9,20 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Market` and create a fi
 In this file add the following lines:
 ```json
 {
-    "m_Version": 6,
+    "m_Version": 9,
     "DisplayName": "My Category Name Players Will See",
     "Icon": "Deliver",
     "Color": "FBFCFEFF",
+    "InitStockPercent": 75.0,
     "Items": [
         {
             "ClassName": "MyClassName",
             "MaxPriceThreshold": 30,
             "MinPriceThreshold": 15,
+            "SellPricePercent": -1,
             "MaxStockThreshold": 250,
             "MinStockThreshold": 1,
+            "QuantityPercent": -1,
             "SpawnAttachments": [
                 "MyAttachment_Classname",
                 "MyAttachment_Classname"
