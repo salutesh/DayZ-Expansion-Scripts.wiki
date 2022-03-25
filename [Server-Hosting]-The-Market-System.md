@@ -7,6 +7,7 @@ Everything from the prices to the stock, the items each trader has and much more
 # Tools
 Please note we are not going to teach you how to use this tools.
 
+- [[types.xml To Expansion Market.json] by Ninjin#0487](https://github.com/Ninjin89/typexmltoexpansionmarket)
 - [[DayZeEditor] by shawminator#1073](https://discord.gg/tCR6UKvbFD)
 - [[CE-Editor] by Henrik Lynge](https://github.com/hlyl/CE-editor)
 
