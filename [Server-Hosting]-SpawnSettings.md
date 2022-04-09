@@ -125,7 +125,7 @@ Bool.
 - 1 = You can respawn at your territory.
 
 ### `"SpawnLocations"`
-Array. List of spawn locations
+Array. List of spawn locations that will get displayed in the spawn selection menu of the player.
 
 ### `"Name"`
 String. The name of the location
@@ -138,16 +138,17 @@ Array. List of positions
     "Name": "My Location Name",
     "Positions": [
         [
-            100,    | Potential spawn 1
-            2,      | If only one Position is set, the player will always spawn at this position
-            50      | Also, the first spawn position will be used to create the 2d marker on the map
+            100,         | Potential spawn position 1
+            2,           | If only one position is set, the player will always spawn at this position
+            50           | Also, the first spawn position will be used to create the 2d marker on the map
         ],
         [
-            250,    |
-            2.75,   | Potential spawn 2
-            100     |
+            250,         | Potential spawn position  2
+            2.75,
+            100
         ]
-    ]
+    ],
+    "UseCooldown": 0     | Bool. Gives this position a cooldown if enabled and when the "EnableRespawnCooldowns" setting is enabled too.
 },
 ```
 
