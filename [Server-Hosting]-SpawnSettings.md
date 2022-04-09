@@ -1,4 +1,4 @@
-Last updated the 8th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+Last updated the 9th of April 2022 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 Unlike most other settings that may not be map-specific, you can find the SpawnSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
 
@@ -261,6 +261,24 @@ Float. How much Water (thirst) the player will spawn with
 # New with version X.XX.XXXX:
 ### `"EnableRespawnCooldowns"`
 Bool. Enables the cooldown system and adds a cooldown for the player for all spawn points within the "SpawnLocations" array that have the "UseCooldown" bolean enabled.
+
+### `"RespawnCooldown"`
+Integer. Cooldown time in seconds that the player will get on the selected spawn location and when the "UseCooldown" boolean is enaled for that certain location in the "Positions" list.
+
+### `"RespawnUTCTime"`
+Bool. Use servers UTC timne for the cooldown time stamps that will be used to calculate the cooldown for the spawn positions.
+
+### `"PunishMultispawn"`
+Bool. Punish players with the additional cooldown time defined in the "PunishCooldown" setting when they use the same spawn location point multiple times.
+
+### `"PunishCooldown"`
+Integer. Additional cooldown time in seconds that the players will get on top of the regular cooldown time defined in "RespawnCooldown" when they use the same spawn location point multiple times.
+
+### `"PunishTimeframe"`
+Integer. Time in seconds that will be used to define the time frame in which the player will be punished for selected the same spawn location in a row. If players select the same position after the "PunishTimeframe" hits 0 they will only get the normal cooldown on that certain location.
+
+### `"CreateDeathMarker"`
+Bool. Create a marker on the players latest death location on the spawn selection menu map.
 
 # Raw file
 
