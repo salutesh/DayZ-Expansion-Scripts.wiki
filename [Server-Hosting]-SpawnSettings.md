@@ -275,10 +275,13 @@ Bool. Punish players with the additional cooldown time defined in the "PunishCoo
 Integer. Additional cooldown time in seconds that the players will get on top of the regular cooldown time defined in "RespawnCooldown" when they use the same spawn location point multiple times.
 
 ### `"PunishTimeframe"`
-Integer. Time in seconds that will be used to define the time frame in which the player will be punished for selected the same spawn location in a row. If players select the same position after the "PunishTimeframe" hits 0 they will only get the normal cooldown on that certain location.
+Integer. Cooldown in **seconds** used to punish player a for selecting the same spawn location multiple times too quickly. If players select the same spawn location once the `"PunishTimeframe"` is over, they will only get the normal cooldown on that certain location.
 
 ### `"CreateDeathMarker"`
-Bool. Create a marker on the players latest death location on the spawn selection menu map.
+Bool.
+
+- 0 = This feature will be disabled.
+- 1 = Create a marker on the players latest death location on the spawn selection menu map.
 
 # Raw file
 
