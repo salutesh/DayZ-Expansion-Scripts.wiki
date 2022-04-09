@@ -257,6 +257,10 @@ Float. How much Energy (food) the player will spawn with
 ### `"SpawnWaterValue"`
 Float. How much Water (thirst) the player will spawn with
 
+# New with version X.XX.XXXX:
+### `"EnableRespawnCooldowns"`
+Bool. Enables the cooldown system and adds a cooldown for the player for all spawn points within the "SpawnLocations" array that have the "UseCooldown" bolean enabled.
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SpawnSettings.json
