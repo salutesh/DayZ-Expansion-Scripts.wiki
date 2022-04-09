@@ -260,22 +260,31 @@ Float. How much Water (thirst) the player will spawn with
 
 # New with version X.XX.XXXX:
 ### `"EnableRespawnCooldowns"`
-Bool. Enables the cooldown system and adds a cooldown for the player for all spawn points within the "SpawnLocations" array that have the "UseCooldown" bolean enabled.
+Bool.
+
+- 0 = The Cooldown system will be disabled.
+- 1 = Enable the cooldown system and adds a cooldown for the player for all spawn points within the `"SpawnLocations"` array which have the `"UseCooldown"` bolean enabled.
 
 ### `"RespawnCooldown"`
-Integer. Cooldown time in seconds that the player will get on the selected spawn location and when the "UseCooldown" boolean is enaled for that certain location in the "Positions" list.
+Integer. Cooldown **seconds**. Once the player spawned on that spawn location, a cooldown of `"RespawnCooldown"` seconds will start and when the `"UseCooldown"` boolean is enaled for that spawn location in the `"Positions"` list.
 
 ### `"RespawnUTCTime"`
-Bool. Use servers UTC timne for the cooldown time stamps that will be used to calculate the cooldown for the spawn positions.
+Bool.
+
+- 0 = The Spawn Selection cooldowns will be calculated based on the server Local time.
+- 1 = The Spawn Selection cooldowns will be calculated based on the [UTC](https://time.is/en/UTC) time.
 
 ### `"PunishMultispawn"`
-Bool. Punish players with the additional cooldown time defined in the "PunishCooldown" setting when they use the same spawn location point multiple times.
+Bool. 
+
+- 0 = This feature will be disabled.
+- 1 = Punish the player with an additional cooldown time defined in the `"PunishCooldown"` setting when they use the same spawn location point multiple times.
 
 ### `"PunishCooldown"`
-Integer. Additional cooldown time in seconds that the players will get on top of the regular cooldown time defined in "RespawnCooldown" when they use the same spawn location point multiple times.
+Integrer. Additional Cooldown in **seconds** if the spawn location has been used too many times by the player. This mean the player will have the time of `"PunishCooldown"` AND `"RespawnCooldown"` combined.
 
 ### `"PunishTimeframe"`
-Integer. Cooldown in **seconds** used to punish a player for selecting the same spawn location multiple times too quickly. If players select the same spawn location once the `"PunishTimeframe"` is over, they will only get the normal cooldown on that certain location.
+Integer. Time in **seconds**. If the player try to respawn to the same spawn location too quickly the player will trigger the `"PunishCooldown"` if `"PunishMultispawn"` is enabled. This `"PunishTimeframe"` is the amount of time required between two respawns at the same location to not trigger this punishment.
 
 ### `"CreateDeathMarker"`
 Bool.
@@ -285,4 +294,4 @@ Bool.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SpawnSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/SpawnSettings.json
