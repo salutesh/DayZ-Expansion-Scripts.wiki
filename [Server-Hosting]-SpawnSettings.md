@@ -266,7 +266,7 @@ Bool.
 - 1 = Enable the cooldown system and adds a cooldown for the player for all spawn points within the `"SpawnLocations"` array which have the `"UseCooldown"` bolean enabled.
 
 ### `"RespawnCooldown"`
-Integer. Cooldown **seconds**. Once the player spawned on that spawn location, a cooldown of `"RespawnCooldown"` seconds will start and when the `"UseCooldown"` boolean is enaled for that spawn location in the `"Positions"` list.
+Integer. Cooldown **seconds**. Once the player spawned on that spawn location, a cooldown of `"RespawnCooldown"` seconds will start and when the `"UseCooldown"` boolean is enabled for that spawn location in the `"Positions"` list.
 
 ### `"RespawnUTCTime"`
 Bool.
@@ -281,7 +281,7 @@ Bool.
 - 1 = Punish the player with an additional cooldown time defined in the `"PunishCooldown"` setting when they use the same spawn location point multiple times.
 
 ### `"PunishCooldown"`
-Integrer. Additional Cooldown in **seconds** if the spawn location has been used too many times by the player. This mean the player will have the time of `"PunishCooldown"` AND `"RespawnCooldown"` combined.
+Integer. Additional Cooldown in **seconds** if the spawn location has been used too many times by the player. This mean the player will have the time of `"PunishCooldown"` AND `"RespawnCooldown"` combined.
 
 ### `"PunishTimeframe"`
 Integer. Time in **seconds**. If the player try to respawn to the same spawn location too quickly the player will trigger the `"PunishCooldown"` if `"PunishMultispawn"` is enabled. This `"PunishTimeframe"` is the amount of time required between two respawns at the same location to not trigger this punishment.
