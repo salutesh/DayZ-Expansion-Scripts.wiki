@@ -258,7 +258,7 @@ Float. How much Energy (food) the player will spawn with
 ### `"SpawnWaterValue"`
 Float. How much Water (thirst) the player will spawn with
 
-# New with version X.XX.XXXX:
+# New with Experimental 1.7 (Version 1.6.56):
 ### `"EnableRespawnCooldowns"`
 Bool.
 
