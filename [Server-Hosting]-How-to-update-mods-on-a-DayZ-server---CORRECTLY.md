@@ -36,6 +36,6 @@ Now select all files (PBO and bisign) in the left pane and drag-and-drop them on
 
 After you have done this, sort both panes by name and go through the list, then **delete any file in the right pane** (remote server) that is **not present in the left pane** (your local PC).
 
-After you have done this, the file names and number of files (as seen in the status bar for each pane) as well as the size of each file should **match exactly** in both panes. When you have verified this, repeat the same process with any other files and folders that may be in the mod directory (one level below "addons").
+The file names and number of files (as seen in the status bar for each pane) as well as the size of each file should **match exactly** in both panes. When you have verified this, repeat the same process with any other files and folders that may be in the mod directory (one level below "addons").
 
 When you are done, you have successfully updated that mod. Repeat for any other mods. Don't forget that if a mod has updated keys (*.bikey), to copy them into your server's "keys" directory!
