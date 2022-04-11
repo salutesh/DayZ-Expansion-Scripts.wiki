@@ -30,4 +30,4 @@ String. The link of your Guilded page
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/SocialMediaSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/SocialMediaSettings.json
