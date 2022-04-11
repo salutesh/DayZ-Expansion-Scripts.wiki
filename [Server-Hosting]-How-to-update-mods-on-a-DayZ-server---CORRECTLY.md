@@ -22,7 +22,7 @@ After Steam has restarted, open the vanilla DayZ launcher and go to the "Mods" t
 
 For **each** mod that you want to update, click on the mod (or the small arrow next to the name on the right hand side) to expand it, then click the button with the three dots ("...") and click repair. This will force Steam to download the update, so you don't have to wait around until it feels like it.
 
-**Verify** for each mod that updated files have actually been downloaded by clicking "..." again, then selecting "Open folder in Windows Explorer", and opening the "addons" folder. Sort by date, and you should see modified PBO and bisign files with a recent date (not necessarily all of them, but at least one of each of them). If the file dates match or are newer than the release date of the mod update (as visible on the Steam mod page and also, albeit not always correct, in the DayZ launcher), then you should be good.
+**Verify** for each mod that updated files have actually been downloaded by clicking "..." again, then selecting "Open folder in Windows Explorer", and opening the "addons" folder. Switch to "Details" view and sort by date. You should see modified PBO and bisign files with a recent date (not necessarily all of them, but at least one of each of them). If the file dates match or are newer than the release date of the mod update (as visible on the Steam mod page and also, albeit not always correct, in the DayZ launcher), then you should be good.
 
 ## 2. Upload the updated files to your server using FTP
 
@@ -38,4 +38,4 @@ After you have done this, sort both panes by name and go through the list, then 
 
 After you have done this, the file names and number of files (as seen in the status bar for each pane) as well as the size of each file should **match exactly** in both panes. When you have verified this, repeat the same process with any other files and folders that may be in the mod directory (one level below "addons").
 
-When you are done, you have successfully updated that mod. Repeat for any additional mods.
+When you are done, you have successfully updated that mod. Repeat for any other mods. Don't forget that if a mod has updated keys (*.bikey), to copy them into your server's "keys" directory!
