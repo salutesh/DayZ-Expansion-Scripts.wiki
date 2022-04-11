@@ -67,6 +67,8 @@
 
 # Server Hosting:
 
+- [Updating mods on a DayZ server - CORRECTLY](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-update-mods-on-a-DayZ-server---CORRECTLY)
+
 - [Admin Permissions and Tools](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
 
 - [Airdrop Missions](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
