@@ -22,6 +22,8 @@ After Steam has restarted, open the vanilla DayZ launcher and go to the "Mods" t
 
 For **each** mod that you want to update, click on the mod (or the small arrow next to the name on the right hand side) to expand it, then click the button with the three dots ("...") and click repair. This will force Steam to download the update, so you don't have to wait around until it feels like it.
 
+![Force updating mods in DayZ Launcher](https://i.imgur.com/tY8ZMVw.png)
+
 **Verify** for each mod that updated files have actually been downloaded by clicking "..." again, then selecting "Open folder in Windows Explorer", and opening the "addons" folder. Switch to "Details" view and sort by date. You should see modified PBO and bisign files with a recent date (not necessarily all of them, but at least one of each of them). If the file dates match or are newer than the release date of the mod update (as visible on the Steam mod page and also, albeit not always correct, in the DayZ launcher), then you should be good.
 
 ## 2. Upload the updated files to your server using FTP
@@ -33,6 +35,8 @@ Open FileZilla and connect to your remote DayZ server. Now for each mod that nee
 Open the folder of the mod you want to update on the left pane (your local PC) and right pane (your remote DayZ server). Start with the "addons" subfolder.
 
 Now select all files (PBO and bisign) in the left pane and drag-and-drop them onto the right pane. When asked if you want to overwrite existing files, select "Overwrite if different size or newer" and tick "Apply to current queue only", then click "OK". This can save you a lot of time since usually, not all a mods files will have changed in an update.
+
+![Uploading DayZ mod files using FileZilla](https://i.imgur.com/UaXBxkP.png)
 
 After you have done this, sort both panes by name and go through the list, then **delete any file in the right pane** (remote server) that is **not present in the left pane** (your local PC).
 
