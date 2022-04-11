@@ -244,4 +244,4 @@ Bool.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/NotificationSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/NotificationSettings.json
