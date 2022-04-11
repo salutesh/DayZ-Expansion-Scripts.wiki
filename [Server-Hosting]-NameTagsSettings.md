@@ -39,4 +39,4 @@ Integrer.
 
 # Raw file
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/NameTagsSettings.json
+https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/NameTagsSettings.json
