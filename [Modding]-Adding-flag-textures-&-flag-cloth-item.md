@@ -21,6 +21,7 @@ The hierarchy of the mod we have provided looks like this.
 ![Hierachy mod](https://i.imgur.com/lV22bA9.png)
 
 ## config.cpp
+```cpp
 	class CfgPatches
 	{
 		class ExpansionFlagSample
@@ -63,7 +64,6 @@ The hierarchy of the mod we have provided looks like this.
 			};
 		};
 	};
-
 	//! Flag cloth item
 	class CfgVehicles
 	{
@@ -77,10 +77,10 @@ The hierarchy of the mod we have provided looks like this.
 			};
 		};
 	};
-
+```
 ## FlagSample.c
 To add a flag texture you need to add the following lines and modifications to your mod within the game script module (3_Game):
-
+```c
 	modded class ExpansionFlagTextures
 	{
 		override void Load()
@@ -90,16 +90,17 @@ To add a flag texture you need to add the following lines and modifications to y
 			Add("<path to flag texture>", "Flag Example 1");
 		};
 	};
+```
 To add a flag you need to add the following line:
-
+```c
 	Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
-
+```
 If you want to remove a flag that is arleady added by expansion you will need to add the following line to that modification:
-
+```c
 	Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
-
+```
 This is an example for adding 2 new flags and remove the expansion logo flag from the expansion mod:
-
+```c
 	modded class ExpansionFlagTextures
 	{
 		override void Load()
@@ -111,7 +112,7 @@ This is an example for adding 2 new flags and remove the expansion logo flag fro
 			Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 		};
 	};
-
+```
 ## Flag dimensions
 
 The texture need to have **2:1** dimensions. For example a texture of **512 pixels** by **256 pixels** will work.
