@@ -29,7 +29,7 @@ The hierarchy of the mod we have provided looks like this.
 			units[] = {};
 			weapons[] = {};
 			requiredVersion = 0.1;
-			requiredAddons[] = {"DZ_Data", "DayZExpansion_Scripts"};
+			requiredAddons[] = {"DZ_Data", "DayZExpansion_BaseBuilding_Scripts"};
 		};
 	};
 	class CfgMods
@@ -48,18 +48,13 @@ The hierarchy of the mod we have provided looks like this.
 			version = "1.0";
 			extra = 0;
 			type = "mod";
-			dependencies[] = {"Game","World","Mission"};
+			dependencies[] = {"Game"};
 			class defs
 			{
 				class gameScriptModule
 				{
 					value = "";
 					files[] = {"ExpansionFlagSample/scripts/3_Game"};
-				};
-				class worldScriptModule
-				{
-					value = "";
-					files[] = {"ExpansionFlagSample/scripts/4_World"};
 				};
 			};
 		};
