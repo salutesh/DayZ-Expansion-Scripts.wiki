@@ -6,6 +6,15 @@
 - [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768)
 - [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
 - [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222)
+- [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069)
+- [DayZ-Expansion-Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2793893086)
+- [DayZ-Expansion-BaseBuilding](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
+- [DayZ-Expansion-Chat](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982897)
+- [DayZ-Expansion-Groups](https://steamcommunity.com/sharedfiles/filedetails/?id=2792983364)
+- [DayZ-Expansion-MapAssets](https://steamcommunity.com/sharedfiles/filedetails/?id=2792983824)
+- [DayZ-Expansion-Missions](https://steamcommunity.com/sharedfiles/filedetails/?id=2792984177)
+- [DayZ-Expansion-Navigation](https://steamcommunity.com/sharedfiles/filedetails/?id=2792984722)
+- [DayZ-Expansion-Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2792985069)
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
 - [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
 - [DayZ-Expansion-Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
@@ -53,8 +62,6 @@ Then follow the instructions in the file tutorials.txt
 ## Server config
 
 After starting your server with the DayZ Expansion mod for the first time, the server will generate the ExpansionMod folder in your profile folder (sometimes also named "sc" or "config"), in this folder, all the DayZ Expansion related settings will be stored. If you want to toggle any part of DayZ Expansion go into the settings folder and open the file you want to modify. If you want to learn more about the server settings click [here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings).
-
-You can also tweak this settings ingame with the admin tools if configured correctly.
 
 ## How to find what is wrong ?
 
