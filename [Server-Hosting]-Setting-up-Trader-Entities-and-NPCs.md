@@ -141,9 +141,10 @@ You can add as many traders in this file. One trader = one line
 You probably have noticed by now a line mentionning a "TraderIcon".
 
 (in this case we are talking about this line)
-`TraderIcon": "Shotgun",`
 
-Here is the list of all the icons Expansion provide by default :)
+`TraderIcon": "My Icon Name",`
+
+All you have to do is to replace "My Icon Name" to one of the icons listed bellow:
 
 ```
 "Arrow"
