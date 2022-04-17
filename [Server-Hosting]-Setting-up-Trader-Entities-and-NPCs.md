@@ -130,7 +130,21 @@ Go to `mpmissions/dayzOffline.MapName/expansion/traders/` and create a file with
 
 For example `MyKamenkaTraders.map`
 
-You probably have noticed by now a line mentionning a "TraderIcon". Here is the list of all the icons Expansion provide by default :)
+Inside this file add your new trader you prepared with the step 1 of this guide.
+
+```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
+
+You can add as many traders in this file. One trader = one line
+
+# 3) Adding/Chaning the Trader Icon
+
+You probably have noticed by now a line mentionning a "TraderIcon".
+
+(in this case we are talking about this line)
+`TraderIcon": "Shotgun",`
+
+Here is the list of all the icons Expansion provide by default :)
+
 ```
 "Arrow"
 "Error"
@@ -275,9 +289,3 @@ You probably have noticed by now a line mentionning a "TraderIcon". Here is the 
 "Wild Pork"
 "Worms"
 ```
-
-Inside this file add your new trader you prepared with the step 1 of this guide.
-
-```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
-
-You can add as many traders in this file. One trader = one line
