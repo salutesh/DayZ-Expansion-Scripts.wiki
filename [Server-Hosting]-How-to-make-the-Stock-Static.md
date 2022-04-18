@@ -6,7 +6,7 @@ In this guide, we will explain you what is needed to be changed to make a item s
 
 ## 0) Where are my market items configured at ?
 
-In your `ServerProfile (SC or Instance)/ExpansionMod/Market` folder. Each files are categories of items. For more information about what are this files for and what each lines mean. Please read the information provided at [[Server Hosting] Adding a new Item to the market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-a-new-Item-to-the-market)
+In your `ServerProfile (SC or Instance)/ExpansionMod/Market` folder. Each files are a category of items. For more information about what are this files for and what each lines mean. Please read the information provided at [[Server Hosting] Adding a new Item to the market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-a-new-Item-to-the-market)
 
 ## 1) How to make a item have a Static Stock ?
 
