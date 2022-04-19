@@ -125,9 +125,9 @@ Sidenote: The ANPEQ15 currently can **only** work in singleplayer.
 
 # ![BaseBuilding](https://i.imgur.com/ezPlPNO.jpg)
 
-* ExpansionLumber05
+* ExpansionLumber0_5
 * ExpansionLumber1
-* ExpansionLumber15
+* ExpansionLumber1_5
 * ExpansionLumber3
 * ExpansionFloorKit
 * ExpansionWoodPillarKit
