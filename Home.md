@@ -21,7 +21,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Expansion Market](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 * [Expansion Navigation - Map Markers](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers)
 * [Expansion Safezone](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Safezone)
-* [Expansion BaseBuilding - NoBuildZones](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-NoBuildZone)
+* [Expansion BaseBuilding - Zones (NoBuildZone)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-NoBuildZone)
 * [Expansion SpawnSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-SpawnSelection-and-Gear)
 * [How to convert to .map](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Updating-your-mapping-to-the-new-method)
 * [Expansion Missions - Airdrops](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-custom-airdrops)
