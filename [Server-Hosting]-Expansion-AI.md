@@ -1,0 +1,16 @@
+![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
+
+The Expansion Mod AI is the direct follow up of a discontinued mod named "Enfusion AI". We are introducing AI Factions which can be configured to do patrols, follow your orders and fight against threats.
+
+# Mission Setup
+- [Server Hosting] How to setup Expanion AI
+- [Server Hosting] How to create AI Patrols
+- [Server Hosting] How to create AI Loadouts
+- [Server Hosting] How to assign a player to a faction
+
+# AI Modding
+- [Modding] Adding a new Faction
+- [Modding] Adding a new Formation Group
+
+# Misc
+- [Server Hosting] Community made configs
