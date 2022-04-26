@@ -46,7 +46,7 @@ Create a txt file and paste inside the file this config lines :
 
 ```
 @echo off
-start DayZServer_x64.exe -config=serverDZ.cfg -port=2302 "-mod=@CF;@Community-Online-Tools;@DayZ-Expansion-Core;@DayZ-Expansion;@DayZ-Expansion-Vehicles;@DayZ-Expansion-Licensed" -profiles=ServerProfile -netlog
+start DayZServer_x64.exe -config=serverDZ.cfg -port=2302 "-mod=@CF;@Dabs Framework;@DayZ-Expansion-Bundle;@DayZ-Expansion-Licensed" -profiles=ServerProfile -netlog
 ```
 
 And save as MyName.bat !
