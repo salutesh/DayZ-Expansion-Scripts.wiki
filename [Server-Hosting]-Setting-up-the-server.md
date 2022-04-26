@@ -82,29 +82,9 @@ Make sure you have the correct mods and up to date ! (in this case, it can't fin
 
 You are missing CF. The server is not detecting the mod, probably a typo somewhere !
 
-#### Can't compile mission init script!
+#### !!! String CORRUPTED - FIX OnStoreLoad() !!! (or) scripted varibales corrupted
 
-![](https://cdn.discordapp.com/attachments/717275490200715304/717995316921499658/unknown.png)
-
-Your server is not loading Expansion, this is why you have this error.
-
-#### Addon ... Requires Addon 'JM_COT_Scripts'
-
-![](https://i.imgur.com/CH9X0zx.png)
-
-You are missing Community-Online-Tools, make sure to have all the mods on your server !
-
-#### Function 'GetWebhookTitle' is marked as override
-
-![](https://cdn.discordapp.com/attachments/718183000969576540/822601348913823744/Screenshot_14.png)
-
-You are missing Community-Online-Tools, make sure to have all the mods on your server !
-
-#### Unknown types "ExpansionBaseBuilding"'
-
-![](https://cdn.discordapp.com/attachments/717275490200715304/796749766687981608/unknown.png)
-
-The Expansion mods are not up to date !
+Your "storage_x" (x being a number) is using the vanilla storage format. Wipe this folder to use the CF storage format. This will wipe all player progression however.
 
 #### Infinite loading screen, server frozen
 
@@ -125,14 +105,10 @@ Some server providers are not powerful enough to run the **expansion custom mapp
 
 If your `server profile (aka "config" aka "sc") => expansionmod => missions` is empty, delete the "MissionSettings.json" from the settings folder
 
-##### The server can't find the mission (mpmission/expansion.mapname)
+##### The server can't find the mission (mpmission/dayzoffline.mapname)
 
 In this case, make sure the server is trying to open a mission with the correct name. A missing letter can change everything !
 
 #### BattlEye initialization failed
 
 The battlEye dll is missing from the battlEye folder of your server profile (also known as "config" or "sc"). A copy paste of this missing dll should do the job in most cases.
-
-#### !!! String CORRUPTED - FIX OnStoreLoad() !!! (or) scripted varibales corrupted
-
-Your "storage_x" (x being a number) is using the vanilla storage format. Wipe this folder to use the CF storage format. This will wipe all player progression however.
