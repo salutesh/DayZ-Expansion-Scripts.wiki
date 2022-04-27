@@ -40,3 +40,7 @@ Inside your mission (mpmissions/dayzoffline.mapname/) create a folder named `AI`
 
 And inside this **AI** folder you will need the `init_eAI.c` file.
 
+
+Guide still not finished, this link should give you everything you need:
+
+https://github.com/Degrath/Expansion-AI-mod-mission-files-and-setup-directions
