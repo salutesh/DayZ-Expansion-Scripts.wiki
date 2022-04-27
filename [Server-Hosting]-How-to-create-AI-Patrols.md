@@ -35,9 +35,9 @@ Each patrols will have the follow config:
             X,
             Y,
             Z
-        ]
+        ] <=== without a comma if it's the last waypoint
     ]
-}
+} <=== without a comma if it's the last patrol
 ```
 
 ### `Faction`
