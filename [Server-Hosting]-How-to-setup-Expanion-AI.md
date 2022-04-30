@@ -2,7 +2,7 @@
 
 Expansion AI is still at a very early stage of developpement, expect many features and settings to be changed.
 
-Currently the system used previously by the mod Enfusion AI are still available in Expansion AI but it is very likely we will upgrade, rework and remove them with futur updates.
+Currently the systems used previously by the mod Enfusion AI are still available in Expansion AI but it is very likely we will upgrade, rework and remove them with futur updates.
 
 # 1) Downloading the required mods
 
