@@ -16,7 +16,7 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Settings` and open the 
             ]
         },
 ```
-**REMOVE** the `,` from `},` on the last server button config entry.
+**REMOVE** the `,` if it's the last entry of your results or your last category
 
 ### `"CategoryName"`
 String. The name to display of this category
