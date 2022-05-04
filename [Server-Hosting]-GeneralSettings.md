@@ -54,7 +54,7 @@ Bool. Only work if "EnableGravecross" is enabled.
 ### `"GravecrossTimeThreshold"`
 Integrer. Only work if "EnableGravecross" is enabled. How long the Gravecross will stay before it despawn. (in seconds)
 
-### `"UseCustomMappingModule"`
+### `"UseCustomMappingModule"` - Doesn't work with NatureOverhaul Mod
 Bool. **WARNING** custom mapping have a big impact on server and player performance.
 
 - 0 = The expansion custom mapping will be disabled, this will not disable custom interiors or ivy.
@@ -66,7 +66,7 @@ Array. List all the locations with custom mapping made by the mod Expansion. If 
 ### `"ObjectsToDelete"`
 Array. You can indicate the position and the name of a specific mapped object to be removed. This action can be done to multiple objects.
 
-### `"BuildingInteriors"`
+### `"BuildingInteriors"` - Doesn't work with NatureOverhaul Mod
 Bool. Have a huge impact on server and player performance !
 
 - 0 = Interiors won't be filled with new props.
