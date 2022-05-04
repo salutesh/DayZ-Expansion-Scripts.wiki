@@ -10,7 +10,7 @@
 
 # Crafting Recipes Tab
 
-- [How to add new recipes (crafts)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Rule-Book-Tab) SOON
+- [How to add new recipes (crafts)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-add-new-recipes-(BookSettings))
 
 # Other tabs
 
