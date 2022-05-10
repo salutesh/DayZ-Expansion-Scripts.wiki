@@ -7,4 +7,4 @@ The Expansion Mod Quests is a dynamic quest system to create ineractive quasts f
 `WORK IN PROGRESS - please comeback later for the guides bellow this line`
 
 # Quests Setup
-- [[Server Hosting] How to setup Expanion Quests]
+- [Server Hosting] How to setup Expanion Quests
