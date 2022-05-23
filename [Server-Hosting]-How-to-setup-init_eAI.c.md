@@ -1,9 +1,5 @@
 # Disclaimer
 
-This guide has been prepared for the upcoming DayZ Expansion AI update. Use this guide until the update dropped:
-
-https://github.com/Degrath/Expansion-AI-mod-mission-files-and-setup-directions
-
 It is not anymore required to follow this steps unless if you want to use the **old** init_eAI.c
 
 All the patrol settings can be found in your mpmissions/dayzoffline.mapname/expansion/settings/aipatrolsettings.json
