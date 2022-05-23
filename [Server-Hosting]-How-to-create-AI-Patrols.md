@@ -4,22 +4,25 @@ Expansion AI is still at a very early stage of developpement, expect many featur
 
 Currently the system used previously by the mod Enfusion AI are still available in Expansion AI but it is very likely we will upgrade, rework and remove them with futur updates.
 
-# 1) Finding PatrolSettings.json
+# 1) Finding AIPatrolSettings.json
 
-The server must have been started at least ONCE and have the init_eAI.c installed as explained in the setting up guide.
-
-Inside your server profile you should have a folder named `eAI` containing various files, including `PatrolSettings.json`. (the server profile is where you will find the crash logs, script logs, rpt, permissionframework, expansionmod, console.log and many other folders related to mods. This folder sadly can be renamed and can be found under many names like "config", "instance", "profile" or "sc" to only name a few)
+Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find the **AIPatrolSettings.json**
 
 # 2) Adding a new Patrol
 
 Each patrols will have the follow config:
 ```
 {
-    "Faction": "EAST",
+    "Faction": "WEST",
     "LoadoutFile": "MyLoadout.json",
     "NumberOfAI": 5,
     "Behaviour": "LOOP",
-    "Speed": "JOG",
+    "Speed": "WALK",
+    "UnderThreatSpeed": "SPRINT",
+    "RespawnTime": -2.0,
+    "MinDistRadius": -2.0,
+    "MaxDistRadius": -2.0,
+    "WaypointsSpreadRadius": -100.0,
     "StartPos": [
         X,
         Y,
@@ -36,8 +39,11 @@ Each patrols will have the follow config:
             Y,
             Z
         ] <=== without a comma if it's the last waypoint
-    ]
-} <=== without a comma if it's the last patrol
+    ],
+    "CanBeLooted": 1,
+    "UnlimitedReload": 1,
+    "Chance": 1.0
+} <=== without a comma if it's the last waypoint
 ```
 
 ### `Faction`
@@ -49,7 +55,7 @@ The setting allow you to specify in what faction this patrol of AI will be in. Y
 - CIVILIAN -> Friendly toward everyone
 
 ### `LoadoutFile`
-The name of your loadout.json containing the weapons, outfits and gear they will carry with them. For example "HumanLoadout.json"
+The name of your loadout.json containing the weapons, outfits and gear they will carry with them. For example "HumanLoadout.json" or "HumanLoadout"
 
 ### `NumberOfAI`
 How many AI will be in this patrol.
@@ -64,6 +70,7 @@ What will be the desiered Behaviour of your patrol ?
 - HALT -> The Patrol won't move
 - LOOP -> The Patrol will follow the Waypoints from the order start to finish
 - REVERSE -> The Patrol will follow the Waypoints from the order finish to start
+- HOLD OR PATROL -> The patrol will spawn with a random behaviour between LOOP and HALT
 
 ### `Speed`
 What will be the maximum speed allowed for the AI of this patrol.
@@ -71,6 +78,33 @@ What will be the maximum speed allowed for the AI of this patrol.
 - WALK
 - JOG 
 - SPRINT
+- RANDOM
+
+### `UnderThreatSpeed`
+What will be the maximum speed allowed for the AI of this patrol when in combat.
+
+- WALK
+- JOG 
+- SPRINT
+- RANDOM
+
+### `RespawnTime`
+How long until this patrol can respawn ? If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+
+### `MinDistRadius`
+The minimum distance required from a player to spawn. If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+
+If a player is closer than MinDistRadius meters, then the patrol won't spawn
+
+### `MaxDistRadius`
+The maxiumdistance required from a player to spawn. If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+
+If a player is further away than MaxDistRadius meters, then the patrol won't spawn
+
+### `WaypointsSpreadRadius`
+- If it's a positive value (beyond 1), then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
+- If 0, it will always be the exact position provided for each waypoints (in short this system will be disabled)
+- If it's negative value (beyond -1), then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters. But WaypointsSpreadRadius will change for every waypoints and will take a value between -1 and the value you have set WaypointsSpreadRadius.
 
 ### `StartPos`
 The starting position in X Y Z format. If this is set to 0 0 0, the system will take the first Waypoint as their spawn position
@@ -78,42 +112,94 @@ The starting position in X Y Z format. If this is set to 0 0 0, the system will 
 ### `Waypoints`
 A list of positions the patrols will have to go to.
 
+### `CanBeLooted`
+If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken)
+
+### `UnlimitedReload`
+If set to 1, AI will have "infinite ammo". If set to 0, they will use the ammo/mags they will have
+
+### `Chance`
+can go between 0.0 and 1.0. 0 being 0% and 1.0 being 100% chance to spawn this group
+
 ___
 
 This is how it should look like once configured
 ```json
 {
     "Faction": "WEST",
-    "LoadoutFile": "SoldierCDFLoadout.json",
+    "LoadoutFile": "BDUSoldierLoadout.json",
     "NumberOfAI": 5,
     "Behaviour": "LOOP",
     "Speed": "WALK",
+    "UnderThreatSpeed": "SPRINT",
+    "RespawnTime": -2.0,
+    "MinDistRadius": -2.0,
+    "MaxDistRadius": -2.0,
+    "WaypointsSpreadRadius": -100.0,
     "StartPos": [
-        5237.821777,
-        9.568775,
-        2157.804199
+        4211.22265625,
+        109.02338409423828,
+        6382.064453125
     ],
     "Waypoints": [
         [
-            5237.821777,
-            9.568775,
-            2157.804199
+            4211.22265625,
+            109.02338409423828,
+            6382.064453125
         ],
         [
-            4887.835449,
-            9.560701,
-            2578.265625
+            4151.66259765625,
+            105.45065307617188,
+            6080.29443359375
         ],
         [
-            4917.622559,
-            9.539299,
-            2599.980469
+            4160.9716796875,
+            105.41259765625,
+            6035.10302734375
         ],
         [
-            5264.27,
-            9.44133,
-            2184.67
+            4160.69921875,
+            106.25148010253906,
+            5906.830078125
+        ],
+        [
+            4107.86279296875,
+            108.93052673339844,
+            5898.48291015625
+        ],
+        [
+            4057.258056640625,
+            114.17473602294922,
+            5584.595703125
+        ],
+        [
+            4084.56005859375,
+            113.232421875,
+            5494.5400390625
+        ],
+        [
+            4079.30810546875,
+            113.80116271972656,
+            5435.953125
+        ],
+        [
+            4081.73583984375,
+            113.40250396728516,
+            5385.576171875
+        ],
+        [
+            4067.26611328125,
+            109.78838348388672,
+            4904.5087890625
+        ],
+        [
+            4126.5048828125,
+            107.37117767333985,
+            4647.12890625
         ]
-    ]
+    ],
+    "CanBeLooted": 1,
+    "UnlimitedReload": 1,
+    "Chance": 1.0
 }
 ```
