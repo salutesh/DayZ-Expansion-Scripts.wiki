@@ -2,7 +2,7 @@
 
 It is not anymore required to follow this steps unless if you want to use the **old** init_eAI.c
 
-All the patrol settings can be found in your mpmissions/dayzoffline.mapname/expansion/settings/aipatrolsettings.json
+All the patrol settings can be found in your `mpmissions/dayzoffline.mapname/expansion/settings/aipatrolsettings.json`
 
 for more informations please check our server settings page.
 
