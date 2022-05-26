@@ -47,6 +47,7 @@ The setting allow you to specify in what faction this patrol of AI will be in. Y
 - EAST -> Friendly toward CIVILIAN and EAST
 - INSURGENT -> Hostile toward everyone
 - CIVILIAN -> Friendly toward everyone
+- GUARDS -> Friendly toward CIVILIAN and GUARDS. This faction will not move from their position (won't patrol)
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfits and gear they will carry with them. For example "HumanLoadout.json" or "HumanLoadout"
@@ -62,43 +63,52 @@ For example -6 will tell the game to spawn between 1 and 6 AI.
 What will be the desiered Behaviour of your patrol ?
 
 - HALT -> The Patrol won't move
+- HOLD -> Same as HALT
 - LOOP -> The Patrol will follow the Waypoints from the order start to finish
+- PATROL -> Same as LOOP
 - REVERSE -> The Patrol will follow the Waypoints from the order finish to start
 - HOLD OR PATROL -> The patrol will spawn with a random behaviour between LOOP and HALT
 
 ### `Speed`
 What will be the maximum speed allowed for the AI of this patrol.
 
+- STATIC
 - WALK
 - JOG 
 - SPRINT
-- RANDOM
+- RANDOM -> will give a result between WALK and SPRINT
 
 ### `UnderThreatSpeed`
 What will be the maximum speed allowed for the AI of this patrol when in combat.
 
+- STATIC
 - WALK
 - JOG 
 - SPRINT
-- RANDOM
+- RANDOM -> will give a result between WALK and SPRINT
 
 ### `RespawnTime`
-How long until this patrol can respawn ? If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+How long until this patrol can respawn ?
+
+- If set to -1 they won't respawn
+- If set to -2 will use the RespawnTime setting used on the top of the config file.
 
 ### `MinDistRadius`
-The minimum distance required from a player to spawn. If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+The minimum distance required from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
 
-If a player is closer than MinDistRadius meters, then the patrol won't spawn
+- If set to -2 will use the MinDistRadius setting used on the top of the config file.
 
 ### `MaxDistRadius`
-The maxiumdistance required from a player to spawn. If set to -1 they won't respawn and if they set to -2 will use the setting used on the top of the config file.
+The maxiumdistance required from a player to spawn. If a player is further away than MaxDistRadius meters, then the patrol won't spawn
 
-If a player is further away than MaxDistRadius meters, then the patrol won't spawn
+- If set to -2 will use the MinDistRadius setting used on the top of the config file.
 
 ### `WaypointsSpreadRadius`
-- If it's a positive value (beyond 1), then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
+This setting allow you to make each of your waypoints randomized in a radius defined by WaypointsSpreadRadius. If you want your waypoints to be accurate, keep this setting at 0.
+
+- If more greater than 1, then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
 - If 0, it will always be the exact position provided for each waypoints (in short this system will be disabled)
-- If it's negative value (beyond -1), then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters. But WaypointsSpreadRadius will change for every waypoints and will take a value between -1 and the value you have set WaypointsSpreadRadius.
+- If lesser than 1 then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters. But WaypointsSpreadRadius will change for every waypoints and will take a value between -1 and the value you have set WaypointsSpreadRadius.
 
 ### `StartPos`
 The starting position in X Y Z format. If this is set to 0 0 0, the system will take the first Waypoint as their spawn position
