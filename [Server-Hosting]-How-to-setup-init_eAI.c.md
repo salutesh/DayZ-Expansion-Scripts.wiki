@@ -39,4 +39,4 @@ void main()
 
 Go to Server profile/ExpansionMod/AI/ and create a folder named "Patrols". You will need the `init_eAI.c` file inside the folder you just created.
 
-Download link: https://cdn.discordapp.com/attachments/963589037745119282/975888876398862336/init_eAI.c
+Download link: https://cdn.discordapp.com/attachments/963589037745119282/979370918759518268/init_eAI.c
