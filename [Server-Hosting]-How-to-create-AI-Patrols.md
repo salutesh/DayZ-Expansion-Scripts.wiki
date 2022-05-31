@@ -46,7 +46,7 @@ The setting allow you to specify in what faction this patrol of AI will be in. Y
 - WEST -> Friendly toward CIVILIAN and WEST
 - EAST -> Friendly toward CIVILIAN and EAST
 - INSURGENT -> Hostile toward everyone, including other insurgents (unless they are part of the same group)
-- CIVILIAN -> Friendly toward any faction that is not hostile to them (so by default, WEST/EAST and GUARDS)
+- CIVILIAN -> Friendly toward any faction that is not hostile to them (so by default, WEST, EAST, CIVILIAN and GUARDS)
 - GUARDS -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
 
 ### `LoadoutFile`
