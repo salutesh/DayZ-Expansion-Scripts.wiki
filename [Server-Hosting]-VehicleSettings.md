@@ -7,11 +7,8 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"VehicleSync"` - Work in progress.
+### `"VehicleSync"` - not used, ignore.
 Integer.
-
-- 0 = Server will try to sync to client.
-- 1 = Client will try to sync to server ("clientside vehicles").
 
 ### `"VehicleRequireKeyToStart"`
 Bool.
