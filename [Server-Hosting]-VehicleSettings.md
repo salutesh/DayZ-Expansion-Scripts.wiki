@@ -13,11 +13,6 @@ Integer.
 - 0 = Server will try to sync to client.
 - 1 = Client will try to sync to server ("clientside vehicles").
 
-### `"ForcePilotSyncIntervalSeconds"` - Experimental option, likely to be removed at some point.
-Float.
-
-Time interval to try and sync pilot in seconds. Set to 0 to disable.
-
 ### `"VehicleRequireKeyToStart"`
 Bool.
 
