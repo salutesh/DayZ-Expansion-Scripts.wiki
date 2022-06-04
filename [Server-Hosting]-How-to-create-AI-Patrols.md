@@ -41,7 +41,7 @@ Each patrols will have the follow config:
 ```
 
 ### `Faction`
-The setting allow you to specify in what faction this patrol of AI will be in. You can currently choose between this 4 factions:
+This setting allows you to specify what faction this patrol will be in. You can currently choose between these four factions:
 
 - WEST -> Friendly toward CIVILIAN and WEST
 - EAST -> Friendly toward CIVILIAN and EAST
@@ -50,27 +50,27 @@ The setting allow you to specify in what faction this patrol of AI will be in. Y
 - GUARDS -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
 
 ### `LoadoutFile`
-The name of your loadout.json containing the weapons, outfits and gear they will carry with them. For example "HumanLoadout.json" or "HumanLoadout"
+The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
 
 ### `NumberOfAI`
 How many AI will be in this patrol.
 
-If you set this setting to a negative number, the system will spawn a random amount of AI between your number and 1.
+If you set this setting to a negative number, the system will spawn a random amount of AI between 1 and the specified number with the sign removed.
 
 For example -6 will tell the game to spawn between 1 and 6 AI.
 
 ### `Behaviour`
-What will be the desiered Behaviour of your patrol ?
+Desired behaviour of your patrol.
 
-- HALT -> The Patrol won't move
+- HALT -> The patrol won't move
 - HOLD -> Same as HALT
-- LOOP -> The Patrol will follow the Waypoints from the order start to finish
+- LOOP -> The patrol will follow the waypoints from start to finish, then return to start and repeat. Should only be used for waypoints arranged in a fashion that has the last waypoint close to the first waypoint, or else the AI will just go in a more or less straight line from finish back to start.
 - PATROL -> Same as LOOP
-- REVERSE -> The Patrol will follow the Waypoints from the order finish to start
-- HOLD OR PATROL -> The patrol will spawn with a random behaviour between LOOP and HALT
+- REVERSE -> The patrol will follow the waypoints from start to finish, then from finish to start and repeat
+- HOLD OR PATROL -> The patrol will spawn with a random behaviour of either LOOP or HALT
 
 ### `Speed`
-What will be the maximum speed allowed for the AI of this patrol.
+Maximum speed allowed for the AI when not in combat.
 
 - STATIC
 - WALK
@@ -79,7 +79,7 @@ What will be the maximum speed allowed for the AI of this patrol.
 - RANDOM -> will give a result between WALK and SPRINT
 
 ### `UnderThreatSpeed`
-What will be the maximum speed allowed for the AI of this patrol when in combat.
+Maximum speed allowed for the AI when in combat.
 
 - STATIC
 - WALK
@@ -88,42 +88,42 @@ What will be the maximum speed allowed for the AI of this patrol when in combat.
 - RANDOM -> will give a result between WALK and SPRINT
 
 ### `RespawnTime`
-How long until this patrol can respawn ?
+How long until this patrol can respawn?
 
 - If set to -1 they won't respawn
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
 ### `MinDistRadius`
-The minimum distance required from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
+The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
 
 - If set to -2 will use the MinDistRadius setting used on the top of the config file.
 
 ### `MaxDistRadius`
-The maxiumdistance required from a player to spawn. If a player is further away than MaxDistRadius meters, then the patrol won't spawn
+The required maxium distance from a player to spawn. If a player is further away than MaxDistRadius meters, then the patrol won't spawn
 
 - If set to -2 will use the MinDistRadius setting used on the top of the config file.
 
 ### `WaypointsSpreadRadius`
-This setting allow you to make each of your waypoints randomized in a radius defined by WaypointsSpreadRadius. If you want your waypoints to be accurate, keep this setting at 0.
+This setting allows you to make each of your waypoints randomized in a radius defined by WaypointsSpreadRadius. If you want your waypoints to be accurate, keep this setting at 0.
 
-- If more greater than 1, then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
-- If 0, it will always be the exact position provided for each waypoints (in short this system will be disabled)
-- If lesser than 1 then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters. But WaypointsSpreadRadius will change for every waypoints and will take a value between -1 and the value you have set WaypointsSpreadRadius.
+- If greater than 1, then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
+- If 0, it will always be the exact position provided for each waypoint (in short this system will be disabled)
+- If lesser than 1, then it will pick a random location around each waypoint in a radius of WaypointsSpreadRadius meters. WaypointsSpreadRadius will change for every waypoint and will take a value between 1 and the value you have set as WaypointsSpreadRadius with the sign removed.
 
 ### `StartPos`
-The starting position in X Y Z format. If this is set to 0 0 0, the system will take the first Waypoint as their spawn position
+The starting position in X Y Z format. If this is set to 0 0 0, the system will take the first waypoint as their spawn position.
 
 ### `Waypoints`
 A list of positions the patrols will have to go to.
 
 ### `CanBeLooted`
-If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken)
+If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken as it will drop to the ground)
 
 ### `UnlimitedReload`
-If set to 1, AI will have "infinite ammo". If set to 0, they will use the ammo/mags they will have
+If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
 ### `Chance`
-can go between 0.0 and 1.0. 0 being 0% and 1.0 being 100% chance to spawn this group
+Spawn chance for this patrol as a value between 0.0 (0%) and 1.0 (100%).
 
 ___
 
@@ -133,7 +133,7 @@ This is how it should look like once configured
     "Faction": "WEST",
     "LoadoutFile": "BDUSoldierLoadout.json",
     "NumberOfAI": 5,
-    "Behaviour": "LOOP",
+    "Behaviour": "REVERSE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
     "RespawnTime": -2.0,
