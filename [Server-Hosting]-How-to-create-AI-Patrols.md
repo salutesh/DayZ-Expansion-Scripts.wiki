@@ -64,7 +64,7 @@ Desired behaviour of your patrol.
 
 - HALT -> The patrol won't move
 - HOLD -> Same as HALT
-- LOOP -> The patrol will follow the waypoints from start to finish, then return to start and repeat. Should only be used for waypoints arranged in a fashion that has the last waypoint close to the first waypoint, or else the AI will just go in a more or less straight line from finish back to start.
+- LOOP -> The patrol will follow the waypoints from start to finish, then return to start and repeat. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
 - PATROL -> Same as LOOP
 - REVERSE -> The patrol will follow the waypoints from start to finish, then from finish to start and repeat
 - HOLD OR PATROL -> The patrol will spawn with a random behaviour of either LOOP or HALT
