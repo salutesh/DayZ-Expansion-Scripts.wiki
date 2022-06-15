@@ -1,68 +1,91 @@
-int ConfigVersion; 
+### `"ConfigVersion"`
+Integer
 //! Current config file verstion. NEVER CHANGE THIS!
 
-int ID; 
+### `"ID"`
+Integer
 //! Unique quest ID.
 
-int Type; 
+### `"Type"`
+Integer
 //! Quest type from ExpansionQuestType.
 
-string Title; 
+### `"Title"`
+String
 //! Quest title.
 
-array<string> Descriptions; 
+### `"Descriptions"`
+Array<String>
 //! 0 - Description on getting quest | 1 - Description while quest is active | 2 - Description when take in quest.
 
-string ObjectiveText; 
+### `"ObjectiveText"`
+String
 //! Short objective desctiption.
 
-int PreQuest; 
+### `"PreQuest"`
+Integer
 //! Pre-Quest Quest ID.
 
-int FollowUpQuest; 
+### `"FollowUpQuest"`
+Integer 
 //! Follow-up Quest ID.
 
-int QuestGiverID; 
+### `"QuestGiverID"`
+Integer
 //! Unique quest NPC ID of the NPC that will head out the quest.
 
-int QuestTurnInID; 
+### `"QuestTurnInID"`
+Integer
 //! Unique quest NPC ID of the NPC that will turn-in the quest when completed.
 
-bool IsAchivement; 
+### `"IsAchivement"`
+Bolean
 //! Quest is a achiment quest and gets added to new players when they join the server for the first time automatically.
 
-bool Repeatable; 
+### `"Repeatable"`
+Bolean
 //! Quest is a repeatable quest. Currently every player has a individual cooldown that resets at the exact same time when the timestamp is created. Might want to change that to a fixed reset time for every player.
 
-bool IsDailyQuest; 
+### `"IsDailyQuest"`
+Bolean
 //! Quest is daylie quest and has a daylie reset. Currently every player has a individual cooldown that resets at the exact same time when the timestamp is created. Might want to change that to a fixed reset time for every player.
 
-bool IsWeeklyQuest; 
+### `"IsWeeklyQuest"`
+Bolean
 //! Quest is a weekly quest and has a weekly cooldown.
 
-bool CancelQuestOnPlayerDeath; 
+### `"CancelQuestOnPlayerDeath"`
+Bolean 
 //! Quest will be cancled if the quest player (or one of his group members when its a group quest) dies.
 
-bool Autocomplete; 
+### `"Autocomplete"`
+Bolean
 //! Quest will be autocompleted when all quest ojectives are completed.
 
-bool IsGroupQuest; 
+### `"IsGroupQuest"`
+Bolean
 //! Quest is a group quest.
 
-bool IsBanditQuest; 
+### `"IsBanditQuest"`
+Bolean
 //! Quest for bandits only
 
-bool IsHeroQuest; 
+### `"IsHeroQuest"`
+Bolean
 //! Quest for heros only
 
-string ObjectSetFileName; 
+### `"ObjectSetFileName"`
+String
 //! File name of the .map file that will get loaded
 
-ref array<ref ExpansionQuestObjectiveConfigBase> Objectives; 
+### `"Objectives"`
+Array<ExpansionQuestObjectiveConfigBase>
 //! Quest objectives that the player need to complete to get the quest rewards.
 
-ref array<ref ExpansionQuestItemConfig> QuestItems; 
+### `"QuestItems"`
+Array<ExpansionQuestItemConfig>
 //! Quest items that the player will recive when starting the quest.
 
-ref array<ref ExpansionQuestRewardConfig> Rewards; 
+### `"Rewards"`
+Array<ExpansionQuestRewardConfig>
 //! Quest rewards that the player will revice when turning in the quest and all objectives are completed.
