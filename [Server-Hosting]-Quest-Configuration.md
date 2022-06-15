@@ -170,12 +170,12 @@ Example configuration JSON file:
 
 # Special Quest Configurations:
 
-Auto-start quest that will get added to the player on first server connection:
-```
+Auto-start quest that will get added to the player on first server connection.
 Need to have the following parameter values to work as intended:
-"PreQuest": -1 //! Make sure the quest has no pre-quest!
-"QuestGiverID": -1 //! Make sure the quest has no quest giver ID!
-"IsAchivement": 0 //! Make sure the quest is not flagged as achivement quest!
-"IsGroupQuest": 0 //! Make sure the quest is not flagged as group quest!
+```json
+"PreQuest": -1; //! Make sure the quest has no pre-quest!
+"QuestGiverID": -1; //! Make sure the quest has no quest giver ID!
+"IsAchivement": 0; //! Make sure the quest is not flagged as achivement quest!
+"IsGroupQuest": 0; //! Make sure the quest is not flagged as group quest!
 ```
  
