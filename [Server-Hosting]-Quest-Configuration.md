@@ -127,7 +127,7 @@ Array<ExpansionQuestRewardConfig>.
 
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 
-Example configuraion JSON file:
+Example configuration JSON file:
 ```json
 {
     "ConfigVersion": 1,
@@ -167,3 +167,14 @@ Example configuraion JSON file:
     "NeedToSelectReward": 0
 }
 ```
+
+# Special Quest Configurations:
+
+Auto-start quest that will get added to the player on first server connection:
+```
+"PreQuest": -1 //! Make sure the quest has no pre-quest!
+"QuestGiverID": -1 //! Make sure the quest has no quest giver ID!
+"IsAchivement": 0 //! Make sure the quest is not flagged as achivement quest!
+"IsGroupQuest": 0 //! Make sure the quest is not flagged as group quest!
+```
+ 
