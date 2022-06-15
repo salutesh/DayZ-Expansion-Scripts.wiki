@@ -172,7 +172,7 @@ Example configuration JSON file:
 
 Auto-start quest that will get added to the player on first server connection.
 Need to have the following parameter values to work as intended:
-```json
+```c
 "PreQuest": -1; //! Make sure the quest has no pre-quest!
 "QuestGiverID": -1; //! Make sure the quest has no quest giver ID!
 "IsAchivement": 0; //! Make sure the quest is not flagged as achivement quest!
