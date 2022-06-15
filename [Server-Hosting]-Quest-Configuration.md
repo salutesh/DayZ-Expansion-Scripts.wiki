@@ -1,4 +1,3 @@
-`c
 int ConfigVersion;
 int ID; //! Unique quest ID.
 int Type; //! Quest type from ExpansionQuestType.
@@ -22,4 +21,3 @@ string ObjectSetFileName; //! File name of the .map file that will get loaded
 ref array<ref ExpansionQuestObjectiveConfigBase> Objectives; //! Quest objectives that the player need to complete to get the quest rewards.
 ref array<ref ExpansionQuestItemConfig> QuestItems; //! Quest items that the player will recive when starting the quest.
 ref array<ref ExpansionQuestRewardConfig> Rewards; //! Quest rewards that the player will revice when turning in the quest and all objectives are completed.
-`
