@@ -1,3 +1,4 @@
+Download and install the required mods on your server:
 
 ## Required mods:
 - [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
