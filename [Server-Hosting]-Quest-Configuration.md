@@ -12,6 +12,18 @@ Unique quest ID.
 Integer.
 
 Quest type from ExpansionQuestType.
+```
+NONE = 1
+TARGET = 2
+TRAVEL = 3
+COLLECT = 4
+DELIVERY = 5
+TREASUREHUNT = 6
+AIPATROL = 7
+AICAMP = 8
+AIVIP = 9
+ACHIVEMENT = 10
+```
 
 ### `"Title"`
 String.
