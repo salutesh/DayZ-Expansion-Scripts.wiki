@@ -6,6 +6,7 @@
 - [DayZ-Expansion-Book-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2540092673)
 
 ## Optional mods:
+The following mods will extend the functionality of the quest system:
 - [DayZ-Expansion-AI-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2792964120)
 - [DayZ-Expansion-Groups-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2792964108)
 - [DayZ-Expansion-Hardline-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2819009727)
