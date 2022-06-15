@@ -14,5 +14,7 @@ The following mods will extend the functionality of the quest system:
 
 ## Server config
 After starting your server with the quest mod and its requirements for the first time, the server will generate the folder structure and default files in your profile folder (sometimes also named "sc" or "config").
+If everything is installed and running correctly you will find new folder in your ExpansionMod folder with the name "Quests".
+The content should look like this:
 
 ![](https://i.imgur.com/vTesVJA.png)
