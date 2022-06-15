@@ -112,3 +112,43 @@ Quest items that the player will recive when starting the quest.
 Array<ExpansionQuestRewardConfig>.
 
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
+
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "Type": 5,
+    "Title": "A dirty rats job",
+    "Descriptions": [
+        "Shit man who are you? %1 is your name? Oh shit i thought we'd already dealt with all of you. ** (He stares at you for a moment and then beginns to smile) ** Ah nevermind...today is your lucky day my friend! If you do me a little favor, I'll make sure you get off this island as soon as possible. I swear on my mother's beard! All you have to do is take this NOTE here to my useless colleague Steve and have him read it and then he will give something to you. Bring it to me! You find Steve in the little village down the street in the north west. Make sure he reads the note and dont come back with empty hands!",
+        "I thought i made clear what you need to do?! Go to Steve now and don't come back with empty Hands!",
+        "Look at that... an other little bambie in the forests of death..."
+    ],
+    "ObjectiveText": "Deliver the Note and talk to Steve.",
+    "PreQuest": -1,
+    "FollowUpQuest": 2,
+    "QuestGiverID": 1,
+    "QuestTurnInID": 2,
+    "IsAchivement": 0,
+    "Repeatable": 0,
+    "IsDailyQuest": 0,
+    "IsWeeklyQuest": 0,
+    "CancelQuestOnPlayerDeath": 0,
+    "Autocomplete": 0,
+    "IsGroupQuest": 0,
+    "IsBanditQuest": 0,
+    "IsHeroQuest": 0,
+    "ObjectSetFileName": "",
+    "QuestClassName": "",
+    "Objectives": [
+        {
+            "ID": 1,
+            "ObjectiveType": 5,
+            "ObjectiveText": ""
+        }
+    ],
+    "QuestItems": [],
+    "Rewards": [],
+    "NeedToSelectReward": 0
+}
+```
