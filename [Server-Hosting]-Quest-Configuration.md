@@ -11,7 +11,8 @@ Unique quest ID.
 ### `"Type"`
 Integer.
 
-Quest type from ExpansionQuestType.
+Quest type from ExpansionQuestType enumeration.
+Make sure the quest type is the same as the main objective type of the quest.
 ```
 NONE = 1
 TARGET = 2
