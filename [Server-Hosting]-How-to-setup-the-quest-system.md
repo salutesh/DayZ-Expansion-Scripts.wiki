@@ -11,3 +11,6 @@ The following mods will extend the functionality of the quest system:
 - [DayZ-Expansion-AI-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2792964120)
 - [DayZ-Expansion-Groups-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2792964108)
 - [DayZ-Expansion-Hardline-Experimental](https://steamcommunity.com/sharedfiles/filedetails/?id=2819009727)
+
+## Server config
+After starting your server with the quest mod and its requirements for the first time, the server will generate the folder structure and default files in your profile folder (sometimes also named "sc" or "config").
