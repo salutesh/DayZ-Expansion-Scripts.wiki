@@ -1,3 +1,4 @@
+## Configuration Parameters:
 ### `"ConfigVersion"`
 Integer.
 
@@ -126,6 +127,7 @@ Array<ExpansionQuestRewardConfig>.
 
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 
+Example configuraion JSON file:
 ```json
 {
     "ConfigVersion": 1,
