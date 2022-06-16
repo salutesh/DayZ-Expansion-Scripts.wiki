@@ -37,6 +37,7 @@ String.
 Array<String>.
 
 > Should have only max. 3 entries in the array!
+
 > Each index has its own use in the system.
 ```
 0 - Description on getting quest.
@@ -53,12 +54,14 @@ String.
 Integer.
 
 > Pre-Quest Quest ID.
-> If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed > here.
+
+> If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed here.
 
 ### `"FollowUpQuest"`
 Integer.
 
 > Follow-up Quest ID.
+
 > If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
 
 ### `"QuestGiverID"`
