@@ -7,14 +7,14 @@ Current config file verstion. NEVER CHANGE THIS!
 ### `"ID"`
 Integer.
 
-> Unique quest ID.
-> Make sure this ID is different for every single quest.  
+Unique quest ID.
+Make sure this ID is different for every single quest.  
 
 ### `"Type"`
 Integer.
 
-> Quest type from ExpansionQuestType enumeration.
-> Make sure the quest type is the same as the main objective type of the quest.
+Quest type from ExpansionQuestType enumeration.
+Make sure the quest type is the same as the main objective type of the quest.
 ```
 NONE = 1
 TARGET = 2
@@ -36,32 +36,37 @@ Quest title.
 ### `"Descriptions"`
 Array<String>.
 
-0 - Description on getting quest | 1 - Description while quest is active | 2 - Description when take in quest.
+Should have only max. 3 entries in the array! Each index has its own use in the system.
+0 - Description on getting quest.
+1 - Description while quest is active.
+2 - Description when take in quest.
 
 ### `"ObjectiveText"`
 String.
 
-Short objective desctiption.
+Short objective desctiption text.
 
 ### `"PreQuest"`
 Integer.
 
 Pre-Quest Quest ID.
+If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed here.
 
 ### `"FollowUpQuest"`
 Integer.
 
 Follow-up Quest ID.
+If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
 
 ### `"QuestGiverID"`
 Integer.
 
-Unique quest NPC ID of the NPC that will head out the quest.
+Unique quest NPC ID from the quest NPC configuration of the NPC that will head out the quest.
 
 ### `"QuestTurnInID"`
 Integer.
 
-Unique quest NPC ID of the NPC that will turn-in the quest when completed.
+Unique quest NPC ID from the quest NPC configuration of the NPC that will turn-in the quest when completed.
 
 ### `"IsAchivement"`
 Bolean.
@@ -76,7 +81,7 @@ Quest is a repeatable quest. Currently every player has a individual cooldown th
 ### `"IsDailyQuest"`
 Bolean.
 
-Quest is daylie quest and has a daylie reset. Currently every player has a individual cooldown that resets at the exact same time when the timestamp is created. Might want to change that to a fixed reset time for every player.
+Quest is daylie quest and has a daylie reset.
 
 ### `"IsWeeklyQuest"`
 Bolean.
