@@ -129,7 +129,17 @@ Quest objectives that the player need to complete to get the quest rewards.
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
 
-Quest items that the player will recive when starting the quest.
+Quest items that the player will recive when starting the quest. These items get deleted from the quest player/s when the quest is cancled/completed or the player logs out/server restarts. If the player reconnects the items get added back to the quest players as long as the quest is not completed.
+```json
+{
+    "ClassName": "SledgeHammer",
+    "Amount": 1
+}
+```
+* `"ClassName"`
+Class name of the quest item.
+* `"Amount"`
+How many units/items the player should get of the item.
 
 ### `"Rewards"`
 Array<ExpansionQuestRewardConfig>.
