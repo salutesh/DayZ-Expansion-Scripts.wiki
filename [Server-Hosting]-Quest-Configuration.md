@@ -7,7 +7,8 @@ Current config file verstion. NEVER CHANGE THIS!
 ### `"ID"`
 Integer.
 
-Unique quest ID.
+> Unique quest ID.
+> Make sure this ID is different for every single quest.  
 
 ### `"Type"`
 Integer.
