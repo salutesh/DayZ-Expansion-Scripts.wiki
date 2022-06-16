@@ -134,6 +134,21 @@ Quest items that the player will recive when starting the quest.
 ### `"Rewards"`
 Array<ExpansionQuestRewardConfig>.
 
+```json
+{
+    "ClassName": "TaloonBag_Blue",
+    "Amount": 1,
+    "Humanity": 0
+}
+```
+* `"ClassName"`
+Class name of the reward item.
+* `"Amount"`
+How many units/items the player should get of the item.
+* `"Humanity"`
+Amount of humanity the player will get from this reward entry. Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled. 
+
+
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 
 Example configuration JSON file:
