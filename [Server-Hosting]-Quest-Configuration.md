@@ -2,19 +2,19 @@
 ### `"ConfigVersion"`
 Integer.
 
-Current config file verstion. NEVER CHANGE THIS!
+> Current config file verstion. NEVER CHANGE THIS!
 
 ### `"ID"`
 Integer.
 
-Unique quest ID.
-Make sure this ID is different for every single quest.  
+> Unique quest ID.
+> Make sure this ID is different for every single quest.  
 
 ### `"Type"`
 Integer.
 
-Quest type from ExpansionQuestType enumeration.
-Make sure the quest type is the same as the main objective type of the quest.
+> Quest type from ExpansionQuestType enumeration.
+> Make sure the quest type is the same as the main objective type of the quest.
 ```
 NONE = 1
 TARGET = 2
@@ -31,14 +31,13 @@ ACHIVEMENT = 10
 ### `"Title"`
 String.
 
-Quest title.
+> Quest title.
 
 ### `"Descriptions"`
 Array<String>.
 
-Should have only max. 3 entries in the array!
-
-Each index has its own use in the system.
+> Should have only max. 3 entries in the array!
+> Each index has its own use in the system.
 ```
 0 - Description on getting quest.
 1 - Description while quest is active.
@@ -48,94 +47,94 @@ Each index has its own use in the system.
 ### `"ObjectiveText"`
 String.
 
-Short objective desctiption text.
+> Short objective desctiption text.
 
 ### `"PreQuest"`
 Integer.
 
-Pre-Quest Quest ID.
-If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed here.
+> Pre-Quest Quest ID.
+> If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed > here.
 
 ### `"FollowUpQuest"`
 Integer.
 
-Follow-up Quest ID.
-If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
+> Follow-up Quest ID.
+> If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
 
 ### `"QuestGiverID"`
 Integer.
 
-Unique quest NPC ID from the quest NPC configuration of the NPC that will head out the quest.
+> Unique quest NPC ID from the quest NPC configuration of the NPC that will head out the quest.
 
 ### `"QuestTurnInID"`
 Integer.
 
-Unique quest NPC ID from the quest NPC configuration of the NPC that will turn-in the quest when completed.
+> Unique quest NPC ID from the quest NPC configuration of the NPC that will turn-in the quest when completed.
 
 ### `"IsAchivement"`
 Bolean.
 
-Quest is a achiment quest and gets added to new players when they join the server for the first time automatically.
+> Quest is a achiment quest and gets added to new players when they join the server for the first time automatically.
 
 ### `"Repeatable"`
 Bolean.
 
-Quest is a repeatable quest. Currently every player has a individual cooldown that resets at the exact same time when the timestamp is created. Might want to change that to a fixed reset time for every player.
+> Quest is a repeatable quest.
 
 ### `"IsDailyQuest"`
 Bolean.
 
-Quest is daylie quest and has a daylie reset.
+> Quest is daylie quest and has a daylie reset.
 
 ### `"IsWeeklyQuest"`
 Bolean.
 
-Quest is a weekly quest and has a weekly cooldown.
+> Quest is a weekly quest and has a weekly cooldown.
 
 ### `"CancelQuestOnPlayerDeath"`
 Bolean.
 
-Quest will be cancled if the quest player (or one of his group members when its a group quest) dies.
+> Quest will be cancled if the quest player (or one of his group members when its a group quest) dies.
 
 ### `"Autocomplete"`
 Bolean.
 
-Quest will be autocompleted when all quest ojectives are completed.
+> Quest will be autocompleted when all quest ojectives are completed.
 
 ### `"IsGroupQuest"`
 Bolean.
 
-Quest is a group quest.
+> Quest is a group quest.
 
 ### `"IsBanditQuest"`
 Bolean.
 
-Quest for bandits only
+> Quest for bandits only
 
 ### `"IsHeroQuest"`
 Bolean.
 
-Quest for heros only
+> Quest for heros only
 
 ### `"ObjectSetFileName"`
 String.
 
-File name of the .map file that will get loaded
+> File name of the .map file that will get loaded
 
 ### `"Objectives"`
 Array<ExpansionQuestObjectiveConfigBase>.
 
-Quest objectives that the player need to complete to get the quest rewards.
+> Quest objectives that the player need to complete to get the quest rewards.
 
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
 
-Quest items that the player will recive when starting the quest.
+> Quest items that the player will recive when starting the quest.
 
 ### `"Rewards"`
 Array<ExpansionQuestRewardConfig>.
 
-Quest rewards that the player will revice when turning in the quest and all objectives are completed.
+> Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 
 Example configuration JSON file:
 ```json
