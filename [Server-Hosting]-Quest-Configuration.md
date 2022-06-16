@@ -147,8 +147,8 @@ Class name of the reward item.
 * `"Amount"`
 How many units/items the player should get of the item.
 * `"Humanity"`
-Amount of humanity the player will get from this reward entry. Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled. 
-
+Amount of humanity the player will get from this reward entry. Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled.
+***
 Example configuration JSON file:
 ```json
 {
@@ -189,7 +189,7 @@ Example configuration JSON file:
     "NeedToSelectReward": 0
 }
 ```
-
+***
 # Special Quest Configurations:
 
 Auto-start quest that will get added to the player on first server connection.
