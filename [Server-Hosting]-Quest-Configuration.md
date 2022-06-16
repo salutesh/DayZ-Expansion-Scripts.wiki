@@ -36,10 +36,14 @@ Quest title.
 ### `"Descriptions"`
 Array<String>.
 
-Should have only max. 3 entries in the array! Each index has its own use in the system.
+Should have only max. 3 entries in the array!
+
+Each index has its own use in the system.
+```
 0 - Description on getting quest.
 1 - Description while quest is active.
 2 - Description when take in quest.
+```
 
 ### `"ObjectiveText"`
 String.
