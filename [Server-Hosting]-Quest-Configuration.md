@@ -125,6 +125,29 @@ File name of the .map file that will get loaded
 Array<ExpansionQuestObjectiveConfigBase>.
 
 Quest objectives that the player need to complete to get the quest rewards.
+```json
+{
+    "ID": 1,
+    "ObjectiveType": 2,
+    "ObjectiveText": ""
+}
+```
+* `"ID"`
+Objective ID from the objective configuration.
+* `"ObjectiveType"`
+Objective Type from the objective configuration.
+```
+TARGET = 2
+TRAVEL = 3
+COLLECT = 4
+DELIVERY = 5
+TREASUREHUNT = 6
+AIPATROL = 7
+AICAMP = 8
+AIVIP = 9
+```
+* `"ObjectiveText"`
+Objective text.
 
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
