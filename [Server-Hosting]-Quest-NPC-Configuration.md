@@ -86,3 +86,8 @@ ExpansionQuestNpcAIEva
 ExpansionQuestNpcAINaomi
 ExpansionQuestNpcAIBaty
 ```
+
+Static Object Types:
+```log
+ExpansionQuestObjectBoard
+```
