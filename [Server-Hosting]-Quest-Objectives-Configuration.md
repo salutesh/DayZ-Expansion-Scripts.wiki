@@ -44,4 +44,18 @@ to reuse this objective in other quests with different time limit values or with
 ***
 ## Collection Objective Configuration Parameters:
 
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 4,
+    "ObjectiveText": "Collect a Survivor Dogtag",
+    "TimeLimit": -1,
+    "Collection": {
+        "Amount": 1,
+        "ClassName": "Dogtag_Survivor"
+    }
+}
+```
 ***
