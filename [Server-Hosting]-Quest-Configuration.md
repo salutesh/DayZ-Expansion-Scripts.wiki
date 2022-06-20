@@ -25,7 +25,7 @@ TREASUREHUNT = 6
 AIPATROL = 7
 AICAMP = 8
 AIVIP = 9
-ACHIVEMENT = 10
+ACTION = 10
 ```
 
 ### `"Title"`
@@ -145,6 +145,7 @@ TREASUREHUNT = 6
 AIPATROL = 7
 AICAMP = 8
 AIVIP = 9
+ACTION = 10
 ```
 * `"ObjectiveText"`
 Objective text.
