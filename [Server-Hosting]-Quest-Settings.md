@@ -1,0 +1,31 @@
+
+***
+Example:
+```json
+{
+    "m_Version": 2,
+    "EnableQuests": 1,
+    "EnableQuestLogTab": 1,
+    "CreateQuestNPCMarkers": 1,
+    "QuestAcceptedTitle": "Quest Accepted",
+    "QuestAcceptedText": "The quest %1 has been accepted!",
+    "QuestCompletedTitle": "Quest Completed",
+    "QuestCompletedText": "All objectives of the quest %1 have been completed",
+    "QuestFailedTitle": "Quest Failed",
+    "QuestFailedText": "The quest %1 failed!",
+    "QuestCanceledTitle": "Quest Canceled",
+    "QuestCanceledText": "The quest %1 has been canceled!",
+    "QuestTurnInTitle": "Quest Turn-In",
+    "QuestTurnInText": "The quest %1 has been completed!",
+    "QuestObjectiveCompletedTitle": "Objective Completed",
+    "QuestObjectiveCompletedText": "You have completed the objective %1 of the quest %2.",
+    "AchivementCompletedTitle": "Achievement \"%1\" completed!",
+    "AchivementCompletedText": "You have completed the achievement %1",
+    "WeeklyQuestResetDay": "Wednesday",
+    "WeeklyQuestResetHour": 8,
+    "WeeklyQuestResteMinute": 0,
+    "DailyQuestResetHour": 8,
+    "DailyQuestResetMinute": 0,
+    "UseUTCTime": 0
+}
+```
