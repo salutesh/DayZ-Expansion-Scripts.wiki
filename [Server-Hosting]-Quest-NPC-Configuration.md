@@ -153,6 +153,8 @@ Boolean.
 Is this NPC a Static Object type set this flag to true (1).
 Make sure there is no other flag enabled like "IsAI" and make sure its set to 0.
 
+***
+
 Example:
 ```json
 {
