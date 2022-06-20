@@ -2,8 +2,6 @@
 
 The Expansion Quests Mod is a dynamic quest system to create ineractive MMO like quests for DayZ.
 
-`Expansion Quests is considered unstable and unfinished - Use at your own risks`
-
 # Server Setup
 - [[Server Hosting] How to setup the quest system](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-setup-the-quest-system)
 
