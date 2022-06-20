@@ -229,13 +229,42 @@ Example configuration JSON file:
 # Special Quest Configurations:
 There is certain different quest configurations that change the behavior or handling of the quest with different results.
 
-## Auto-Start Quest
+### Auto-Start Quest
 A Auto-start quest will get added to the player on first server connection.
+
 Need to have the following parameter values to work as intended:
 ```c
-"PreQuest": -1; //! Make sure the quest has no pre-quest!
-"QuestGiverID": -1; //! Make sure the quest has no quest giver ID!
-"IsAchivement": 0; //! Make sure the quest is not flagged as achivement quest!
-"IsGroupQuest": 0; //! Make sure the quest is not flagged as group quest!
+"PreQuest": -1, //! Make sure the quest has no pre-quest!
+"QuestGiverID": -1, //! Make sure the quest has no quest giver ID!
+"IsAchivement": 0, //! Make sure the quest is not flagged as achivement quest!
+"IsGroupQuest": 0, //! Make sure the quest is not flagged as group quest!
 ```
- 
+
+### Achievement Quest
+A Achievement quest will get added to the player on first server connection but the difference here is that the player will never be notified about this quest except from when he complets the quest (all quest objectives completed).
+
+Need to have the following parameter values to work as intended:
+```c
+"PreQuest": -1, //! Make sure the quest has no pre-quest!
+"QuestGiverID": -1, //! Make sure the quest has no quest giver ID!
+"IsAchivement": 1, //! Make sure the quest is not flagged as achivement quest!
+"IsGroupQuest": 0, //! Make sure the quest is not flagged as group quest!
+```
+
+### Daily Quest
+Daily quests can be completed once per day and then get set on a cooldown until the servers daily quest reset happens on the next day.
+The servers daily reset time is controlled by the quest settings [LINK TO SETTING].
+Need to have the following parameter values to work as intended:
+```c
+"IsDailyQuest": 1,
+"IsWeeklyQuest": 0, //! Make sure its only a daily or weekly quest!
+```
+
+### Weekly Quest
+Weekly quests can be completed once per week and then get set on a cooldown until the servers weekly quest reset happens on the next week.
+The servers weekly reset time and day is controlled by the quest settings [LINK TO SETTING].
+Need to have the following parameter values to work as intended:
+```c
+"IsDailyQuest": 0, //! Make sure its only a daily or weekly quest!
+"IsWeeklyQuest": 1,
+```
