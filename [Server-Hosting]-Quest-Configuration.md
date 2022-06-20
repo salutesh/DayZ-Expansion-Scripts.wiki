@@ -227,9 +227,10 @@ Example configuration JSON file:
 ```
 ***
 # Special Quest Configurations:
+There is certain different quest configurations that change the behavior or handling of the quest with different results.
 
-Auto-start quest that will get added to the player on first server connection.
-
+## Auto-Start Quest
+A Auto-start quest will get added to the player on first server connection.
 Need to have the following parameter values to work as intended:
 ```c
 "PreQuest": -1; //! Make sure the quest has no pre-quest!
