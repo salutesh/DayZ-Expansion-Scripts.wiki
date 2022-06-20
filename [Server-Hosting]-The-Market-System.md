@@ -8,8 +8,8 @@ Everything from the prices to the stock, the items each trader has and much more
 Please note we are not going to teach you how to use this tools.
 
 - [[types.xml To Expansion Market.json] by Ninjin#0487](https://github.com/Ninjin89/typexmltoexpansionmarket)
-- [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv)
-- [[CE-Editor] by Henrik Lynge](https://github.com/hlyl/CE-editor)
+- [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - GUI Tool for the Expansion Settings (market, safezone, AI, basebuilding, [...])
+- [[CE-Editor] by Henrik Lynge](https://github.com/hlyl/CE-editor) - GUI Tool for the Expansion Market and DrJones Trader mod
 
 # Mission Setup
 - [[Server Hosting] How to add a new Category](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-a-new-Category-to-the-market)
