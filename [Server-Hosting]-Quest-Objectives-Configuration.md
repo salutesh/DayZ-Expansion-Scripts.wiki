@@ -166,6 +166,120 @@ Example:
 }
 ```
 ***
+## AI Patrol Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 7,
+    "ObjectiveText": "Kill all 4 units of the bandit patrol at the market location",
+    "TimeLimit": -1,
+    "AIPatrol": {
+        "NPCUnits": 4,
+        "StartPosition": [
+            6307.7001953125,
+            14.399999618530274,
+            11810.599609375
+        ],
+        "Waypoints": [
+            [
+                6307.7001953125,
+                14.399999618530274,
+                11810.599609375
+            ],
+            [
+                6519.89990234375,
+                17.299999237060548,
+                11901.599609375
+            ],
+            [
+                6967.39990234375,
+                6.5,
+                11884.599609375
+            ],
+            [
+                7216.60009765625,
+                10.147000312805176,
+                11843.099609375
+            ],
+            [
+                7405.77978515625,
+                23.18000030517578,
+                11655.7998046875
+            ]
+        ],
+        "NPCSpeed": "RUN",
+        "NPCMode": "REVERSE",
+        "NPCFaction": "WEST",
+        "NPCLoadoutFile": "BanditLoadout.json",
+        "ClassNames": [
+            "eAI_SurvivorM_Mirek",
+            "eAI_SurvivorM_Denis",
+            "eAI_SurvivorM_Boris",
+            "eAI_SurvivorM_Cyril",
+            "eAI_SurvivorM_Elias",
+            "eAI_SurvivorM_Francis",
+            "eAI_SurvivorM_Guo",
+            "eAI_SurvivorM_Hassan",
+            "eAI_SurvivorM_Indar",
+            "eAI_SurvivorM_Jose",
+            "eAI_SurvivorM_Kaito",
+            "eAI_SurvivorM_Lewis",
+            "eAI_SurvivorM_Manua",
+            "eAI_SurvivorM_Niki",
+            "eAI_SurvivorM_Oliver",
+            "eAI_SurvivorM_Peter",
+            "eAI_SurvivorM_Quinn",
+            "eAI_SurvivorM_Rolf",
+            "eAI_SurvivorM_Seth",
+            "eAI_SurvivorM_Taiki",
+            "eAI_SurvivorF_Linda",
+            "eAI_SurvivorF_Maria",
+            "eAI_SurvivorF_Frida",
+            "eAI_SurvivorF_Gabi",
+            "eAI_SurvivorF_Helga",
+            "eAI_SurvivorF_Irena",
+            "eAI_SurvivorF_Judy",
+            "eAI_SurvivorF_Keiko",
+            "eAI_SurvivorF_Eva",
+            "eAI_SurvivorF_Naomi",
+            "eAI_SurvivorF_Baty"
+        ],
+        "SpecialWeapon": 0,
+        "AllowedWeapons": []
+    }
+}
+```
+***
+## AI VIP Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 9,
+    "ObjectiveText": "Bring the VIP to the marked location.",
+    "TimeLimit": -1,
+    "Position": [
+        8348.3896484375,
+        0.0,
+        10724.7001953125
+    ],
+    "MaxDistance": 20.0,
+    "AIVIP": {
+        "NPCClassName": "",
+        "NPCSpeed": "RUN",
+        "NPCMode": "HALT",
+        "NPCFaction": "Passive",
+        "NPCLoadoutFile": "BanditLoadout.json"
+    },
+    "MarkerName": "Escort VIP"
+}
+```
+***
 ## Collection Objective Configuration Parameters:
 
 Example:
@@ -179,6 +293,171 @@ Example:
     "Collection": {
         "Amount": 1,
         "ClassName": "Dogtag_Survivor"
+    }
+}
+```
+***
+## Delivery Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 5,
+    "ObjectiveText": "Deliver the note to Steve",
+    "TimeLimit": -1,
+    "Deliveries": [
+        {
+            "Amount": 1,
+            "ClassName": "ExpansionQuestItemPaper"
+        }
+    ],
+    "Position": [
+        8348.3896484375,
+        0.0,
+        10724.7001953125
+    ],
+    "MaxDistance": 20.0,
+    "MarkerName": "Talk to Steve"
+}
+```
+***
+## Target Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 2,
+    "ObjectiveText": "Kill 10 infected with a sledge hammer",
+    "TimeLimit": -1,
+    "Position": [
+        8224.9296875,
+        0.0,
+        10811.0
+    ],
+    "MaxDistance": 150.0,
+    "Target": {
+        "Amount": 10,
+        "ClassNames": [
+            "ZmbM_CitizenASkinny_Base",
+            "ZmbM_CitizenASkinny_LT_Base",
+            "ZmbM_CitizenBFat_Base",
+            "ZmbM_ClerkFat_Base",
+            "ZmbM_ClerkFat_LT_Base",
+            "ZmbM_CommercialPilotOld_Base",
+            "ZmbM_CommercialPilotOld_LT_Base",
+            "ZmbM_ConstrWorkerNormal_Base",
+            "ZmbM_DoctorFat_Base",
+            "ZmbM_FarmerFat_Base",
+            "ZmbM_FarmerFat_LT_Base",
+            "ZmbM_FirefighterNormal_Base",
+            "ZmbM_FishermanOld_Base",
+            "ZmbM_HandymanNormal_Base",
+            "ZmbM_HeavyIndustryWorker_Base",
+            "ZmbM_HermitSkinny_Base",
+            "ZmbM_HikerSkinny_Base",
+            "ZmbM_HunterOld_Base",
+            "ZmbM_Jacket_Base",
+            "ZmbM_Jacket_LT_Base",
+            "ZmbM_JoggerSkinny_Base",
+            "ZmbM__Runner_Base",
+            "ZmbM_JournalistSkinny_Base",
+            "ZmbM_MechanicSkinny_Base",
+            "ZmbM_MotobikerFat_Base",
+            "ZmbM_OffshoreWorker_Base",
+            "ZmbM_ParamedicNormal_Base",
+            "ZmbM_PatientSkinny_Base",
+            "ZmbM_PolicemanFat_Base",
+            "ZmbM_PolicemanSpecForce_Base",
+            "ZmbM_priestPopSkinny_Base",
+            "ZmbM_PrisonerSkinny_Base",
+            "ZmbM_SkaterYoung_Base",
+            "ZmbM_SkaterYoung_LT_Base",
+            "ZmbM_SurvivorDean_Base",
+            "ZmbM_VillagerOld_Base",
+            "ZmbM_VillagerOld_LT_Base",
+            "ZmbF_BlueCollarFat_Base",
+            "ZmbF_CitizenANormal_Base",
+            "ZmbF_CitizenANormal_LT_Base",
+            "ZmbF_CitizenBSkinny_Base",
+            "ZmbF_Clerk_Normal_Base",
+            "ZmbF_ClerkFat_Base",
+            "ZmbF_Clerk_Normal_LT_Base",
+            "ZmbF_DoctorSkinny_Base",
+            "ZmbF_HikerSkinny_Base",
+            "ZmbF_JoggerSkinny_Base",
+            "ZmbF_Runner_Base",
+            "ZmbF_JournalistNormal_Base",
+            "ZmbF_JournalistNormal_LT_Base",
+            "ZmbF_MechanicNormal_Base",
+            "ZmbF_MilkMaidOld_Base",
+            "ZmbF_MilkMaidOld_LT_Base",
+            "ZmbF_NurseFat_Base",
+            "ZmbF_ParamedicNormal_Base",
+            "ZmbF_PatientOld_Base",
+            "ZmbF_PoliceWomanNormal_Base",
+            "ZmbF_ShortSkirt_Base",
+            "ZmbF_ShortSkirt_LT_Base",
+            "ZmbF_SkaterYoung_Base",
+            "ZmbF_SkaterYoung_LT_Base",
+            "ZmbF_SurvivorNormal_Base",
+            "ZmbF_SurvivorNormal_LT_Base",
+            "ZmbF_VillagerOld_Base",
+            "ZmbF_VillagerOld_LT_Base"
+        ],
+        "SpecialWeapon": 1,
+        "AllowedWeapons": [
+            "SledgeHammer"
+        ]
+    }
+}
+```
+***
+## Travel Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 3,
+    "ObjectiveText": "Get to the Village",
+    "TimeLimit": -1,
+    "Position": [
+        8224.9296875,
+        0.0,
+        10811.0
+    ],
+    "MaxDistance": 20.0,
+    "MarkerName": "Get to the Village"
+}
+```
+***
+## Treasure Hunt Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 1,
+    "ID": 1,
+    "ObjectiveType": 6,
+    "ObjectiveText": "Find the location of the treasure",
+    "TimeLimit": -1,
+    "TreasureHunt": {
+        "Positions": [
+            [
+                8541.4599609375,
+                15.387800216674805,
+                10299.099609375
+            ]
+        ],
+        "Items": {
+            "Zucchini": 1,
+            "MoneyRuble": 100
+        }
     }
 }
 ```
