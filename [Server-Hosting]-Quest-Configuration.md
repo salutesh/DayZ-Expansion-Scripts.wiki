@@ -1,3 +1,5 @@
+`WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
+
 ## Configuration Parameters:
 ### `"ConfigVersion"`
 Integer.
