@@ -4,7 +4,7 @@
 ### `"ConfigVersion"`
 Integer.
 
-> Current config file verstion. NEVER CHANGE THIS!
+Current config file verstion. NEVER CHANGE THIS!
 
 ### `"ID"`
 Integer.
