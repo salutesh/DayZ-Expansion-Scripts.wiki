@@ -40,3 +40,8 @@ Integer.
 Time limit in seconds the quest player/s has/have to complete this objective.
 This should be set and added in the quest configuration file that will contain this objective in its objectives array as it allows you
 to reuse this objective in other quests with different time limit values or without one.
+
+***
+## Collection Objective Configuration Parameters:
+
+***
