@@ -248,6 +248,7 @@ Need to have the following parameter values to work as intended:
 "PreQuest": -1, //! Make sure the quest has no pre-quest!
 "QuestGiverID": -1, //! Make sure the quest has no quest giver ID!
 "IsAchivement": 1, //! Make sure the quest is not flagged as achivement quest!
+"Autocomplete": 1, //! Make sure the quest is auto-completed when all quest objectives are completed!
 "IsGroupQuest": 0, //! Make sure the quest is not flagged as group quest!
 ```
 
@@ -256,6 +257,7 @@ Daily quests can be completed once per day and then get set on a cooldown until 
 The servers daily reset time is controlled by the quest settings [LINK TO SETTING].
 Need to have the following parameter values to work as intended:
 ```c
+"Repeatable": 1, //! Make sure the quest is repeatable!
 "IsDailyQuest": 1,
 "IsWeeklyQuest": 0, //! Make sure its only a daily or weekly quest!
 ```
@@ -265,6 +267,7 @@ Weekly quests can be completed once per week and then get set on a cooldown unti
 The servers weekly reset time and day is controlled by the quest settings [LINK TO SETTING].
 Need to have the following parameter values to work as intended:
 ```c
+"Repeatable": 1, //! Make sure the quest is repeatable!
 "IsDailyQuest": 0, //! Make sure its only a daily or weekly quest!
 "IsWeeklyQuest": 1,
 ```
