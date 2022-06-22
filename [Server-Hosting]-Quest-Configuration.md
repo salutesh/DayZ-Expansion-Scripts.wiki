@@ -181,8 +181,6 @@ Quest rewards that the player will revice when turning in the quest and all obje
 Class name of the reward item.
 * `"Amount"`
 How many units/items the player should get of the item.
-* `"Humanity"`
-Amount of humanity the player will get from this reward entry. Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled.
 
 ### `"NeedToSelectReward"`
 Boolean.
@@ -197,7 +195,7 @@ If enabled and the quest is a group quest only the group owner (quest owner) wil
 ### `"HumanityReward"`
 Integer.
 
-Only used if the Expansion-Hardline mod is loaded next to the quest mod!
+Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled.
 Humanity reward the quest players will recive on quest completion. 
 Can be a positive or negative value!
 
