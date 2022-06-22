@@ -184,6 +184,17 @@ Class name of the reward item.
 How many units/items the player should get of the item.
 * `"Humanity"`
 Amount of humanity the player will get from this reward entry. Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled.
+
+### `"NeedToSelectReward"`
+Boolean.
+
+If enabled and there is multiple rewards for the quest in the Rewards array the player need to select one reward when he turns-in the quest from the given rewards.
+
+### `"RewardsForGroupOwnerOnly"`
+Boolean.
+
+If enabled and the quest is a group quest only the group owner (quest owner) will recive the rewards added to the Rewards array.
+
 ***
 Example configuration JSON file:
 ```json
