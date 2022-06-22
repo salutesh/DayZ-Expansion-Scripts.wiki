@@ -203,20 +203,20 @@ Can be a positive or negative value!
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 1,
-    "ID": 1,
+    "ConfigVersion": 3,
+    "ID": 3,
     "Type": 5,
-    "Title": "A dirty rats job",
+    "Title": "Peter's package",
     "Descriptions": [
-        "Shit man who are you? %1 is your name? Oh shit i thought we'd already dealt with all of you. ** (He stares at you for a moment and then beginns to smile) ** Ah nevermind...today is your lucky day my friend! If you do me a little favor, I'll make sure you get off this island as soon as possible. I swear on my mother's beard! All you have to do is take this NOTE here to my useless colleague Steve and have him read it and then he will give something to you. Bring it to me! You find Steve in the little village down the street in the north west. Make sure he reads the note and dont come back with empty hands!",
-        "I thought i made clear what you need to do?! Go to Steve now and don't come back with empty Hands!",
-        "Look at that... an other little bambie in the forests of death..."
+        "Oh right, here's what Peter wants. Bring it to him and he will be satisfied. Don't even think about opening the package! Just go and bring it to him.",
+        "What are you doing still here? Go to Peter!",
+        "Why did this take so long?..You go what I wanted? ** (He looks at the package in your hands with wide eyes and rips it out of your hands) ** Good!....What? Your way out? Well what should i say but i lied to you. There is no fucking way out from this hell and you will die here as we all. You can have this backpack and try your luck out there. I am sorry i lied to you but we all have to see how we somehow survive here. I wish you good luck out there...you will need it."
     ],
-    "ObjectiveText": "Deliver the Note and talk to Steve.",
-    "PreQuest": -1,
-    "FollowUpQuest": 2,
-    "QuestGiverID": 1,
-    "QuestTurnInID": 2,
+    "ObjectiveText": "Go back to peter and give him the package from Steve.",
+    "PreQuest": 2,
+    "FollowUpQuest": -1,
+    "QuestGiverID": 2,
+    "QuestTurnInID": 1,
     "IsAchivement": 0,
     "Repeatable": 0,
     "IsDailyQuest": 0,
@@ -230,14 +230,35 @@ Example configuration JSON file:
     "QuestClassName": "",
     "Objectives": [
         {
-            "ID": 1,
+            "ConfigVersion": 1,
+            "ID": 2,
             "ObjectiveType": 5,
-            "ObjectiveText": ""
+            "ObjectiveText": "",
+            "TimeLimit": -1
         }
     ],
     "QuestItems": [],
-    "Rewards": [],
-    "NeedToSelectReward": 0
+    "Rewards": [
+        {
+            "ClassName": "TaloonBag_Blue",
+            "Amount": 1
+        },
+        {
+            "ClassName": "TaloonBag_Green",
+            "Amount": 1
+        },
+        {
+            "ClassName": "TaloonBag_Orange",
+            "Amount": 1
+        },
+        {
+            "ClassName": "TaloonBag_Violet",
+            "Amount": 1
+        }
+    ],
+    "NeedToSelectReward": 1,
+    "RewardsForGroupOwnerOnly": 0,
+    "HumanityReward": 0
 }
 ```
 ***
