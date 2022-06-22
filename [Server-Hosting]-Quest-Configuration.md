@@ -174,8 +174,7 @@ Quest rewards that the player will revice when turning in the quest and all obje
 ```json
 {
     "ClassName": "TaloonBag_Blue",
-    "Amount": 1,
-    "Humanity": 0
+    "Amount": 1
 }
 ```
 * `"ClassName"`
@@ -194,6 +193,13 @@ If enabled and there is multiple rewards for the quest in the Rewards array the 
 Boolean.
 
 If enabled and the quest is a group quest only the group owner (quest owner) will recive the rewards added to the Rewards array.
+
+### `"HumanityReward"`
+Integer.
+
+Only used if the Expansion-Hardline mod is loaded next to the quest mod!
+Humanity reward the quest players will recive on quest completion. 
+Can be a positive or negative value!
 
 ***
 Example configuration JSON file:
