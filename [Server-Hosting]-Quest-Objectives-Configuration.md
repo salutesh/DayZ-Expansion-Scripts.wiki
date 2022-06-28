@@ -67,7 +67,7 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 4,
     "ID": 1,
     "ObjectiveType": 8,
     "ObjectiveText": "Kill all 10 bandits at the market location",
@@ -127,7 +127,7 @@ Example:
         ],
         "NPCSpeed": "RUN",
         "NPCMode": "HALT",
-        "NPCFaction": "WEST",
+        "NPCFaction": "West",
         "NPCLoadoutFile": "BanditLoadout.json",
         "ClassNames": [
             "eAI_SurvivorM_Mirek",
@@ -164,7 +164,9 @@ Example:
         ],
         "SpecialWeapon": 0,
         "AllowedWeapons": []
-    }
+    },
+    "MinDistRadius": 50.0,
+    "MaxDistRadius": 150.0
 }
 ```
 ***
@@ -173,18 +175,13 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 4,
     "ID": 1,
     "ObjectiveType": 7,
     "ObjectiveText": "Kill all 4 units of the bandit patrol at the market location",
     "TimeLimit": -1,
     "AIPatrol": {
         "NPCUnits": 4,
-        "StartPosition": [
-            6307.7001953125,
-            14.399999618530274,
-            11810.599609375
-        ],
         "Waypoints": [
             [
                 6307.7001953125,
@@ -214,7 +211,7 @@ Example:
         ],
         "NPCSpeed": "RUN",
         "NPCMode": "REVERSE",
-        "NPCFaction": "WEST",
+        "NPCFaction": "West",
         "NPCLoadoutFile": "BanditLoadout.json",
         "ClassNames": [
             "eAI_SurvivorM_Mirek",
@@ -251,7 +248,9 @@ Example:
         ],
         "SpecialWeapon": 0,
         "AllowedWeapons": []
-    }
+    },
+    "MinDistRadius": 50.0,
+    "MaxDistRadius": 150.0
 }
 ```
 ***
@@ -423,7 +422,7 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 4,
     "ID": 1,
     "ObjectiveType": 3,
     "ObjectiveText": "Get to the Village",
@@ -434,7 +433,8 @@ Example:
         10811.0
     ],
     "MaxDistance": 20.0,
-    "MarkerName": "Get to the Village"
+    "MarkerName": "Get to the Village",
+    "ShowDistance": 1
 }
 ```
 ***
@@ -443,11 +443,12 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 4,
     "ID": 1,
     "ObjectiveType": 6,
     "ObjectiveText": "Find the location of the treasure",
     "TimeLimit": -1,
+    "ShowDistance": 1,
     "TreasureHunt": {
         "Positions": [
             [
