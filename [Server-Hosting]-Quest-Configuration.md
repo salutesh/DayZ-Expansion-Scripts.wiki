@@ -151,6 +151,7 @@ ACTION = 10
 ```
 * `"ObjectiveText"`
 Objective text.
+Mainly used for marker test labels if the Expansion Navigation mod is also loaded.
 
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
