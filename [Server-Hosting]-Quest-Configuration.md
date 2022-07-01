@@ -135,6 +135,7 @@ Quest objectives that the player need to complete to get the quest rewards.
 }
 ```
 * `"ID"`
+Integer.
 Objective ID from the objective configuration.
 * `"ObjectiveType"` 
 Integer.
