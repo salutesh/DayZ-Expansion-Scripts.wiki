@@ -172,6 +172,29 @@ Example:
     "MaxDistRadius": 150.0
 }
 ```
+* `"Positions"`
+Array[Vector].
+Positions where a AI unit will spawn at. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
+* `"NPCSpeed"`
+String.
+NPC speed definition. Same as for AI patrol settings.
+* `"NPCMode"`
+String.
+NPC mode definition. Same as for AI patrol settings.
+* `"NPCFaction"`
+String.
+NPC faction definition. Same as for AI patrol settings.
+* `"NPCLoadoutFile"`
+String.
+NPC loadout file. Same as for AI patrol settings.
+* `"ClassNames"`
+Array[String].
+Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+* `"SpecialWeapon"`
+Boolean.
+If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
+* `"AllowedWeapons"`
+Array[String]
 ***
 ## AI Patrol Objective Configuration Parameters:
 
