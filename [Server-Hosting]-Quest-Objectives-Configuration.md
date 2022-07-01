@@ -61,6 +61,9 @@ Example:
     ]
 }
 ```
+* `"ActionNames"`
+Array<String>.
+Class names of the action classes that will trigger this objective.
 ***
 ## AI Camp Objective Configuration Parameters:
 
