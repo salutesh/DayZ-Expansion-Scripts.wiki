@@ -136,7 +136,8 @@ Quest objectives that the player need to complete to get the quest rewards.
 ```
 * `"ID"`
 Objective ID from the objective configuration.
-* `"ObjectiveType"`
+* `"ObjectiveType"` 
+Integer.
 Objective Type from the objective configuration.
 ```
 TARGET = 2
@@ -150,6 +151,7 @@ AIVIP = 9
 ACTION = 10
 ```
 * `"ObjectiveText"`
+String.
 Objective text.
 Mainly used for marker test labels if the Expansion Navigation mod is also loaded.
 
