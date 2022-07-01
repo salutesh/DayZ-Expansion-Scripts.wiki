@@ -7,21 +7,17 @@ Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find t
 Each patrols will have the follow config:
 ```
 {
-    "Faction": "WEST",
-    "LoadoutFile": "MyLoadout.json",
+    "Faction": "West",
+    "LoadoutFile": "MyLoadout",
     "NumberOfAI": 5,
-    "Behaviour": "LOOP",
+    "Behaviour": "ALTERNATE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
     "RespawnTime": -2.0,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
-    "WaypointsSpreadRadius": -100.0,
-    "StartPos": [
-        X,
-        Y,
-        Z
-    ],
+    "MinSpreadRadius": 1.0,
+    "MinSpreadRadius": 100.0,
     "Waypoints": [
         [
             X,
@@ -43,11 +39,13 @@ Each patrols will have the follow config:
 ### `Faction`
 This setting allows you to specify what faction this patrol will be in. You can currently choose between these four factions:
 
-- WEST -> Friendly toward CIVILIAN and WEST
-- EAST -> Friendly toward CIVILIAN and EAST
-- INSURGENT -> Hostile toward everyone, including other insurgents (unless they are part of the same group)
-- CIVILIAN -> Friendly toward any faction that is not hostile to them (so by default, WEST, EAST, CIVILIAN and GUARDS)
-- GUARDS -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
+- West -> Friendly toward Civilian and West
+- East -> Friendly toward Civilian and East
+- Raiders -> Hostile toward everyone, including other Raiders (unless they are part of the same group)
+- Mercenaries -> Hostile toward everyone except other Mercenaries
+- Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
+- Passive -> Always friendly toward others until attacked
+- Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
@@ -63,11 +61,9 @@ For example -6 will tell the game to spawn between 1 and 6 AI.
 Desired behaviour of your patrol.
 
 - HALT -> The patrol won't move
-- HOLD -> Same as HALT
 - LOOP -> The patrol will follow the waypoints from start to finish, then return to start and repeat. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
-- PATROL -> Same as LOOP
-- REVERSE -> The patrol will follow the waypoints from start to finish, then from finish to start and repeat
-- HOLD OR PATROL -> The patrol will spawn with a random behaviour of either LOOP or HALT
+- ALTERNATE -> The patrol will follow the waypoints from start to finish, then from finish to start and repeat
+- HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either ALTERNATE or HALT
 
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
@@ -76,7 +72,8 @@ Maximum speed allowed for the AI when not in combat.
 - WALK
 - JOG 
 - SPRINT
-- RANDOM -> will give a result between WALK and SPRINT
+- RANDOM -> will give a result between STATIC and SPRINT
+- RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
 
 ### `UnderThreatSpeed`
 Maximum speed allowed for the AI when in combat.
@@ -85,7 +82,8 @@ Maximum speed allowed for the AI when in combat.
 - WALK
 - JOG 
 - SPRINT
-- RANDOM -> will give a result between WALK and SPRINT
+- RANDOM -> will give a result between STATIC and SPRINT
+- RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
 
 ### `RespawnTime`
 How long until this patrol can respawn?
@@ -103,15 +101,8 @@ The required maxium distance from a player to spawn. If a player is further away
 
 - If set to -2 will use the MinDistRadius setting used on the top of the config file.
 
-### `WaypointsSpreadRadius`
-This setting allows you to make each of your waypoints randomized in a radius defined by WaypointsSpreadRadius. If you want your waypoints to be accurate, keep this setting at 0.
-
-- If greater than 1, then it will pick a random location around each waypoints in a radius of WaypointsSpreadRadius meters.
-- If 0, it will always be the exact position provided for each waypoint (in short this system will be disabled)
-- If lesser than 1, then it will pick a random location around each waypoint in a radius of WaypointsSpreadRadius meters. WaypointsSpreadRadius will change for every waypoint and will take a value between 1 and the value you have set as WaypointsSpreadRadius with the sign removed.
-
-### `StartPos`
-The starting position in X Y Z format. If this is set to 0 0 0, the system will take the first waypoint as their spawn position.
+### `MinSpreadRadius/MaxSpreadRadius`
+This setting allows you to make each of your waypoints randomized in a radius defined by min/max spread. If you want your waypoints to be accurate, keep this setting at 0.
 
 ### `Waypoints`
 A list of positions the patrols will have to go to.
@@ -130,8 +121,8 @@ ___
 This is how it should look like once configured
 ```json
 {
-    "Faction": "WEST",
-    "LoadoutFile": "BDUSoldierLoadout.json",
+    "Faction": "West",
+    "LoadoutFile": "BDUSoldierLoadout",
     "NumberOfAI": 5,
     "Behaviour": "REVERSE",
     "Speed": "WALK",
@@ -139,12 +130,8 @@ This is how it should look like once configured
     "RespawnTime": -2.0,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
-    "WaypointsSpreadRadius": -100.0,
-    "StartPos": [
-        4211.22265625,
-        109.02338409423828,
-        6382.064453125
-    ],
+    "MinSpreadRadius": 1.0,
+    "MaxSpreadRadius": 100.0,
     "Waypoints": [
         [
             4211.22265625,
