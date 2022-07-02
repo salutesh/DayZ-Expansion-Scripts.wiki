@@ -1,6 +1,6 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
-The Expansion Quests Mod is a dynamic quest system to create ineractive MMO like quests for DayZ.
+The Expansion Quests Mod is a dynamic quest system to create interactive MMO like quests for DayZ.
 
 `WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
 
