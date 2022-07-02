@@ -44,16 +44,16 @@ Float. The speed of the plane. This will not change the speed of the crate falli
 Float. The radius in meters where the plane will drop the crate.
 
 ### `"InfectedSpawnRadius"`
-Float. The radius in meters where the infecteds will spawn around the crate once landed.
+Float. The radius in meters where the enemy entities will spawn around the crate once landed.
 
 ### `"InfectedSpawnInterval"`
-Float. Time in ms before another infected spawn.
+Float. Time in ms between each enemy entity spawn (used to stagger the spawn).
 
 ### `"ItemCount"`
 Float. The amount of items the dropped crate will have.
 
 ### `"Containers"`
-Array. A list of airdrop containers with their loot and types of infecteds.
+Array. A list of airdrop containers with their loot and types of enemy entities.
 
 ### `"Containers"` -> `"Container"`
 String. The classname of the container.
@@ -127,19 +127,23 @@ Example:
 ```
 
 ### `"Containers"` -> `"Infected"`
-Array. A list of infected classnames
+Array. A list of enemy entity classnames (any valid class will do, can be actual Infected, animals, and even AI if you are using the DayZ-Expansion-AI mod).
+
+To spawn AI when using the DayZ-Expansion-AI mod, specify each string like this (example):
+
+`"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false"`
 
 ### `"Containers"` -> `"ItemCount"`
 Integrer. How many items can spawn in this container
 
 ### `"Containers"` -> `"InfectedCount"`
-Integrer. How many infecteds can spawn at this container
+Integrer. How many enemy entities can spawn at this container
 
 ### `"Containers"` -> `"SpawnInfectedForPlayerCalledDrops"`
 Boolean.
 
-- 0 = Infecteds won't spawn if it's a player called airdrop
-- 1 = Infecteds will also spawn if it's a player called airdrop
+- 0 = Enemy entities won't spawn if it's a player called airdrop
+- 1 = Enemy entities will also spawn if it's a player called airdrop
 
 Please make sure the last } of the loot list doesn't have the , in }, like in the example !
 
