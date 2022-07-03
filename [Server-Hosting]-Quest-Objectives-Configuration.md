@@ -207,6 +207,7 @@ Boolean.
 If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
 * `"AllowedWeapons"`
 Array[String]
+If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
 ***
 ## AI Patrol Objective Configuration Parameters:
 
