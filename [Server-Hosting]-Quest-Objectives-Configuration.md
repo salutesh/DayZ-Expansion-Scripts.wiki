@@ -30,6 +30,18 @@ AICAMP = 8
 AIVIP = 9
 ACTION = 10
 ```
+There is different objective types that all do something different when added to a quest and every objective has a different configuration depending on the objective type:
+```
+TARGET = Quest player/s will need to kill certain amount of mobs/players. (Optional: With a special weapon).
+TRAVEL = Quest player/s will need to go to location XY.
+COLLECT = Quest player/s will need to collect/find a certain amount of an item. 
+DELIVERY = Quest player will need to deliver a given item to a certain position and NPC.
+TREASUREHUNT = Quest player/s will need to find a certain location that contains a stashed treasure.
+AIPATROL = Quest player/s will need to clear a AI patrol. (Optional: With a special weapon).
+AICAMP = Quest player/s will need to clear a AI Camp. (Optional: With a special weapon).
+AIVIP = Quest player/s will need to protect and escort a AI to a certain location.
+ACTION = Quest player/s will need to execute a certain Action.
+```
 
 ### `"ObjectiveText"`
 String.
