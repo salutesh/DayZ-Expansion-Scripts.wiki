@@ -22,6 +22,8 @@
 - [DayZ-Expansion-Spawn-Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=2804241648)
 - [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799)
 - [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
+- [DayZ-Expansion-Hardline](https://steamcommunity.com/sharedfiles/filedetails/?id=2828487396)
+- [DayZ-Expansion-Quests](https://steamcommunity.com/sharedfiles/filedetails/?id=2828486817)
 
 **Install the mods** where your server is installed (as shown in the first picture).
 
