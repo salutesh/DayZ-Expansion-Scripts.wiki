@@ -88,6 +88,8 @@ class MyClass
 
 ## Bugs
 
+Brackets needed for conditions involving binary operations or EnforceScript will do nonsense
+
 Segfault on numerous language constructs that would be perfectly fine in any other programming language.
 
 Example:
@@ -117,8 +119,6 @@ Empty #ifdef/#ifndef blocks. This is also true if the only contents are comments
 // segfault
 #endif
 ```
-
-Brackets needed for conditions involving binary operations or EnforceScript will do nonsense
 
 ```c
 int a = 1;
