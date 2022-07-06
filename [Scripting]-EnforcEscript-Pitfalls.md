@@ -1,13 +1,13 @@
 This page is a work in progress and by no means complete.
 
-# Naming conventions (that we unfortunately have to live with)
+## Naming conventions (that we unfortunately have to live with)
 
 `Class` is not a class, but an instance (why isn't it named `Instance` then?)
 
 `typename` is a class
 
 
-# Naming consistency (or lack thereof)
+## Naming consistency (or lack thereof)
 
 `<instance>.Type()` returns a `typename` (class)
 
@@ -16,21 +16,21 @@ This page is a work in progress and by no means complete.
 `<instance>.Type().ToString()` is the same as `<instance>.ClassName()`, so use the latter
 
 
-# Annoyances
+## Annoyances
 
-## Logs
+### Logs
 
 Exception logs are called crash logs despite the game not crashing from exceptions.
 
 
-## Functions working differently during game load
+### Functions working differently during game load
 
 `GetGame().IsClient()` returns false on client during load, use `!GetGame().IsDedicatedServer()` instead.
 
 `GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
 
 
-## ref, Managed and delete
+### ref, Managed and delete
 
 Everything (except Managed) is a weak reference in Enforce by default. The garbage collector is very aggressive (e.g. instances in function scope are destroyed immediately when scope ends).
 
@@ -42,7 +42,7 @@ Actual:
 There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action).
 
 
-## Quirks
+### Quirks
 
 `foreach` cannot be used directly on iterables returned by getters, you have to assign to a variable and iterate over that.
 
@@ -83,7 +83,7 @@ class MyClass
 }
 ```
 
-# Bugs
+## Bugs
 
 Segfault on numerous language constructs that would be perfectly fine in any other programming language.
 
