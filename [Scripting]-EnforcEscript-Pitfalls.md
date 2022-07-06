@@ -21,9 +21,9 @@ This page is a work in progress and by no means complete.
 
 Everything (except Managed) is a weak reference in Enforce by default. The garbage collector is very aggressive (e.g. instances in function scope are destroyed immediately when scope ends).
 
-Documentation on `ref` keyword, `Managed` class and `delete` keyword is misleading or plain wrong in parts (https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax)
+Documentation on `ref` keyword, `Managed` class and `delete` keyword is misleading or plain wrong in parts (https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax, the section on automatic reference counting, the part on `ref` keyword is correct though)
 
-Actual:
+TLDR:
 
 `ref` is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
 There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action). Using `delete` on an object that is still used can segfault.
