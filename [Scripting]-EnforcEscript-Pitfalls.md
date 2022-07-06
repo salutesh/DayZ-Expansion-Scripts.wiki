@@ -57,11 +57,27 @@ class MyClass
 
 # Bugs
 
-# Game quirks
+Segfault on numerous language constructs that would be perfectly fine in any other programming language.
 
-`GetGame().IsClient()` returns false on client during load, use `!GetGame().IsDedicatedServer()` instead.
+Example:
 
-`GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
+```c
+class MyClass
+{
+    bool m_IsInside[3];
+
+    void Test(int index, vector a, vector b, float distSq)
+    {
+        m_IsInside[index] = vector.DistanceSq(a, b) <= distSq;  //! Segfault
+    }
+
+    void Test(int index, vector a, vector b, float distSq)
+    {
+        bool isInside = vector.DistanceSq(a, b) <= distSq;
+        m_IsInside[index] = isInside;  //! fine
+    }
+}
+```
 
 Empty #ifdef/#ifndef blocks can hard crash the game (segfault). This is also true if the only contents are comments.
 
@@ -70,3 +86,9 @@ Empty #ifdef/#ifndef blocks can hard crash the game (segfault). This is also tru
 // Game will crash
 #endif
 ```
+
+# Game quirks
+
+`GetGame().IsClient()` returns false on client during load, use `!GetGame().IsDedicatedServer()` instead.
+
+`GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
