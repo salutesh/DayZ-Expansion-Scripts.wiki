@@ -1,4 +1,6 @@
-This page is a work in progress and by no means complete.
+This page was born out of my frustrations with EnforceScript and has nothing to do with the Expansion Mod.
+
+It is a work in progress and by no means complete.
 
 ## Naming conventions (that we unfortunately have to live with)
 
