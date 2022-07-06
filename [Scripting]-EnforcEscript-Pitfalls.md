@@ -17,6 +17,19 @@ This page is a work in progress and by no means complete.
 
 
 
+## ref, Managed and delete
+
+Everything (except Managed) is a weak reference in Enforce by default. The garbage collector is very aggressive (e.g. instances in function scope are destroyed immediately when scope ends).
+
+Documentation on `ref` keyword, `Managed` class and `delete` keyword is misleading or plain wrong in parts (https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax)
+
+Actual:
+
+`ref` is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
+There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action).
+
+
+
 ## Annoyances
 
 ### Logs
@@ -30,18 +43,6 @@ Exception logs are called crash logs despite the game not crashing from exceptio
 
 `GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
 
-
-
-### ref, Managed and delete
-
-Everything (except Managed) is a weak reference in Enforce by default. The garbage collector is very aggressive (e.g. instances in function scope are destroyed immediately when scope ends).
-
-Documentation on `ref` keyword, `Managed` class and `delete` keyword is misleading or plain wrong in parts (https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax)
-
-Actual:
-
-`ref` is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
-There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action).
 
 
 ### Quirks
