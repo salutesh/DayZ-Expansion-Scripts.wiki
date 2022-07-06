@@ -6,6 +6,7 @@ This page is a work in progress and by no means complete.
 
 `typename` is a class
 
+
 # Naming consistency (or lack thereof)
 
 `<instance>.Type()` returns a `typename` (class)
@@ -14,9 +15,36 @@ This page is a work in progress and by no means complete.
 
 `<instance>.Type().ToString()` is the same as `<instance>.ClassName()`, so use the latter
 
+
 # Annoyances
 
-foreach cannot be used directly on iterables returned by getters, you have to assign to a variable first.
+## Logs
+
+Exception logs are called crash logs despite the game not crashing from exceptions.
+
+
+## Functions working differently during game load
+
+`GetGame().IsClient()` returns false on client during load, use `!GetGame().IsDedicatedServer()` instead.
+
+`GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
+
+
+## ref, Managed and delete
+
+Everything (except Managed) is a weak reference in Enforce by default. The garbage collector is very aggressive (e.g. instances in function scope are destroyed immediately when scope ends).
+
+Documentation on `ref` keyword, `Managed` class and `delete` keyword is misleading or plain wrong in parts (https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax)
+
+Actual:
+
+`ref` is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed.
+There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action).
+
+
+## Quirks
+
+`foreach` cannot be used directly on iterables returned by getters, you have to assign to a variable and iterate over that.
 
 ```c
 class MyClass
@@ -32,7 +60,7 @@ class MyClass
     {
         foreach (string t: GetTest())
         {
-            //! will throw NULL pointer exception on 2nd item
+            // will throw NULL pointer exception on 2nd item
         }
     }
 
@@ -40,7 +68,7 @@ class MyClass
     {
         foreach (string t: m_Test)
         {
-            //! fine
+            // fine
         }
     }
 
@@ -49,7 +77,7 @@ class MyClass
         TStringArray test = GetTest();
         foreach (string t: test)
         {
-            //! fine
+            // fine
         }
     }
 }
@@ -68,27 +96,21 @@ class MyClass
 
     void Test(int index, vector a, vector b, float distSq)
     {
-        m_IsInside[index] = vector.DistanceSq(a, b) <= distSq;  //! Segfault
+        m_IsInside[index] = vector.DistanceSq(a, b) <= distSq;  // segfault
     }
 
     void Test(int index, vector a, vector b, float distSq)
     {
         bool isInside = vector.DistanceSq(a, b) <= distSq;
-        m_IsInside[index] = isInside;  //! fine
+        m_IsInside[index] = isInside;  // fine
     }
 }
 ```
 
-Empty #ifdef/#ifndef blocks can hard crash the game (segfault). This is also true if the only contents are comments.
+Empty #ifdef/#ifndef blocks. This is also true if the only contents are comments.
 
 ```c
 #ifdef FOO
-// Game will crash
+// segfault
 #endif
 ```
-
-# Game quirks
-
-`GetGame().IsClient()` returns false on client during load, use `!GetGame().IsDedicatedServer()` instead.
-
-`GetGame().IsServer()` returns true on client during load, use `GetGame().IsDedicatedServer()` instead (unless you want to support offline/singleplayer mode as well).
