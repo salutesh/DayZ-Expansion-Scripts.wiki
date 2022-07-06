@@ -117,3 +117,12 @@ Empty #ifdef/#ifndef blocks. This is also true if the only contents are comments
 // segfault
 #endif
 ```
+
+Brackets needed for conditions involving binary operations or EnforceScript will do nonsense
+
+```c
+int a = 1;
+int b = 2;
+a & b == b;  // EnforceScript will see this as a & (b == b) which is unexpected and gives the wrong result
+(a & b) == b;  // fine
+```
