@@ -7,7 +7,7 @@ This page is a work in progress and by no means complete.
 `typename` is a class
 
 
-## Naming consistency (or lack thereof)
+### Naming consistency (or lack thereof)
 
 `<instance>.Type()` returns a `typename` (class)
 
