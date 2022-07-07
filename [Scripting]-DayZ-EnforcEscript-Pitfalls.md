@@ -4,9 +4,9 @@ It is a work in progress and by no means complete.
 
 ## Naming conventions (that we unfortunately have to live with)
 
-`Class` is not a class, but an instance
+`Class c` is not a class, but an instance
 
-`typename` is a class
+`typename t` is a class
 
 
 ### Naming consistency (or lack thereof)
