@@ -41,7 +41,7 @@ Exception logs are named crash_<date>_<time>.log, despite despite not having any
 
 ### Useless compile error messages
 
-Compile error messages involving a class that was never defined (e.g. because a required addon is not loaded) always include the filename and last line number (EOF) of the last _successfully_ parsed `.c` file, which is not helpful at all.
+Compile error messages involving a class that was never defined (e.g. because a required addon is not loaded) always only include the filename and last line number (EOF) of the last _successfully_ parsed `.c` file, which is not helpful at all.
 
 ### Functions working differently during game load
 
