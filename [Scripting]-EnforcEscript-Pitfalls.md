@@ -36,7 +36,7 @@ There is no need to use the `delete` keyword, ever. All instances, Managed or no
 
 ### Logs
 
-Exception logs are named crash_<date>_<time>.log, despite despite not having anything to do with actual crashes (like segfaults, see further below).
+Exception logs are named `crash_<date>_<time>.log`, despite despite not having anything to do with actual crashes (segfaults, see further below).
 
 
 ### Useless compile error messages
