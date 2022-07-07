@@ -1,4 +1,4 @@
-This page was born out of my frustrations with EnforceScript and has nothing to do with the Expansion Mod.
+This page was born out of my frustrations with DayZ EnforceScript and has nothing to do with the Expansion Mod.
 
 It is a work in progress and by no means complete.
 
