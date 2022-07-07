@@ -34,7 +34,7 @@ Correct use of `ref`:
 ```c
 class MyClass
 {
-    ref map<string, ref TStringArray> m_Example;
+    ref map<string, ref TStringArray> m_Example = new map<string, ref TStringArray>;
 
     map<string, ref TStringArray> Get()
     {
@@ -48,7 +48,7 @@ class MyClass
 {
     ref TIntArray Example(ref TIntArray oh_god)  //! Bad refs in method declaration
     {
-        ref TIntArray myArray();  //! Bad ref in variable declaration
+        ref TIntArray myArray = new ref TIntArray();  //! Bad ref in variable declaration and instantiation
         return myArray;
     }
 }
