@@ -30,6 +30,29 @@ TLDR:
 `ref` is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
 There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action). Using `delete` on an object that is still used can segfault.
 
+Correct use of `ref`:
+```c
+class MyClass
+{
+    ref map<string, ref TStringArray> m_Example;
+
+    map<string, ref TStringArray> Get()
+    {
+        return m_Example;
+    }
+}
+```
+Wrong use of `ref`:
+```c
+class MyClass
+{
+    ref TIntArray Example(ref TIntArray oh_god)  //! Bad refs in method declaration
+    {
+        ref TIntArray myArray();  //! Bad ref in variable declaration
+        return myArray;
+    }
+}
+```
 
 
 ## Annoyances
