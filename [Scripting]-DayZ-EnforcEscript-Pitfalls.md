@@ -149,7 +149,7 @@ Empty #ifdef/#ifndef blocks. This is also true if the only contents are comments
 
 ## Things to be aware of if you're coming from other languages that are not C-like
 
-Bracketing is needed for conditions involving binary operations, as it follows C/C++ operator precedence (logical before bitwise). This can get you if you're used to Python (like me) where bitwise come before logical operators.
+Bracketing is needed for conditions involving binary operations, as it follows C/C++ operator precedence (comparison before bitwise). This can get you if you're used to Python (like me) where bitwise come before comparison operators.
 ```c
 int a = 1;
 int b = 2;
