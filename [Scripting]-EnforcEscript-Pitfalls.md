@@ -95,7 +95,7 @@ class MyClass
 
 ## Bugs
 
-Brackets needed for conditions involving binary operations or EnforceScript will do nonsense
+Bracketing is needed for conditions involving binary operations, or EnforceScript will do nonsense.
 ```c
 int a = 1;
 int b = 2;
