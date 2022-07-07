@@ -36,8 +36,12 @@ There is no need to use the `delete` keyword, ever. All instances, Managed or no
 
 ### Logs
 
-Exception logs are called crash logs despite the game not crashing from exceptions.
+Exception logs are named crash_<date>_<time>.log, despite despite not having anything to do with actual crashes (like segfaults, see further below).
 
+
+### Useless compile error messages
+
+Compile error messages involving a class that was never defined (e.g. because a required addon is not loaded) always include the filename and last line number (EOF) of the last _successfully_ parsed `.c` file, which is not helpful at all.
 
 ### Functions working differently during game load
 
