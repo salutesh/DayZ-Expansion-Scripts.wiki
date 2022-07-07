@@ -4,7 +4,7 @@ It is a work in progress and by no means complete.
 
 ## Naming conventions (that we unfortunately have to live with)
 
-`Class` is not a class, but an instance (why isn't it named `Instance` then?)
+`Class` is not a class, but an instance
 
 `typename` is a class
 
