@@ -52,7 +52,7 @@ Bool. Only work if "EnableGravecross" is enabled.
 - 1 = This will delete the body of the dead player. Why use this ? To only have the Gravecross and not have a naked deadbody next to it.
 
 ### `"GravecrossTimeThreshold"`
-Integrer. Only work if "EnableGravecross" is enabled. How long a player needs to live to get the normal cross instead of the lowlifetime one. (in seconds)
+Integer. Only works if "EnableGravecross" is enabled. How long a player needs to be playing (in seconds) in one session to get the normal cross (Expansion_Gravecross) instead of the low lifetime one (Expansion_Gravecross_LowLifetime).
 
 ### `"UseCustomMappingModule"` - Doesn't work with NatureOverhaul Mod
 Bool. **WARNING** custom mapping have a big impact on server and player performance.
@@ -82,7 +82,7 @@ Bool. Only work for ChernarusPlus !
 - 1 = Custom Ivies in specific locations will be added to the map.
 
 ### `"EnableLamps"`
-Integrer.
+Integer.
 
 - 0 = Disabled - The streets lights are off;
 - 1 = Generators - Currently unused. Would require you to fix a generator to make street lights work. - **CURRENTLY DOESNT WORK**
