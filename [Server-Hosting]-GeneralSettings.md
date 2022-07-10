@@ -7,14 +7,6 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"PlayerLocationNotifier"`
-Bool.
-
-- 0 = The player will not get any notifications telling him where he is and what time is it.
-- 1 = The player will get a dayz mod styled notification with the town name and time and date.
-
-![Player Location Notifier](https://i.imgur.com/oRrvBRE.png)
-
 ### `"EnableGlobalChat"`
 Bool.
 
