@@ -8,7 +8,7 @@ Bool.
 - 0 = The global chat (blue chat) will be disabled.
 - 1 = It will enable the global chat. The global chat allow players to talk to anyone from anywhere on the map.
 
-### `"EnablePartyChat"`
+### `"EnablePartyChat"` (requires DayZ-Expansion-Groups or Bundle)
 Bool.
 
 - 0 = The party chat (green chat) will be disabled.
