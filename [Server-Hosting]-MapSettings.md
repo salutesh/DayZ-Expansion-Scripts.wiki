@@ -142,6 +142,19 @@ Enter the RGBA values and then click on the button "ARGB → int" to generate th
 
 You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
 
+### `"CreateDeathMarker"`
+Bool.
+
+Whether or not to create a map marker at the position of your death when you die.
+
+### `"PlayerLocationNotifier"`
+Bool.
+
+- 0 = The player will not get any notifications telling him where he is and what time is it.
+- 1 = The player will get a dayz mod styled notification with the town name and time and date.
+
+![Player Location Notifier](https://i.imgur.com/oRrvBRE.png)
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MapSettings.json
