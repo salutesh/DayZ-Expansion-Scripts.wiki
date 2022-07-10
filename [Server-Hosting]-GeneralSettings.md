@@ -5,26 +5,6 @@ Last updated the 3rd of February 2022 - [Return to the summary](https://github.c
 ### `"m_Version"`
 Integer.
 
-Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
-
-### `"EnableGlobalChat"`
-Bool.
-
-- 0 = The global chat (blue chat) will be disabled.
-- 1 = It will enable the global chat. The global chat allow players to talk to anyone from anywhere on the map.
-
-### `"EnablePartyChat"`
-Bool.
-
-- 0 = The party chat (green chat) will be disabled.
-- 1 = It will enable the party chat. The party chat allow players to talk to anyone in their group from anyone on the map.
-
-### `"EnableTransportChat"`
-Bool.
-
-- 0 = The transport chat (yellow chat) will be disabled.
-- 1 = It will enable the transport chat. The transport chat allow players to talk to anyone inside the same vehicle than you.
-
 ### `"DisableShootToUnlock"`
 Bool.
 
