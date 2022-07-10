@@ -126,7 +126,7 @@ if (!list[1])  //! doesn't compile
 if (list[1] == 0)  //! ok
 ```
 
-```
+```c
 //! even though this function is guaranteed to always return a value due to default case,
 //! Enforce complains that it needs to return a value. Fix is to not have default case and move
 //! last return statement out of switch
