@@ -110,8 +110,8 @@ Bool.
 ### `"DisableMagicCrosshair"`
 Bool. 
 
-- 0 = Will use the current DayZ vanilla aiming system.
-- 1 = enable DayZ Alpha style for the cursor. This setting is needed for the laser sight attachement to be accurate.
+- 0 = Will use the current DayZ vanilla aiming system (bullet goes to crosshair when hipfiring).
+- 1 = enable DayZ Alpha style aiming (bullet goes straight out of the barrel when hipfiring). This setting is needed for the laser sight attachment to be accurate.
 
 ### `"EnableAutoRun"`
 Bool.
