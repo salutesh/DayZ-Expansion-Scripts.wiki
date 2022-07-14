@@ -1,10 +1,10 @@
-# Disclaimer
+# NOTE
 
-It is not anymore required to follow this steps unless if you want to use the **old** init_eAI.c
+init_eAI.c is DEPRECATED and no longer supported!
 
 All the patrol settings can be found in your `mpmissions/dayzoffline.mapname/expansion/settings/aipatrolsettings.json`
 
-for more informations please check our server settings page.
+For more information please check [[Server Hosting] AIPatrolSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols).
 
 # 1) Downloading the required mods 
 
