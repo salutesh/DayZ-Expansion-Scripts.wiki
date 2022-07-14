@@ -1,6 +1,6 @@
 # NOTE
 
-init_eAI.c is DEPRECATED and no longer supported!
+**init_eAI.c is DEPRECATED and no longer supported!**
 
 All the patrol settings can be found in your `mpmissions/dayzoffline.mapname/expansion/settings/aipatrolsettings.json`
 
