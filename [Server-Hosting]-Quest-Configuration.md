@@ -123,6 +123,7 @@ String.
 
 Can be used to spawn a set of objects in when a quest player starts the certain quest.
 Add the file name of the .map file that will get loaded without the `.map` extention.
+
 The .map file need to be located in the mission directory at: `MISSION.MAPNAME/expansion/quests/objects`.
 
 ### `"Objectives"`
