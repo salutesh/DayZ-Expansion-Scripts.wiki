@@ -4,7 +4,7 @@ Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find t
 
 # 2) Adding a new Patrol
 
-Each patros will have the follow config:
+Each patrol will have the follow config:
 ```
 {
     "Faction": "West",
@@ -41,7 +41,7 @@ Each patros will have the follow config:
 ```
 
 ### `Faction`
-This setting allows you to specify what faction this patrol will be in. You can currently choose between these four factions:
+This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
 
 - West -> Friendly toward Civilian and West
 - East -> Friendly toward Civilian and East
@@ -121,7 +121,7 @@ How long until this patrol can respawn?
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
 ### `WaypointInterpolation`
-If any interpolation should be used on the given waypoints to smooth out the path. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
+If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
 
 ### `Waypoints`
 A list of positions the patrols will have to go to.
