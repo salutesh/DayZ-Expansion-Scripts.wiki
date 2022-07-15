@@ -4,7 +4,7 @@ Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find t
 
 # 2) Adding a new Patrol
 
-Each patrols will have the follow config:
+Each patros will have the follow config:
 ```
 {
     "Faction": "West",
@@ -51,8 +51,8 @@ This setting allows you to specify what faction this patrol will be in. You can 
 - Passive -> Always friendly toward others until attacked
 - Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
 
-### Formation
-Formation of the group. Valid values `Column`, `File`, `Vee` and `Wall`.
+### `Formation`
+Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
