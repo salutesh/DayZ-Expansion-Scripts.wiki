@@ -8,16 +8,23 @@ Each patrols will have the follow config:
 ```
 {
     "Faction": "West",
+    "Formation": "RANDOM",
     "LoadoutFile": "MyLoadout",
     "NumberOfAI": 5,
     "Behaviour": "ALTERNATE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
+    "CanBeLooted": 1,
+    "UnlimitedReload": 1,
+    "Chance": 1.0,
     "RespawnTime": -2.0,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
     "MinSpreadRadius": 1.0,
     "MinSpreadRadius": 100.0,
+    "Chance": 1.0,
+    "WaypointInterpolation": "",
+    "RespawnTime": -2.0,
     "Waypoints": [
         [
             X,
@@ -29,10 +36,7 @@ Each patrols will have the follow config:
             Y,
             Z
         ] <=== without a comma if it's the last waypoint
-    ],
-    "CanBeLooted": 1,
-    "UnlimitedReload": 1,
-    "Chance": 1.0
+    ]
 } <=== without a comma if it's the last waypoint
 ```
 
@@ -46,6 +50,9 @@ This setting allows you to specify what faction this patrol will be in. You can 
 - Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
 - Passive -> Always friendly toward others until attacked
 - Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
+
+### Formation
+Formation of the group. Valid values `Column`, `File`, `Vee` and `Wall`.
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
@@ -85,11 +92,11 @@ Maximum speed allowed for the AI when in combat.
 - RANDOM -> will give a result between STATIC and SPRINT
 - RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
 
-### `RespawnTime`
-How long until this patrol can respawn?
+### `CanBeLooted`
+If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken as it will drop to the ground)
 
-- If set to -1 they won't respawn
-- If set to -2 will use the RespawnTime setting used on the top of the config file.
+### `UnlimitedReload`
+If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
@@ -104,17 +111,20 @@ The required maxium distance from a player to spawn. If a player is further away
 ### `MinSpreadRadius/MaxSpreadRadius`
 This setting allows you to make each of your waypoints randomized in a radius defined by min/max spread. If you want your waypoints to be accurate, keep this setting at 0.
 
-### `Waypoints`
-A list of positions the patrols will have to go to.
-
-### `CanBeLooted`
-If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken as it will drop to the ground)
-
-### `UnlimitedReload`
-If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
-
 ### `Chance`
 Spawn chance for this patrol as a value between 0.0 (0%) and 1.0 (100%).
+
+### `RespawnTime`
+How long until this patrol can respawn?
+
+- If set to -1 they won't respawn
+- If set to -2 will use the RespawnTime setting used on the top of the config file.
+
+### `WaypointInterpolation`
+If any interpolation should be used on the given waypoints to smooth out the path. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
+
+### `Waypoints`
+A list of positions the patrols will have to go to.
 
 ___
 
@@ -124,14 +134,18 @@ This is how it should look like once configured
     "Faction": "West",
     "LoadoutFile": "BDUSoldierLoadout",
     "NumberOfAI": 5,
-    "Behaviour": "REVERSE",
+    "Behaviour": "ALTERNATE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
-    "RespawnTime": -2.0,
+    "CanBeLooted": 1,
+    "UnlimitedReload": 1,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
     "MinSpreadRadius": 1.0,
     "MaxSpreadRadius": 100.0,
+    "Chance": 1.0,
+    "WaypointInterpolation": "CatmullRom",
+    "RespawnTime": -2.0,
     "Waypoints": [
         [
             4211.22265625,
@@ -188,9 +202,6 @@ This is how it should look like once configured
             107.37117767333985,
             4647.12890625
         ]
-    ],
-    "CanBeLooted": 1,
-    "UnlimitedReload": 1,
-    "Chance": 1.0
+    ]
 }
 ```
