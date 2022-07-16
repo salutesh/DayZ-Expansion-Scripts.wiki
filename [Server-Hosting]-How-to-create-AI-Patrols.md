@@ -50,6 +50,7 @@ This setting allows you to specify what faction this patrol will be in. You can 
 - Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
 - Passive -> Always friendly toward others until attacked
 - Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
+- Shamans -> Friendly towards other shamans, won't attack or be attacked by Zs and animals
 
 ### `Formation`
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
