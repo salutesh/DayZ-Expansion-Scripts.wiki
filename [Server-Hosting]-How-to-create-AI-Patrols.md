@@ -126,7 +126,7 @@ If any interpolation should be used on the given waypoints to smooth out the pat
 
 To illustrate the difference using four waypoints arranged in a rectangular fashion, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
 
-![introduction](https://i.imgur.com/9M28Rxg.png)
+![Curve interpolation](https://i.imgur.com/dI8thJg.png)
 
 ### `Waypoints`
 A list of positions the patrols will have to go to.
