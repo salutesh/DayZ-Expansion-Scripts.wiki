@@ -75,7 +75,7 @@ ExpansionAirdropContainer_Basebuilding
 ```
 
 ### `"Containers"` -> `"Usage"`
-Integrer.
+Integer.
 
 0 = missions & player called (can be spawned in RANDOM airdrops and by players)
 1 = only missions (can only be spawned in RANDOM airdrops)
@@ -134,10 +134,10 @@ To spawn AI when using the DayZ-Expansion-AI mod, specify each string like this 
 `"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false"`
 
 ### `"Containers"` -> `"ItemCount"`
-Integrer. How many items can spawn in this container
+Integer. How many items can spawn in this container
 
 ### `"Containers"` -> `"InfectedCount"`
-Integrer. How many enemy entities can spawn at this container
+Integer. How many enemy entities can spawn at this container
 
 ### `"Containers"` -> `"SpawnInfectedForPlayerCalledDrops"`
 Boolean.
