@@ -16,12 +16,12 @@ Bool.
 If you want this feature to be enabled anywhere. Make sure `"ShowPlayerTagsInSafeZones"` and `"ShowPlayerTagsInTerritories"` are disabled (0)
 
 ### `"PlayerTagViewRange"`
-Integrer.
+Integer.
 
 The maximum distance (in meters) to see the nametags when looking at a player.
 
 ### `"PlayerTagsIcon"`
-Integrer.
+Integer.
 
 The path of a edds icon so you can use your own icon or another expansion icon.
 
@@ -32,7 +32,7 @@ Bool.
 - 1 = Should you only allow players to see the nametags of others while inside a safezone.
 
 ### `"ShowPlayerTagsInTerritories"`
-Integrer.
+Integer.
 
 - 0 = Disabled.
 - 1 = Should you only allow players to see the nametags of others while inside a territory.
