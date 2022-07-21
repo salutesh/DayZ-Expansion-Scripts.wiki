@@ -222,6 +222,10 @@ But if we want to go more complex with attachments on the items and variants (so
 ### "Infected"
 A list of AI that will spawn around the airdrop once landed. Zombies or Animals for example.
 
+To spawn AI bots when using the DayZ-Expansion-AI mod, specify each string like this (example):
+
+`"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false"`
+
 ### "ItemCount"
 The amount of items the airdrop will have in it
 
