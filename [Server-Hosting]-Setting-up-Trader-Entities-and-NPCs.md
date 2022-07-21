@@ -35,7 +35,7 @@ Example:
 ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue
 ```
 
-You can use special keywords instead or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
+You can use special keywords instead of or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
 
 ```
 ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout
@@ -150,7 +150,7 @@ Inside this file add your new trader you prepared with step 1 of this guide.
 
 You can add as many traders as you like in this file. One trader = one line
 
-# 3) Adding/chagning the trader icon
+# 3) Adding/changing the trader icon
 
 `TraderIcon": "My Icon Name",`
 
