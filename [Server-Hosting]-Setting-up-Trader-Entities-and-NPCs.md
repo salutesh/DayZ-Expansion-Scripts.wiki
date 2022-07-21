@@ -122,15 +122,11 @@ ExpansionTraderAIEva
 ExpansionTraderAINaomi
 ```
 
-## 1.B) How to get the Trader Type ?
+## 1.B) How to get the trader type ?
 
-Go to `DayZServer\ServerProfile (or config or SC)\ExpansionMod\Traders` and open the desired json file.
+Go to `DayZServer\ServerProfile (or config or SC)\ExpansionMod\Traders`. The name of the respective JSON file without extension is the trader type.
 
-At the line 3 you should see the following line:
-
-```"TraderName": "Weapons",```
-
-**Weapons** is your TraderType in this example.
+Eg for Weapons.json, **Weapons** is your trader type in this example.
 
 # 2) Adding a Trader
 
