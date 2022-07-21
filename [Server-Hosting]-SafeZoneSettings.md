@@ -18,9 +18,6 @@ Bool.
 ### `"FrameRateCheckSafeZoneInMs"`
 Integer. How often safezone checks for players, zombies and vehicles run. Should be left at default 0 (= check each tick) for best responsiveness. Granularity is 25ms.
 
-### `"ActorsPerTick"`
-Integer. How many safezone actors (players, zombies and vehicles combined) are checked each interval (`FrameRateCheckSafeZoneInMs`).
-
 ### `"CircleZones"`
 Array. A list of Circles Zones acting as safezones.
 
@@ -79,6 +76,9 @@ Array. A list of Polygones Zones acting as safezones.
 ### `"PolygonZones"` -> `"Positions"`
 Array of Vectors. A list of positions of the Zone in a 3D space (X,Y,Z)
 
+### `"ActorsPerTick"`
+Integer. How many safezone actors (players, zombies and vehicles combined) are checked each interval (`FrameRateCheckSafeZoneInMs`).
+
 ### `"DisableVehicleDamageInSafeZone"`
 Bool.
 
@@ -105,9 +105,6 @@ Array. A list of classnames which cannot be impacted by the safezone cleanup sys
     "ClassName"
 ],
 ```
-
-### `"ActorsPerTick"`
-Integer. Liquidrock please explain me what this setting is for so I can update the wiki, you forgot to document your changes in the code
 
 # Raw file
 
