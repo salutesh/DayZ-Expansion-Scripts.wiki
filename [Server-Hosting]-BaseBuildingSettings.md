@@ -178,7 +178,7 @@ Bool.
 - 1 = If enabled the configured non building zones are marking the areas where players cant build.
 
 ### `"CodelockAttachMode"`
-Integrer.
+Integer.
 
 - 0 = Expansion BaseBuilding only
 - 1 = Expansion BaseBuilding + Fence
@@ -186,14 +186,14 @@ Integrer.
 - 3 = Expansion BaseBuilding + Tents
 
 ### `"DismantleFlagMode"`
-Integrer.
+Integer.
 
 - -1 = Only members of the territory can dismantle with their bare hands
 - 0 = Anyone can dismantle with their bare hands
 - 1 = Anyone can dismantle but only with specific tools
 
 ### `"FlagMenuMode"`
-Integrer.
+Integer.
 
 - 0 = The player will not be able to create a territory.
 - 1 = The player will be able to create a territory to protect his base.
