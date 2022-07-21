@@ -36,6 +36,18 @@ Expansion.WORLDNAME\expansion\objects and paste in the exported lines.
 **The file can be named to what ever you want as the system will load every correct .map file that is in that folder!**
 
 # Troubleshooting
-If you are using a old expansion mission, please remove the following lines from your init.c file
+If you are using an old expansion mission, please **remove** the following lines from your init.c file (inside the `void main()` function):
 
-![switch case to remove](https://i.imgur.com/rq5iGHj.png)
+```c
+	bool loadTraderObjects = false;
+	bool loadTraderNPCs = false;
+
+	string MissionWorldName = "empty";
+	GetGame().GetWorldName(MissionWorldName);
+
+	if (MissionWorldName != "empty")
+	{
+		//! Spawn mission objects and traders
+		FindMissionFiles(MissionWorldName, loadTraderObjects, loadTraderNPCs);
+	}
+```
