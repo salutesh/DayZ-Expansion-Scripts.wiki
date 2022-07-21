@@ -166,7 +166,7 @@ String. The URL used for this link
 String. The icon to display. A list will be provided later
 
 ### `"Links"` -> `"IconColor"`
-Integrer. The color of the icon
+Integer. The color of the icon
 
 Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want to apply on your Icon!
 
