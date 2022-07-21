@@ -29,6 +29,14 @@ Example:
 
 ```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
 
+You can use special keywords to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
+
+```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|name:Mark,loadout:MyTraderLoadout```
+
+For AI traders, you can also assign a different faction:
+
+```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|name:Mark,loadout:MyTraderLoadout,faction:Guards```
+
 ## 1.A) What are the Trader classnames ?
 
 All this classnames can be used as a Trader you can interact with. You can pick as many times the same classname for different traders
