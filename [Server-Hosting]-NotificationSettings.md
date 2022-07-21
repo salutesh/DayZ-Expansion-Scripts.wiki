@@ -20,7 +20,7 @@ Bool.
 - 1 = The "Player Joined the server" notification will be enabled
 
 ### `"JoinMessageType"`
-Integrer.
+Integer.
 
 - 0 = The notification will be displayed in the chat
 - 1 = The notification will be displayed as a notification on the top left corner of your screen
@@ -32,7 +32,7 @@ Bool.
 - 1 = The "Player left the server" notification will be enabled
 
 ### `"LeftMessageType"`
-Integrer.
+Integer.
 
 - 0 = The notification will be displayed in the chat
 - 1 = The notification will be displayed as a notification on the top left corner of your screen
