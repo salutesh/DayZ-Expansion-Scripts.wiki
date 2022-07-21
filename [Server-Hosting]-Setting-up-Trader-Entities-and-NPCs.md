@@ -115,7 +115,7 @@ List of default static trader NPCs:
     ExpansionTraderEva
     ExpansionTraderNaomi
 
-List of default Enfusion AI trader NPCs:
+List of default AI trader NPCs:
 
     ExpansionTraderAIMirek
     ExpansionTraderAIDenis
