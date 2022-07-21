@@ -9,6 +9,3 @@ In your vehiclename.c add the following :
 	}
 	#endif
 ```
-Here is an example from our UAZ car !
-
-![CanObjectAttach example](https://i.imgur.com/JoSRgNm.png)
