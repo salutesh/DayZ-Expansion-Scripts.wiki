@@ -35,14 +35,6 @@ For this you need to create a new [.MAP](https://en.wikipedia.org/wiki/MAP_(file
 Expansion.WORLDNAME\expansion\objects and paste in the exported lines. 
 **The file can be named to what ever you want as the system will load every correct .map file that is in that folder!**
 
-# Mission Setup:
-By default the objects spawn system within the mission is disabled. 
-To make sure that the mission spawns all objects you need to make sure you allow that by setting a boolean to true within the **Expansion.WORLDNAME\init.c** (also work for ExpansionCOM missions) for  file called:
-
-`bool loadTraderObjects = true;`
-
-If this line is set to false for you set it to true so the mission loads all the .map files.
-
 # Troubleshooting
 If you are using a old expansion mission, please remove the following lines from your init.c file
 
