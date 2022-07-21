@@ -57,13 +57,13 @@ Array. List of tools allowed for raiding safes
 ```
 
 ### `"SafeRaidToolTimeSeconds"`
-Integrer. Time needed to raid safe with tool
+Integer. Time needed to raid safe with tool
 
 ### `"SafeRaidToolCycles"`
-Integrer. Number of cycles needed to raid safe
+Integer. Number of cycles needed to raid safe
 
 ### `"SafeRaidToolDamagePercent"`
-Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
+Integer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
 
 ### `"BarbedWireRaidTools"`
 Array. List of tools allowed for raiding barbed wire
@@ -76,16 +76,16 @@ Array. List of tools allowed for raiding barbed wire
 ```
 
 ### `"BarbedWireRaidToolTimeSeconds"`
-Integrer. Time needed to raid barbed wire with tool
+Integer. Time needed to raid barbed wire with tool
 
 ### `"BarbedWireRaidToolCycles"`
-Integrer. Number of cycles needed to raid barbed wire
+Integer. Number of cycles needed to raid barbed wire
 
 ### `"BarbedWireRaidToolDamagePercent"`
-Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
+Integer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
 
 ### `"CanRaidLocksOnWalls"`
-Integrer.
+Integer.
 
 - 0 = You can't raid codelocks on tents
 - 1 = Make locks (both vanilla and Expansion) raidable on walls doors and gates
@@ -115,22 +115,22 @@ Array. List of tools allowed for raiding locks
 
 ```
 ### `"LockOnWallRaidToolTimeSeconds"`
-Integrer. Time needed to raid lock on wall with tool
+Integer. Time needed to raid lock on wall with tool
 
 ### `"LockOnFenceRaidToolTimeSeconds"`
-Integrer. Time needed to raid lock on fence with tool
+Integer. Time needed to raid lock on fence with tool
 
 ### `"LockOnTentRaidToolTimeSeconds"`
-Integrer. Time needed to raid lock on tent with tool
+Integer. Time needed to raid lock on tent with tool
 
 ### `"LockRaidToolCycles"`
-Integrer. Number of cycles needed to raid lock
+Integer. Number of cycles needed to raid lock
 
 ### `"LockRaidToolDamagePercent"`
-Integrer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
+Integer. Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished)
 
 ### `"BaseBuildingRaidMode"`
-Integrer.
+Integer.
 
 - -1 = Expansion BaseBuilding elements can't be raided.
 - 0 = every basebuilding elements can be raided.
