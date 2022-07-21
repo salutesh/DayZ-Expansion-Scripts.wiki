@@ -47,9 +47,9 @@ For AI traders, you can also assign a different faction:
 ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout,faction:Guards
 ```
 
-## 1.A) What are the Trader classnames ?
+## 1.A) What are the trader classnames ?
 
-All this classnames can be used as a Trader you can interact with. You can pick as many times the same classname for different traders
+All the following classnames can be used as a trader you can interact with. You can pick the same classname for different traders.
 
 List of default static trader entities:
 ```
@@ -98,7 +98,7 @@ ExpansionTraderEva
 ExpansionTraderNaomi
 ```
 
-List of default [Enfusion AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513) trader NPCs (require the mod [Enfusion AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513)) :
+List of default AI trader NPCs (requires the mod [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069)) :
 ```
 ExpansionTraderAIMirek
 ExpansionTraderAIDenis
@@ -136,9 +136,9 @@ ExpansionTraderAINaomi
 
 Go to `DayZServer\ServerProfile (or config or SC)\ExpansionMod\Traders`. The name of the respective JSON file without extension is the trader type.
 
-Eg for Weapons.json, **Weapons** is your trader type in this example.
+E.g. for Weapons.json, **Weapons** is the trader type.
 
-# 2) Adding a Trader
+# 2) Adding a trader
 
 Go to `mpmissions/dayzOffline.MapName/expansion/traders/` and create a text file with the extension `.map`
 
@@ -150,15 +150,11 @@ Inside this file add your new trader you prepared with step 1 of this guide.
 
 You can add as many traders as you like in this file. One trader = one line
 
-# 3) Adding/Chaning the Trader Icon
-
-You probably have noticed by now a line mentioning a "TraderIcon".
-
-(in this case we are talking about this line)
+# 3) Adding/chagning the trader icon
 
 `TraderIcon": "My Icon Name",`
 
-All you have to do is to replace "My Icon Name" to one of the icons listed bellow:
+All you have to do is to replace "My Icon Name" with one of the icons listed bellow:
 
 ```
 "Arrow"
