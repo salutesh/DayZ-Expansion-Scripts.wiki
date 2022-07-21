@@ -12,23 +12,20 @@ Contains the current setting version number, **never** change this value unless 
 ### `"ShowVehicleDebugMarkers"`
 Bool.
 
-- 0 = Will not do what 1 do and instead do nothing.
-- 1 = Every vehicles on the map will have a marker displayed on the map on their position.
+UNUSED
 
 ### `"DebugVehicleSync"`
-Integrer.
+Integer.
 
-- 0 = CLIENT ONLY
-- 1 = ALWAYS
+UNUSED
 
 ### `"DebugVehicleTransformSet"`
-Integrer.
+Integer.
 
-- 0 = SET
-- 1 = PHYSICS
+UNUSED
 
 ### `"DebugVehiclePlayerNetworkBubbleMode"`
-Integrer.
+Integer.
 
 - 0 = NONE
 - 1 = CREATE
