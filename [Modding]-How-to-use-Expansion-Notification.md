@@ -366,7 +366,7 @@ COLOR_EXPANSION_NOTIFICATION_MISSION
 ```
 
 ### TIMER
-The timer is a simple integrer (int) number. This value is the amount of seconds it will stay on the screen of the player. We recommend you to use a number between 5 and 10.
+The timer is a simple integer (int) number. This value is the amount of seconds it will stay on the screen of the player. We recommend you to use a number between 5 and 10.
 
 ### PLAYER_IDENTITY
 You need to enter the **players identity** to send the notification from the server to a client if you execute the notification code from sever side.
