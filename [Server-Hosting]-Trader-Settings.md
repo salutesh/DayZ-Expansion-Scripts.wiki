@@ -22,7 +22,7 @@ Display name of the trader that will be displayed on the top of the market menu 
 ### `"TraderIcon"`
 String.
 
-Icon of the trader that will be displayed on the top of the market menu when using this trader. You can find a list of valid icon names at https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers#m_iconname
+Icon of the trader that will be displayed on the top of the market menu when using this trader, see [List of default icon names](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-List-of-default-icon-names).
 
 ### `"Currencies"`
 Array [String].
