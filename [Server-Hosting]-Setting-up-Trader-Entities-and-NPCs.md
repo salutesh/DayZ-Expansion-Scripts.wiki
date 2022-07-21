@@ -39,7 +39,7 @@ https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Tra
 
 `Position`
 
-Either a single position vector or a list of vectors (delimited by commas `,`) aka waypoints. **Waypoints will only work if the entity is an eAI trader.**
+Either a single position vector or a list of vectors (delimited by commas `,`) aka waypoints. **Waypoints will only work if the entity is an AI trader.**
 
 `Orientation`
 
