@@ -56,7 +56,7 @@ Array. A list of classnames (items) allowed to lockpick cars.
 Integer. The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**)
 
 ### `"PickLockTimeSeconds"`
-Integrer. How many seconds it will take to do the lock pick action
+Integer. How many seconds it will take to do the lock pick action
 
 ### `"PickLockToolDamagePercent"`
 Integer. How much damage the tool will take when completing the action. In percentage (**from 0 to 100**).
