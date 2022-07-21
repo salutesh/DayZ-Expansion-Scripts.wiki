@@ -15,27 +15,37 @@ You will need the following informations for your futur trader:
 - Trader Type (is it a vehicle trader, a weapon trader or a clothing trader for example)
 - Position
 - Orientation
-- The gear (outfit) you will give to your trader (classnames)
+- The gear (outfit) you will give to your trader (classnames) as well as some special properties like individual trader name (see further below)
 
 You can use the mod [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) while loading the DayZ Expansion Market (and it's required mods) to place and configure your traders.
 
 You can also use any admin tools or map editing tools to do the same steps.
 
-```TraderClassName.TraderType|Position|Orientation|Gear```
+```
+TraderClassName.TraderType|Position|Orientation|Gear
+```
 
-```TraderClassName.TraderType|X Y Z|Rotation Yaw Pitch|Gear```
+```
+TraderClassName.TraderType|X Y Z|Rotation Yaw Pitch|Gear
+```
 
 Example:
 
-```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|Jeans_Blue,TSHirt_Blue```
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue
+```
 
 You can use special keywords instead or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
 
-```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|name:Mark,loadout:MyTraderLoadout```
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout
+```
 
 For AI traders, you can also assign a different faction:
 
-```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|name:Mark,loadout:MyTraderLoadout,faction:Guards```
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout,faction:Guards
+```
 
 ## 1.A) What are the Trader classnames ?
 
@@ -136,7 +146,7 @@ For example `MyKamenkaTraders.map`
 
 Inside this file add your new trader you prepared with step 1 of this guide.
 
-```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
+```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue```
 
 You can add as many traders as you like in this file. One trader = one line
 
