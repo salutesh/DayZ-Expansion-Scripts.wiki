@@ -36,7 +36,16 @@ Expansion.WORLDNAME\expansion\objects and paste in the exported lines.
 **The file can be named to what ever you want as the system will load every correct .map file that is in that folder!**
 
 # Troubleshooting
-If you are using an old expansion mission, please **remove** the following lines from your init.c file (inside the `void main()` function):
+If you are using an old expansion mission, please **remove** the following lines...
+
+...from the top of your init.c file:
+
+```c
+#include "$CurrentDir:\\mpmissions\\MISSION_NAME_HERE.enoch\\expansion\\ExpansionObjectSpawnTools.c"
+#include "$CurrentDir:\\mpmissions\\MISSION_NAME_HERE\\expansion\\missions\\MissionConstructor.c"
+```
+
+...from inside the `void main()` function:
 
 ```c
 	bool loadTraderObjects = false;
