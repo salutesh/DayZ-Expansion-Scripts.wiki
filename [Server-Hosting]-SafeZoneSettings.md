@@ -1,4 +1,4 @@
-Last updated the 8th of September 2021 - [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 Unlike most other settings that may not be map-specific, you can find the SafeZoneSettings.json in your mpmission\dayzOffline.`<mapname>`\expansion\settings folder.
 
