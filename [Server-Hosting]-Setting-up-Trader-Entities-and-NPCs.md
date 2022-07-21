@@ -6,7 +6,7 @@ All trader entities/NPCs need to be configured using `.map` files in the followi
 
 **mpmissions/Expansion.`<MapName>`/expansion/traders/MyTrader.map**
 
-If you want to use the [Enfusion AI mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2542638513) for trader NPCs, be aware that AI traders have a higher performance impact than static NPCs.
+If you want to use the [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069) for trader NPCs, be aware that AI traders have a higher performance impact than static NPCs.
 
 * The file is a simple text file that needs to follow our `.map` file format (see below).
 * The file name can be what ever you want.
