@@ -52,7 +52,7 @@ The direction the trader entity/NPC will be facing.
 List of items that should be in the trader entity's inventory (i.e. clothes), delimited by comma (`,`). Attachments on items are possible by separating them from the main item with plus signs `+`. E.g.
 
 ```
-ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue,AKM+Mag_AKM_30Rnd+KobraOptic,Mag_AKM_30Rnd
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue,AKM+Mag_AKM_30Rnd+KobraOptic
 ```
 
 You can use special keywords instead of or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
