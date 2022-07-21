@@ -14,19 +14,19 @@ Bool.
 - 1 = It will enable missions, currently only airdrop missions are available but more are planned in the futur.
 
 ### `"InitialMissionStartDelay"`
-Integrer. After a server restart, how long the mission need to wait to start. This number is in milliseconds.
+Integer. After a server restart, how long the mission need to wait to start. This number is in milliseconds.
 
 ### `"TimeBetweenMissions"`
-Integrer. Time in milliseconds before a new mission start
+Integer. Time in milliseconds before a new mission start
 
 ### `"MinMissions"`
-Integrer. Minimum mission allowed at once. The number should not be greater than "MaxMissions".
+Integer. Minimum mission allowed at once. The number should not be greater than "MaxMissions".
 
 ### `"MaxMissions"`
-Integrer. Maximum mission allowed at once.
+Integer. Maximum mission allowed at once.
 
 ### `"MinPlayersToStartMissions"`
-Integrer. Minimum required of players to start a mission.
+Integer. Minimum required of players to start a mission.
 
 # Raw file
 
