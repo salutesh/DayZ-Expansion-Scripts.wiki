@@ -2,10 +2,6 @@
 
 ***
 
-**IMPORTANT:**
-
-To enable loading of trader entities/NPCs, use an Expansion mission and make sure `loadTraderNPCs` is set to `true` in your **Expansion.`<MapName>`\init.c** (this will be the default if you use an up-to-date mission, but you may have to enable it yourself if you use an older one)!
-
 All trader entities/NPCs need to be configured using `.map` files in the following directory:
 
 **mpmissions/Expansion.`<MapName>`/expansion/traders/MyTrader.map**
@@ -22,7 +18,22 @@ Every trader entity/NPC needs an entry (one line per trader entity) in one or se
 
 Example:
 
-    ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue
+```
+
+You can use special keywords instead of or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
+
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout
+```
+
+For AI traders, you can also assign a different faction:
+
+```
+ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout,faction:Guards
+```
+
 
 `TraderEntityClassName`
 
