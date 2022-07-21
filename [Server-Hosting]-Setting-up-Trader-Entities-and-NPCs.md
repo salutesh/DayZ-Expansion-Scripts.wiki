@@ -10,14 +10,14 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 # 1) Setting up a Trader
 
-You will need the following informations for your futur trader:
-- Trader Classname
-- Trader Type (is it a vehicle trader, a weapon trader or a clothing trader for example)
+You will need the following information for your future trader:
+- Trader classname
+- Trader type (is it a vehicle trader, a weapon trader or a clothing trader, for example)
 - Position
 - Orientation
 - The gear (outfit) you will give to your trader (classnames) as well as some special properties like individual trader name (see further below)
 
-You can use the mod [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) while loading the DayZ Expansion Market (and it's required mods) to place and configure your traders.
+You can use the mod [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) while loading the DayZ Expansion Market (and its required mods) to place and configure your traders.
 
 You can also use any admin tools or map editing tools to do the same steps.
 
