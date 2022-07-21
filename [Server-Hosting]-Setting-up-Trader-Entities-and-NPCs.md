@@ -27,15 +27,15 @@ You can also use any admin tools or map editing tools to do the same steps.
 
 Example:
 
-```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
+```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|Jeans_Blue,TSHirt_Blue```
 
-You can use special keywords to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
+You can use special keywords instead or in addition to gear to influence some properties of a trader. Example to set trader name to "Mark" and use the loadout "MyTraderLoadout":
 
-```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|name:Mark,loadout:MyTraderLoadout```
+```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|name:Mark,loadout:MyTraderLoadout```
 
 For AI traders, you can also assign a different faction:
 
-```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|name:Mark,loadout:MyTraderLoadout,faction:Guards```
+```ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110.998 0.0 0.0|name:Mark,loadout:MyTraderLoadout,faction:Guards```
 
 ## 1.A) What are the Trader classnames ?
 
@@ -130,19 +130,19 @@ Eg for Weapons.json, **Weapons** is your trader type in this example.
 
 # 2) Adding a Trader
 
-Go to `mpmissions/dayzOffline.MapName/expansion/traders/` and create a file with the format `.map`
+Go to `mpmissions/dayzOffline.MapName/expansion/traders/` and create a text file with the extension `.map`
 
 For example `MyKamenkaTraders.map`
 
-Inside this file add your new trader you prepared with the step 1 of this guide.
+Inside this file add your new trader you prepared with step 1 of this guide.
 
 ```ExpansionTraderDenis.Weapons|11833.576172 140.605072 12469.492188|110.998260 0.000000 -0.000000|Jeans_Blue,TSHirt_Blue```
 
-You can add as many traders in this file. One trader = one line
+You can add as many traders as you like in this file. One trader = one line
 
 # 3) Adding/Chaning the Trader Icon
 
-You probably have noticed by now a line mentionning a "TraderIcon".
+You probably have noticed by now a line mentioning a "TraderIcon".
 
 (in this case we are talking about this line)
 
