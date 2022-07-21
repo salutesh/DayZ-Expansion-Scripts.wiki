@@ -40,8 +40,8 @@ COLOR_EXPANSION_NOTIFICATION_EXPANSION
 COLOR_EXPANSION_NOTIFICATION_MISSION
 ```
 
-### TIMER
-The timer is a simple integer (int) number. This value is the amount of seconds it will stay on the screen of the player. We recommend you to use a number between 5 and 10.
+### TIME
+Floating point. This value is the amount of seconds it will stay on the screen of the player. We recommend you to use a number between 5 and 10.
 
 ### PLAYER_IDENTITY
 You need to enter the **players identity** to send the notification from the server to a client if you execute the notification code from sever side.
@@ -51,15 +51,15 @@ Example for server side execution to a single active player:
 ```
 PlayerBase player; //! You need to define player somehow, this is just a example code line with no legit instance to the PlayerBase player variable.
 PlayerIdentity playerIdentity = player.GetIdentity(); //! Get the players identity instance.
-ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
+ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
 ```
 
 Example for server side execution to all active players:
 ```
-ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
+ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
 
 Example for client side execution to the player:
 ```
-ExpansionNotification("Title Text", "My notification message", ExpansionIcons.GetPath("Boat"), COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
+ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
