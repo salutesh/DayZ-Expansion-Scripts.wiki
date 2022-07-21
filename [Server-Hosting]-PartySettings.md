@@ -14,7 +14,7 @@ Bool.
 - 1 = Allow players to create parties. (Open the book with B and go to the party tab)
 
 ### `"MaxMembersInParty"`
-Integrer.
+Integer.
 
 Maximum of players allowed in a single party. If <= 0, unlimited party size.
 
