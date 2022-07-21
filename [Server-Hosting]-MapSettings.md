@@ -22,7 +22,7 @@ Bool.
 - 1 = The Expansion map UI will be used when using the map item "open map" action.
 
 ### `"ShowPlayerPosition"`
-Integrer.
+Integer.
 
 - 0 = The player will not have a marker on his location.
 - 1 = The player will have a marker on the map on his exact location. In short, a "you are here" marker.
@@ -129,7 +129,7 @@ Bool.
 - 1 = To see the HUD compass, the player need a GPS in his inventory
 
 ### `"CompassColor"`
-Integrer. The color of the Compass HUD
+Integer. The color of the Compass HUD
 
 Use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want!
 
