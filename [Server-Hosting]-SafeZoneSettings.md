@@ -26,7 +26,6 @@ Array. A list of Circles Zones acting as safezones.
 
 ```json
 {
-    "Type": 1,
     "Center": [
         3728.27001953125,
         403.0,
@@ -35,9 +34,6 @@ Array. A list of Circles Zones acting as safezones.
     "Radius": 500.0
 }
 ```
-
-### `"CircleZones"` -> `"Type"`
-Integrer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a CircleZones it's 1
 
 ### `"CircleZones"` -> `"Center"`
 Vector. The position of the Zone in a 3D space (X,Y,Z)
@@ -50,7 +46,6 @@ Array. A list of Polygones Zones acting as safezones.
 
 ```json
 {
-    "Type": 2,
     "Positions": [
         [
             12288.900390625,
@@ -80,9 +75,6 @@ Array. A list of Polygones Zones acting as safezones.
     ]
 }
 ```
-
-### `"PolygonZones"` -> `"Type"`
-Integer. Used to tell the server what type of safezone it is (circular or polygon) by indicating 1 or 2. For a PolygonZones it's 2
 
 ### `"PolygonZones"` -> `"Positions"`
 Array of Vectors. A list of positions of the Zone in a 3D space (X,Y,Z)
@@ -115,7 +107,7 @@ Array. A list of classnames which cannot be impacted by the safezone cleanup sys
 ```
 
 ### `"ActorsPerTick"`
-Integrer. Liquidrock please explain me what this setting is for so I can update the wiki, you forgot to document your changes in the code
+Integer. Liquidrock please explain me what this setting is for so I can update the wiki, you forgot to document your changes in the code
 
 # Raw file
 
