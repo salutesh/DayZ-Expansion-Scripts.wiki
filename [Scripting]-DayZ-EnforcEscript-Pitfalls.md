@@ -2,7 +2,7 @@ This page was born out of my frustrations with DayZ EnforceScript and has nothin
 
 It is a work in progress and by no means complete.
 
-## Naming conventions (that we unfortunately have to live with)
+## Naming conventions
 
 `Class c` is not a class, but an instance
 
@@ -13,7 +13,7 @@ It is a work in progress and by no means complete.
 
 `<instance>.Type()` returns a `typename` (class)
 
-`<instance>.GetType()` returns the config.cpp entry class name as string
+`<some_object>.GetType()` returns the config.cpp entry class name for the object as string (not necessarily the same as `<instance>.ClassName()`, and `GetType()` should be preferred over it in most cases)
 
 `<instance>.Type().ToString()` is the same as `<instance>.ClassName()`, so use the latter
 
@@ -29,6 +29,7 @@ TLDR:
 
 `ref` (or `autoptr` - don't use both!) is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
 There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action). Using `delete` on an object that is still used can segfault.
+(see [this post](https://discord.com/channels/452035973786632194/492295576470290433/869201343632539690) by MarioE on the [Enfusion Modders Discord](https://discord.gg/MdQu6fZW4K) for more details)
 
 Correct use of `ref`:
 ```c
