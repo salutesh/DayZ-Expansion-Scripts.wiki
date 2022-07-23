@@ -70,7 +70,7 @@ The position of the marker in X Y Z coordinates.
 Any admin tools and editors should be able to give you this values. You could go where you want your marker to be and check your player position for example.
 
 ## `m_Locked`
-Can this marker be edited, usefull if you want players to force the visibility of a marker for example.
+Not used for server markers as they are not draggable.
 
 ## Some examples !
 ```json
