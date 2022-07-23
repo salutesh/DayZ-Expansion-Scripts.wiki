@@ -29,7 +29,8 @@ TLDR:
 
 `ref` (or `autoptr` - don't use both!) is needed for any complex non-Managed class member that should not be garbage collected until the containing instance is destroyed (and ONLY there, do not use `ref` anywhere else! E.g. not for functions or function parameters, or inside functions).
 There is no need to use the `delete` keyword, ever. All instances, Managed or not, will be garbage collected when the reference count reaches zero (you can add prints to destructors to see this in action). Using `delete` on an object that is still used can segfault.
-(see [this post](https://discord.com/channels/452035973786632194/492295576470290433/869201343632539690) by MarioE on the [Enfusion Modders Discord](https://discord.gg/MdQu6fZW4K) for more details)
+
+(See [this post](https://discord.com/channels/452035973786632194/492295576470290433/869201343632539690) by MarioE on the [Enfusion Modders Discord](https://discord.gg/MdQu6fZW4K) for more details)
 
 Correct use of `ref`:
 ```c
