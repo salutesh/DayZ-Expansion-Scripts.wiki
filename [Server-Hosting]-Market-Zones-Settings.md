@@ -11,11 +11,6 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"m_ZoneName"`
-String.
-
-Market zone name, can be what ever you want. Currently only used for debug logging.
-
 ### `"m_DisplayName"`
 String.
 
