@@ -28,7 +28,6 @@ AIPATROL = 7
 AICAMP = 8
 AIVIP = 9
 ACTION = 10
-CRAFTING = 11
 ```
 
 ### `"Title"`
