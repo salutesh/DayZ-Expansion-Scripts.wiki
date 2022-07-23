@@ -9,11 +9,6 @@ Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
-### `"TraderName"`
-String.
-
-Currently used to choose a trader icon in the market menu and for logging.
-
 ### `"DisplayName"`
 String.
 
