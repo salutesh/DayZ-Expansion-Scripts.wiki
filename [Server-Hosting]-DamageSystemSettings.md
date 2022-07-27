@@ -18,7 +18,7 @@ Array (string).
 
 List of config or script classnames that should use the Expansion explosion damage system (default `["ExpansionBaseBuilding", "ExpansionSafeBase"]` if using Expansion Basebuilding). **Note** that these are not explosives, but items that should receive the damage!
 
-### **``**
+### **`ExplosiveProjectiles`**
 
 Map (string).
 
