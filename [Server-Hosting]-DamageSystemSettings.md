@@ -1,5 +1,7 @@
 For more consistent and reliable explosion damage to items, the Expansion damage system can be enabled and will be used in addition to the vanilla damage system.
 
+**Note** that this can only work for placeable explosives (e.g. Expansion satchel or vanilla plastic explosive), NOT explosive projectiles (unless they create an explosion source that is different from the firearm)!
+
 ### **`Enabled`**
 
 Bool.
