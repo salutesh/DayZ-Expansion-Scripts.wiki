@@ -1,7 +1,5 @@
 For more consistent and reliable explosion damage to items, the Expansion damage system can be enabled and will be used in addition to the vanilla damage system.
 
-**Note** that this can only work for placeable explosives (e.g. Expansion satchel or vanilla plastic explosive), NOT explosive projectiles (unless they create an explosion source that is different from the firearm)!
-
 ### **`Enabled`**
 
 Bool.
@@ -20,6 +18,13 @@ Array (string).
 
 List of config or script classnames that should use the Expansion explosion damage system (default `["ExpansionBaseBuilding", "ExpansionSafeBase"]` if using Expansion Basebuilding). **Note** that these are not explosives, but items that should receive the damage!
 
+### **``**
+
+Map (string).
+
+Classnames of explosive projectiles mapped to their respective explosive ammo (e.g. `{"Bullet_40mm_Explosive": "Explosion_40mm_Ammo"}`).
+This is needed for some vanilla projectiles like the M79 explosive grenade.
+
 ***
 
 Example configuration:
@@ -32,6 +37,9 @@ Example configuration:
     "ExplosionTargets": [
         "ExpansionBaseBuilding",
         "ExpansionSafeBase"
-    ]
+    ],
+    "ExplosiveProjectiles": {
+        "Bullet_40mm_Explosive": "Explosion_40mm_Ammo"
+    }
 }
 ```
