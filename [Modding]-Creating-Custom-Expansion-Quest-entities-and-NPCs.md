@@ -16,6 +16,7 @@ class CfgPatches
         };
     };
 };
+
 class CfgVehicles
 {
     class SurvivorM_Mirek; //! Normal NPC
