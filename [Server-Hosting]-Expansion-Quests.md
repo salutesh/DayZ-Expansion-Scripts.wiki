@@ -14,3 +14,6 @@ The Expansion Quests Mod is a dynamic quest system to create interactive MMO lik
 - [[Server Hosting] Quest NPC Configuration](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-NPC-Configuration)
 
 - [[Server Hosting] Quest Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Settings)
+
+# Modding
+- [[Modding] Creating Custom Expansion Quest Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Quest-entities-and-NPCs)
