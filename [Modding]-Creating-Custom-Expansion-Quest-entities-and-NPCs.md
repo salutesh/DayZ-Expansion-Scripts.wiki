@@ -55,5 +55,5 @@ class ExpansionQuestNPCAIMirek: ExpansionQuestNPCAIBase {};
 ```
 Script class example for an static object in the `4_World` script module of your mod:
 ```c#
-class ExpansionQuestObjectBoard: ExpansionQuestStaticObject {};
+class ExpansionQuestObjectLocker: ExpansionQuestStaticObject {};
 ```
