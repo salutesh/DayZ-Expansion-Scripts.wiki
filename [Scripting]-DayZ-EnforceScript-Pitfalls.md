@@ -125,7 +125,8 @@ class MyClass
 ```c
 // int.MIN = -2147483648
 
-120 < int.MIN; //! Yes, this is true in EnForce
+1 < int.MIN; //! Yes, this is true in EnForce
+1 < -2147483647;  //! This as well
 ```
 
 ### Compile errors that shouldn't exist
@@ -138,7 +139,7 @@ if (list[1] == 0)  //! ok
 
 ```c
 //! even though this function is guaranteed to always return a value due to default case,
-//! Enforce complains that it needs to return a value. Fix is to not have default case and move
+//! Enforce complains that it needs to return a value. Workaround is to not have default case and move
 //! last return statement out of switch
 string Test(string what)
 {
