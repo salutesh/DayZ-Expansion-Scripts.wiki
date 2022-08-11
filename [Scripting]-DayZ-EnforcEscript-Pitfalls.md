@@ -120,6 +120,14 @@ class MyClass
 
 ## Bugs
 
+### No words.
+
+```c
+// int.MIN = -2147483648
+
+120 < int.MIN; //! Yes, this is true in EnForce
+```
+
 ### Compile errors that shouldn't exist
 
 ```c
