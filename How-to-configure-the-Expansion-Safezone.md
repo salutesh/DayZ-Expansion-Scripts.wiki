@@ -10,7 +10,6 @@ Add the following lines:
 
 ```json
     {
-        "Type": 1,
         "Center": [
             3728.27001953125,
             403.0,
@@ -19,7 +18,6 @@ Add the following lines:
         "Radius": 500
     },
 ```
-- Currently circular safezones can only be `Type` of "1". (this can be modded to allow special use cases from other mods if they want to)
 - `Center` is a array where you will need to specify the X Y Z coordinates of your safezone.
 - `Radius` is the size of your safezone (meters).
 
@@ -32,7 +30,6 @@ Think to remove the `,` in `},` at the last bracket.
 Add the following lines (you have a picture to show how it should be done)
 ```json
     {
-        "Type": 2,
         "Positions": [
             [
                 6345,
@@ -57,7 +54,6 @@ Add the following lines (you have a picture to show how it should be done)
         ]
     },
 ```
-- Currently polygon safezones can only be `Type` of "2".
 - `Positions` is a array where you will need to specify the X Y Z coordinates of your safezone. Since this is a polygon, you need to add multiple positions like in this example to create a polygon shape safezone.
 
 The easiest method we recommend you to do is to go at the location you want to add your safezone and open your admin tool to get this coordinates.
