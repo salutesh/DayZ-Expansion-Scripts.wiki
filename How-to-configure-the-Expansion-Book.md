@@ -6,7 +6,7 @@
 
 # Server Rules Tab
 
-- [How to create your own rules](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Rule-Book-Tab) SOON
+- [How to create your own rules](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Rule-Book-Tab)
 
 # Crafting Recipes Tab
 
