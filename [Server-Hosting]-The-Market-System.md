@@ -29,7 +29,7 @@ For more detailed information on all the settings you can change for the market,
 # Market Modding
 - [[Modding] Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
 - [[Modding] Creating Custom Expansion Trader Entities/NPCs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-Trader-Entities-and-NPCs)
-- [Modding] Creating Custom Expansion ATMs - TODO
+- [[Modding] Creating Custom Expansion ATMs](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-Custom-Expansion-ATMs)
 - [Modding] How to display modded kits their deployed model in the market - TODO
 
 # Misc
