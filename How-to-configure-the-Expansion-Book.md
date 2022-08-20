@@ -2,7 +2,7 @@
 
 - [Side Buttons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BButtons%5D)
 - [Server Description](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BDescription%5D)
-- [Server Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Book-Tab-%5BDescription%5D) SOON
+- [Server Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-the-Server-Settings-Tab-%5BDescription%5D)
 
 # Server Rules Tab
 
