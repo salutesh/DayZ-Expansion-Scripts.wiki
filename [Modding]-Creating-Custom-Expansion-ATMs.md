@@ -2,9 +2,6 @@
 
 ***
 
-If you plan to add your custom trader entities for the Expansion Market system you can find some examples for the needed
-object configuration as well as the needed script classes for NPCs here.
-
 Example **config.cpp**:
 ```c#
 class CfgPatches
