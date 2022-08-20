@@ -1,55 +1,58 @@
-Soon.
+## Where do you need to go ?
 
-    DayZExpansion\GUI\icons\hud\2D_64x64.edds
-    DayZExpansion\GUI\icons\hud\2D_off_64x64.edds
-    DayZExpansion\GUI\icons\hud\3D_64x64.edds
-    DayZExpansion\GUI\icons\hud\3D_off_64x64.edds
-    DayZExpansion\GUI\icons\hud\arrow_64x64.edds
-    DayZExpansion\GUI\icons\hud\battery_empty_64x64.edds
-    DayZExpansion\GUI\icons\hud\battery_low_64x64.edds
-    DayZExpansion\GUI\icons\hud\battery_med_64x64.edds
-    DayZExpansion\GUI\icons\hud\battery_high_64x64.edds
-    DayZExpansion\GUI\icons\hud\bear_64x64.edds
-    DayZExpansion\GUI\icons\hud\book_1_64x64.edds
-    DayZExpansion\GUI\icons\hud\book_2_64x64.edds
-    DayZExpansion\GUI\icons\hud\claw_64x64.edds
-    DayZExpansion\GUI\icons\hud\cross_64x64.edds
-    DayZExpansion\GUI\icons\hud\drip_64x64.edds
-    DayZExpansion\GUI\icons\hud\ear_64x64.edds
-    DayZExpansion\GUI\icons\hud\ellipse_64x64.edds
-    DayZExpansion\GUI\icons\hud\ellipse_out_64x64.edds
-    DayZExpansion\GUI\icons\hud\eye_64x64.edds
-    DayZExpansion\GUI\icons\hud\fireplace_64x64.edds
-    DayZExpansion\GUI\icons\hud\grab_64x64.edds
-    DayZExpansion\GUI\icons\hud\hand_open_64x64.edds
-    DayZExpansion\GUI\icons\hud\health_64x64.edds
-    DayZExpansion\GUI\icons\hud\heart_64x64.edds
-    DayZExpansion\GUI\icons\hud\hook_64x64.edds
-    DayZExpansion\GUI\icons\hud\info_64x64.edds
-    DayZExpansion\GUI\icons\hud\knife_64x64.edds
-    DayZExpansion\GUI\icons\hud\map_64x64.edds
-    DayZExpansion\GUI\icons\hud\marker_64x64.edds
-    DayZExpansion\GUI\icons\hud\menu_64x64.edds
-    DayZExpansion\GUI\icons\hud\moon_64x64.edds
-    DayZExpansion\GUI\icons\hud\note_64x64.edds
-    DayZExpansion\GUI\icons\hud\orientation_64x64.edds
-    DayZExpansion\GUI\icons\hud\pen_64x64.edds
-    DayZExpansion\GUI\icons\hud\persona_64x64.edds
-    DayZExpansion\GUI\icons\hud\pill_64x64.edds
-    DayZExpansion\GUI\icons\hud\questionmark_64x64.edds
-    DayZExpansion\GUI\icons\hud\radio_64x64.edds
-    DayZExpansion\GUI\icons\hud\refresh_64x64.edds
-    DayZExpansion\GUI\icons\hud\shield_64x64.edds
-    DayZExpansion\GUI\icons\hud\skull_1_64x64.edds
-    DayZExpansion\GUI\icons\hud\skull_2_64x64.edds
-    DayZExpansion\GUI\icons\hud\snow_64x64.edds
-    DayZExpansion\GUI\icons\hud\square_64x64.edds
-    DayZExpansion\GUI\icons\hud\star_64x64.edds
-    DayZExpansion\GUI\icons\hud\statistic_64x64.edds
-    DayZExpansion\GUI\icons\hud\sun_64x64.edds
-    DayZExpansion\GUI\icons\hud\switch_64x64.edds
-    DayZExpansion\GUI\icons\hud\tent_64x64.edds
-    DayZExpansion\GUI\icons\hud\thermometer_1_64x64.edds
-    DayZExpansion\GUI\icons\hud\toothwheel_64x64.edds
-    DayZExpansion\GUI\icons\hud\toothwheels_64x64.edds
-    DayZExpansion\GUI\icons\hud\water_64x64.edds
+Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Settings` and open the `BookSettings.json`
+
+![Expansion Server Settings Path](https://i.imgur.com/yKiftOu.png)
+
+Inside this file you should have something similar like the following lines:
+![Expansion Server Book Settings File](https://i.imgur.com/KUs2y0x.png)
+
+## How does it work ?
+
+```json
+"RuleCategories": [
+    {
+        "CategoryName": "General",
+        "Rules": [
+            {
+                "RuleParagraph": "1.1.",
+                "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo."
+            },
+            {
+                "RuleParagraph": "1.2.",
+                "RuleText": "We reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+            }
+        ]
+    },
+    {
+        "CategoryName": "Memes",
+        "Rules": [
+            {
+                "RuleParagraph": "One",
+                "RuleText": "No step on snek"
+            },
+            {
+                "RuleParagraph": "Two",
+                "RuleText": "We are waiting for you, in the test chamberrr"
+            }
+        ]
+    }
+],
+```
+**REMOVE** the `,` from `},` on the last rule category config and rule entry.
+
+
+### `"RuleCategories"`
+Array. A list of rules.
+
+### `"RuleCategories"` -> `"CategoryName"`
+String. The title of a rule category.
+
+### `"RuleCategories"` -> `"Rules"`
+Array. A list of rules from a category.
+
+### `"RuleCategories"` -> `"Rules"` -> `"RuleParagraph"`
+String. Allows to give a rule number to your text.
+
+### `"RuleCategories"` -> `"Rules"` -> `"RuleText"`
+String. The text of your rule.
