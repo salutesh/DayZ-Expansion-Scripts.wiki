@@ -16,6 +16,8 @@ Each patrol will have the follow config:
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
     "UnlimitedReload": 1,
+    "AccuracyMin": -1.0,
+    "AccuracyMax": -1.0,
     "Chance": 1.0,
     "RespawnTime": -2.0,
     "MinDistRadius": -2.0,
@@ -24,6 +26,7 @@ Each patrol will have the follow config:
     "MinSpreadRadius": 100.0,
     "Chance": 1.0,
     "WaypointInterpolation": "",
+    "DespawnTime": -1.0,
     "RespawnTime": -2.0,
     "Waypoints": [
         [
@@ -99,6 +102,16 @@ If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the
 ### `UnlimitedReload`
 If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
+### `AccuracyMin`
+Minimum accuracy of this patrol (0.0-1.0)
+
+- If set to -1 use the AccuracyMin setting used on the top of the config file.
+
+### `AccuracyMax`
+Maximum accuracy of this patrol (0.0-1.0)
+
+- If set to -1 use the AccuracyMax setting used on the top of the config file.
+
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
 
@@ -114,6 +127,11 @@ This setting allows you to make each of your waypoints randomized in a radius de
 
 ### `Chance`
 Spawn chance for this patrol as a value between 0.0 (0%) and 1.0 (100%).
+
+### `DespawnTime`
+How long will it take for the patrol to despawn if no players are in MaxDistRadius.
+
+- If set to -1 use the DespawnTime setting used on the top of the config file.
 
 ### `RespawnTime`
 How long until this patrol can respawn?
