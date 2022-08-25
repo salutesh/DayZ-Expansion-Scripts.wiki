@@ -39,6 +39,7 @@ class CfgVehicles
     //! Example for a static trader object
     class ExpansionTraderLockerClosedBlueV1Custom: ExpansionTraderStaticBase
     {
+        scope = 1;
         displayName="$STR_EXPANSION_VENDING_MACHINE";
         model="\DZ\structures\furniture\cases\locker\locker_closed_blue_v1.p3d";
         rotationFlags=12;
