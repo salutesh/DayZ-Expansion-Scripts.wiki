@@ -41,12 +41,11 @@ Make sure you save your work if you want to keep it for later use by pressing th
 This will create a file on your local drive with all the required information
 (Example: C:\Users\username\Documents\DayZ\CommunityOfflineMode\Scenes\latest.json) so it can be used again in offline mode.
 
-## Import
-Once you have exported all the lines to your clipboard you will need to import these to your Expansion.WOLDNAME mission to so they work on your server.
+Once you have exported all the lines to your clipboard you will need to add them using `.map` files to your Expansion.WOLDNAME mission to so they work on your server.
 
 # `.map` files
 
-Expansion loads custom mapping from simple text files with the extension `.map`
+Expansion loads custom mapping and removals from simple text files with the extension `.map`
 Create new `.map` file(s) in the directory:
 Expansion.WORLDNAME\expansion\objects and paste in the exported lines. 
 **The file can be named to what ever you want as the system will load every correct .map file that is in that folder!**
