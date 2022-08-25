@@ -105,12 +105,12 @@ If set to 1, AI will be able to reload infinitely if they have a spare mag or am
 ### `AccuracyMin`
 Minimum accuracy of this patrol (0.0-1.0)
 
-- If set to -1 use the AccuracyMin setting used on the top of the config file.
+- If set to -1 will use the AccuracyMin setting used on the top of the config file.
 
 ### `AccuracyMax`
 Maximum accuracy of this patrol (0.0-1.0)
 
-- If set to -1 use the AccuracyMax setting used on the top of the config file.
+- If set to -1 will use the AccuracyMax setting used on the top of the config file.
 
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
@@ -131,7 +131,7 @@ Spawn chance for this patrol as a value between 0.0 (0%) and 1.0 (100%).
 ### `DespawnTime`
 How long will it take for the patrol to despawn if no players are in MaxDistRadius.
 
-- If set to -1 use the DespawnTime setting used on the top of the config file.
+- If set to -1 will use the DespawnTime setting used on the top of the config file.
 
 ### `RespawnTime`
 How long until this patrol can respawn?
