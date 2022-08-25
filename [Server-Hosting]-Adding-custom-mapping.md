@@ -46,9 +46,14 @@ Once you have exported all the lines to your clipboard you will need to add them
 # `.map` files
 
 Expansion loads custom mapping and removals from simple text files with the extension `.map`
+
 Create new `.map` file(s) in the directory:
-Expansion.WORLDNAME\expansion\objects and paste in the exported lines. 
-**The file can be named to what ever you want as the system will load every correct .map file that is in that folder!**
+
+`Expansion.WORLDNAME\expansion\objects`
+
+Paste in the exported lines. 
+
+The file can be named whatever you want as the system will load every correct .map file in this folder.
 
 ## Spawning objects
 
