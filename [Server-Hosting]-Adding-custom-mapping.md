@@ -66,7 +66,7 @@ ExpansionATM_2|3681.674805 402.672913 5983.201172|-111.389977 -0.000000 -0.00000
 ExpansionATM_3|3682.115967 402.672913 5982.123047|-109.500908 -0.000000 -0.000000
 ```
 
-First column is the classname of the object to be spawned. Second column is the position. Third column is the orientation (yaw/pitch/roll). An optional fourth column when set to `true` will light the object on fire if it is a fireplace or flare. An optional fifth column when set to `false` will make the object untakeable if it is a normal item (it is NOT recommended to spawn normal items in this way!).
+First column is the classname of the object to be spawned. Second column is the position. Third column is the orientation (yaw/pitch/roll). An optional fourth column when set to `true` will light the object on fire if it is a fireplace or flare.
 
 ## Removing objects
 
