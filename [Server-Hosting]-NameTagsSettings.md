@@ -25,6 +25,32 @@ Integer.
 
 The path of a edds icon so you can use your own icon or another expansion icon.
 
+### `"PlayerTagsColor"`
+Integer.
+
+The color of the icon, use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want.
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
+
+    R: Red
+    G: Green
+    B: Blue
+    A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
+
+You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 !
+
+### `"PlayerNameColor"`
+Integer.
+
+Color for the name displayed in the tag, use [this website to generate the color](https://argb-int-calculator.netlify.app/) you want.
+Enter the RGBA values and then click on the button "ARGB → int" to generate the color code you will need.
+
+    R: Red
+    G: Green
+    B: Blue
+    A: Opacity from 0 (can't be seen) to 255 (very visible, opaque)
+
+You can use [this website to generate the RGBA color](https://htmlcolors.com/rgba-color), however watch out this website generate the A value from 0 to 1 instead of 255 ! 
+
 ### `"ShowPlayerTagsInSafeZones"`
 Bool.
 
