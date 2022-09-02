@@ -1,5 +1,8 @@
 `WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
 
+## File Information:
+You can name a quest npc configuration file to what ever you want as long as it has the .json file extention and is placed in the quest npc configurations folder it will get loaded by the quest system.
+
 ## Main Objective Configuration Parameters:
 ### `"ConfigVersion"`
 Integer.
