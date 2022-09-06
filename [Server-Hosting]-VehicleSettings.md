@@ -109,6 +109,9 @@ Float. Collision damage multiplier for the crew. How fast they will blackout or 
 ### `"VehicleSpeedDamageMultiplier"`
 Float. Collision damage multiplier for the speed of the car. 0 is no damage, 1 is vanilla damage, above 1 is stronger than vanilla.
 
+### `"VehicleRoadKillDamageMultiplier"`
+Float. Collision damage multiplier for the pedestrians. How fast they will blackout or die. 0 is no damage, 1 is vanilla damage, above 1 is stronger than vanilla.
+
 ### `"CanChangeLock"`
 Bool.
 
@@ -149,8 +152,11 @@ Bool.
 - 0 = Disabled (vanilla)
 - 1 = All the attachments of this vehicle will be detached and will fall.
 
-### `"ForcePilotSyncIntervalSeconds"`
-Float. How often the server should force the pilot (driver) to be synced with the server.
+### `"DesyncInvulnerabilityTimeoutSeconds"`
+Float. How long of an invulnerability window is granted during desync.
+
+### `"DamagedEngineStartupChancePercent"`
+Float. Likelyhood of being able to start a damaged (50% health) engine. Gradually approaches this value when the engine is no longer 100% health, and then gradually approaches zero as engine health gets lower than 50%. The transition is linear if startup chance is equal to 50%, and follows a power curve otherwise.
 
 ### `"VehiclesConfig"`
 Array. A list of classnames (vehicles) and their config for player attachment
