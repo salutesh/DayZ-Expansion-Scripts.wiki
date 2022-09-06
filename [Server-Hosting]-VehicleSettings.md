@@ -170,10 +170,16 @@ Bool.
 - 0 = Players won't be able to attach on the vehicle
 - 1 = Players can attach on this vehicle while it's moving
 
+### `"VehiclesConfig"` -> `"LockComplexity"`
+Float.
+
+Affects the lockpick chance (higher value = lower chance).
+
 ```json
 {
     "ClassName": "OffroadHatchback",
-    "CanPlayerAttach": 0
+    "CanPlayerAttach": 0,
+    "LockComplexity": 1.0
 }
 ```
 
