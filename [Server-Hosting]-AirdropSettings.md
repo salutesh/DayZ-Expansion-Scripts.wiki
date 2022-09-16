@@ -38,7 +38,7 @@ Float. The altitude the plane will fly at.
 Float. From 0 to 1. How accurate the plane will follow the ground elevation (if HeightIsRelativeToGroundLevel is set to 1)
 
 ### `"Speed"`
-Float. The speed of the plane. This will not change the speed of the crate falling.
+Float. The speed of the plane in m/s. This will not change the speed of the crate falling.
 
 ### `"Radius"`
 Float. The radius in meters where the plane will drop the crate.
