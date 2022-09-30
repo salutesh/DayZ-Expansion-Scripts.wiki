@@ -66,15 +66,15 @@ Integer.
 Follow-up Quest ID.
 If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
 
-### `"QuestGiverID"`
-Integer.
+### `"QuestGiverIDs"`
+Array<Integer>.
 
-Unique quest NPC ID from the quest NPC configuration of the NPC that will head out the quest.
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
 
-### `"QuestTurnInID"`
-Integer.
+### `"QuestTurnInIDs"`
+Array<Integer>.
 
-Unique quest NPC ID from the quest NPC configuration of the NPC that will turn-in the quest when completed.
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
 
 ### `"IsAchivement"`
 Bolean.
