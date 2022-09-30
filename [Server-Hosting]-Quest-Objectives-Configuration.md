@@ -64,7 +64,7 @@ to reuse this objective in other quests with different time limit values or with
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 10,
     "ObjectiveText": "",
@@ -85,68 +85,70 @@ Class names of the action classes that will trigger this objective.
 Example:
 ```json
 {
-    "ConfigVersion": 4,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 8,
-    "ObjectiveText": "Kill all 10 bandits at the market location",
+    "ObjectiveText": "Kill all 10 bandits at the marked location",
     "TimeLimit": -1,
     "AICamp": {
         "Positions": [
             [
-                8091.22998046875,
-                15.369999885559082,
-                10832.400390625
+                4351.330078125,
+                307.0679931640625,
+                6400.52001953125
             ],
             [
-                8095.06982421875,
-                15.619999885559082,
-                10865.400390625
+                4389.02978515625,
+                302.802001953125,
+                6391.77001953125
             ],
             [
-                8121.9599609375,
-                16.09000015258789,
-                10850.599609375
+                4416.669921875,
+                301.97698974609377,
+                6395.7001953125
             ],
             [
-                8124.990234375,
-                20.459999084472658,
-                10852.5
+                4431.81982421875,
+                298.9010009765625,
+                6452.22021484375
             ],
             [
-                8082.31982421875,
-                15.369999885559082,
-                10838.599609375
+                4418.52001953125,
+                299.6000061035156,
+                6441.919921875
             ],
             [
-                8123.080078125,
-                15.300000190734864,
-                10819.7001953125
+                4475.16015625,
+                295.2200012207031,
+                6461.56982421875
             ],
             [
-                8151.75,
-                15.449999809265137,
-                10815.7001953125
+                4485.009765625,
+                295.2200012207031,
+                6466.97021484375
             ],
             [
-                8165.89013671875,
-                15.8100004196167,
-                10840.5
+                4435.5400390625,
+                297.74700927734377,
+                6470.2998046875
             ],
             [
-                8172.0,
-                15.899999618530274,
-                10886.2001953125
+                4556.2998046875,
+                289.2749938964844,
+                6390.83984375
             ],
             [
-                8117.52001953125,
-                15.229999542236329,
-                10864.7998046875
+                4523.009765625,
+                290.427001953125,
+                6448.2998046875
             ]
         ],
         "NPCSpeed": "RUN",
         "NPCMode": "HALT",
         "NPCFaction": "West",
         "NPCLoadoutFile": "BanditLoadout.json",
+        "NPCAccuracyMin": 0.0,
+        "NPCAccuracyMax": 0.0,
         "ClassNames": [
             "eAI_SurvivorM_Mirek",
             "eAI_SurvivorM_Denis",
@@ -184,7 +186,9 @@ Example:
         "AllowedWeapons": []
     },
     "MinDistRadius": 50.0,
-    "MaxDistRadius": 150.0
+    "MaxDistRadius": 150.0,
+    "DespawnRadius": 880.0,
+    "CanLootAI": 1
 }
 ```
 * `"Positions"`
@@ -217,44 +221,47 @@ If "SpecialWeapon" is enabled then this array controlls the allowed weapons the 
 Example:
 ```json
 {
-    "ConfigVersion": 4,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 7,
-    "ObjectiveText": "Kill all 4 units of the bandit patrol at the market location",
+    "ObjectiveText": "Kill all 4 units of the bandit patrol at the marked location",
     "TimeLimit": -1,
     "AIPatrol": {
         "NPCUnits": 4,
         "Waypoints": [
             [
-                6307.7001953125,
-                14.399999618530274,
-                11810.599609375
+                6914.7001953125,
+                403.0270080566406,
+                11381.7001953125
             ],
             [
-                6519.89990234375,
-                17.299999237060548,
-                11901.599609375
+                6931.27001953125,
+                399.8599853515625,
+                11456.7001953125
             ],
             [
-                6967.39990234375,
-                6.5,
-                11884.599609375
+                6891.919921875,
+                397.4549865722656,
+                11496.099609375
             ],
             [
-                7216.60009765625,
-                10.147000312805176,
-                11843.099609375
+                6850.8798828125,
+                399.1470031738281,
+                11468.099609375
             ],
             [
-                7405.77978515625,
-                23.18000030517578,
-                11655.7998046875
+                6883.97998046875,
+                403.1919860839844,
+                11380.7998046875
             ]
         ],
-        "NPCSpeed": "RUN",
+        "NPCSpeed": "WALK",
         "NPCMode": "REVERSE",
         "NPCFaction": "West",
+        "NPCFormation": "RANDOM",
         "NPCLoadoutFile": "BanditLoadout.json",
+        "NPCAccuracyMin": 0.0,
+        "NPCAccuracyMax": 0.0,
         "ClassNames": [
             "eAI_SurvivorM_Mirek",
             "eAI_SurvivorM_Denis",
@@ -292,7 +299,9 @@ Example:
         "AllowedWeapons": []
     },
     "MinDistRadius": 50.0,
-    "MaxDistRadius": 150.0
+    "MaxDistRadius": 150.0,
+    "DespawnRadius": 880.0,
+    "CanLootAI": 1
 }
 ```
 ***
@@ -329,7 +338,7 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 4,
     "ObjectiveText": "Collect a Survivor Dogtag",
@@ -341,12 +350,28 @@ Example:
 }
 ```
 ***
+## Crafting Objective Configuration Parameters:
+
+Example:
+```json
+{
+    "ConfigVersion": 9,
+    "ID": 1,
+    "ObjectiveType": 11,
+    "ObjectiveText": "",
+    "TimeLimit": -1,
+    "ItemNames": [
+        "ImprovisedFishingRod"
+    ]
+}
+```
+***
 ## Delivery Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 5,
     "ObjectiveText": "Deliver the note to Steve",
@@ -358,12 +383,13 @@ Example:
         }
     ],
     "Position": [
-        8348.3896484375,
-        0.0,
-        10724.7001953125
+        3193.590087890625,
+        296.7070007324219,
+        6090.56982421875
     ],
     "MaxDistance": 20.0,
-    "MarkerName": "Talk to Steve"
+    "MarkerName": "Talk to Steve",
+    "ShowDistance": 1
 }
 ```
 ***
@@ -372,15 +398,15 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 2,
-    "ObjectiveText": "Kill 10 infected with a sledge hammer",
+    "ObjectiveText": "Kill 10 Infected with a sledgehammer",
     "TimeLimit": -1,
     "Position": [
-        8224.9296875,
-        0.0,
-        10811.0
+        2596.699951171875,
+        306.1000061035156,
+        6378.47021484375
     ],
     "MaxDistance": 150.0,
     "Target": {
@@ -452,10 +478,12 @@ Example:
             "ZmbF_VillagerOld_Base",
             "ZmbF_VillagerOld_LT_Base"
         ],
+        "CountSelfKill": 0,
         "SpecialWeapon": 1,
         "AllowedWeapons": [
             "SledgeHammer"
-        ]
+        ],
+        "ExcludedClassNames": []
     }
 }
 ```
@@ -465,15 +493,15 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 4,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 3,
     "ObjectiveText": "Get to the Village",
     "TimeLimit": -1,
     "Position": [
-        8224.9296875,
-        0.0,
-        10811.0
+        4333.3701171875,
+        311.77899169921877,
+        6299.8798828125
     ],
     "MaxDistance": 20.0,
     "MarkerName": "Get to the Village",
@@ -486,7 +514,7 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 4,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 6,
     "ObjectiveText": "Find the location of the treasure",
@@ -495,9 +523,19 @@ Example:
     "TreasureHunt": {
         "Positions": [
             [
-                8541.4599609375,
-                15.387800216674805,
-                10299.099609375
+                2936.47998046875,
+                350.40399169921877,
+                6369.39013671875
+            ],
+            [
+                3143.35009765625,
+                365.7760009765625,
+                6942.0400390625
+            ],
+            [
+                5233.509765625,
+                290.8810119628906,
+                6246.3701171875
             ]
         ],
         "Items": {
