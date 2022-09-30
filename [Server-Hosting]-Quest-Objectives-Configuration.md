@@ -301,15 +301,15 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 9,
     "ID": 1,
     "ObjectiveType": 9,
     "ObjectiveText": "Bring the VIP to the marked location.",
     "TimeLimit": -1,
     "Position": [
-        8348.3896484375,
-        0.0,
-        10724.7001953125
+        3193.590087890625,
+        296.7070007324219,
+        6090.56982421875
     ],
     "MaxDistance": 20.0,
     "AIVIP": {
@@ -319,7 +319,8 @@ Example:
         "NPCFaction": "Passive",
         "NPCLoadoutFile": "BanditLoadout.json"
     },
-    "MarkerName": "Escort VIP"
+    "MarkerName": "Escort VIP",
+    "ShowDistance": 1
 }
 ```
 ***
