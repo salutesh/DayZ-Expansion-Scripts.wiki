@@ -213,20 +213,18 @@ Can be a positive or negative value!
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 3,
+    "ConfigVersion": 5,
     "ID": 3,
     "Type": 5,
     "Title": "Peter's package",
     "Descriptions": [
         "Oh right, here's what Peter wants. Bring it to him and he will be satisfied. Don't even think about opening the package! Just go and bring it to him.",
         "What are you doing still here? Go to Peter!",
-        "Why did this take so long?..You go what I wanted? ** (He looks at the package in your hands with wide eyes and rips it out of your hands) ** Good!....What? Your way out? Well what should i say but i lied to you. There is no fucking way out from this hell and you will die here as we all. You can have this backpack and try your luck out there. I am sorry i lied to you but we all have to see how we somehow survive here. I wish you good luck out there...you will need it."
+        "Why did this take so long?... You got what I wanted? ** (He looks at the package with wide eyes and rips it out of your hands) ** Good!... What? Your way out? Well what should I say, but I lied to you. There is no fucking way out of this hell, and you will die here as we all. You can have this backpack and try your luck out there. I am sorry I lied to you, but we all have to see how we somehow survive here. I wish you good luck out there... You will need it."
     ],
     "ObjectiveText": "Go back to peter and give him the package from Steve.",
     "PreQuest": 2,
     "FollowUpQuest": -1,
-    "QuestGiverID": 2,
-    "QuestTurnInID": 1,
     "IsAchivement": 0,
     "Repeatable": 0,
     "IsDailyQuest": 0,
@@ -240,7 +238,7 @@ Example configuration JSON file:
     "QuestClassName": "",
     "Objectives": [
         {
-            "ConfigVersion": 1,
+            "ConfigVersion": 9,
             "ID": 2,
             "ObjectiveType": 5,
             "ObjectiveText": "",
@@ -251,24 +249,34 @@ Example configuration JSON file:
     "Rewards": [
         {
             "ClassName": "TaloonBag_Blue",
-            "Amount": 1
+            "Amount": 1,
+            "Attachments": []
         },
         {
             "ClassName": "TaloonBag_Green",
-            "Amount": 1
+            "Amount": 1,
+            "Attachments": []
         },
         {
             "ClassName": "TaloonBag_Orange",
-            "Amount": 1
+            "Amount": 1,
+            "Attachments": []
         },
         {
             "ClassName": "TaloonBag_Violet",
-            "Amount": 1
+            "Amount": 1,
+            "Attachments": []
         }
     ],
     "NeedToSelectReward": 1,
-    "RewardsForGroupOwnerOnly": 0,
-    "HumanityReward": 0
+    "RewardsForGroupOwnerOnly": 1,
+    "HumanityReward": 0,
+    "QuestGiverIDs": [
+        2
+    ],
+    "QuestTurnInIDs": [
+        1
+    ]
 }
 ```
 ***
