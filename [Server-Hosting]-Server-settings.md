@@ -16,6 +16,10 @@ We are also providing various examples which you can see at this link: https://g
 
 - [GeneralSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
 
+- [GarageSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/GarageSettings)
+
+- [HardlineSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Hardline-Settings)
+
 - [LogsSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-LogsSettings)
 
 - [MarketSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MarketSettings)
@@ -31,6 +35,8 @@ We are also providing various examples which you can see at this link: https://g
 - [PartySettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PartySettings)
 
 - [PlayerListSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PlayerListSettings)
+
+- [QuestSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Settings)
 
 - [RaidSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-RaidSettings)
 
