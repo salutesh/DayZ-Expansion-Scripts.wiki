@@ -16,27 +16,34 @@ Contains the current setting version number, **never** change this value unless 
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 Enable/Disable the garage system and its moudles.
 
 ### `"GarageMode"`
 Enum.
 
 0 - Territory Mode: Player needs to be a member/owner of a territory to store/retrieve vehicles on garage points.
+
 1 - Personal Mode: Player can store/retrieve vehicles without any requirement on garage access points.
 
 ### `"GarageStoreMode"`
 Enum.
 
 0 - Personal Mode: Only players can store there vehicles.
+
 1 - Shared Mode: All territory members can store a vehicles if the vehicle owner was a member.
+
 2 - Tyrannical Mode: Only the territory owner and moderators can store vehicles of territory members.
 
 ### `"GarageRetrieveMode"`
 Enum.
 
 0 - Personal Mode: Only players can retrieve there vehicles.
+
 1 - Shared Mode: All territory members can retrieve vehicles if the vehicle was stored by a territory member.
+
 2 - Tyrannical Mode: Only the territory owner and moderators can retrieve vehicles if the vehicle was stored by a territory member.
 
 ### `"MaxStorableVehicles"`
@@ -60,21 +67,27 @@ Vehicles that have been stored outside of this range dont get displayed in the m
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 Allow vehicles to be stored with there cargo items. This does not include the vehicles attachments as these get always stored by default.
 
 ### `"UseVirtualStorageForCargo"`
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 Normally, for if CanStoreWithCargo is enabled the cargo items of the vehicle are transferred to a hidden placeholder in the world, so that `count_in_cargo="1"` still works. When this setting is enabled, the cargo items are stored in the entity storage with the vehicle instead.
 
 ### `"NeedKeyToStore"`
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 A car key needs to be bound to the vehicle to store it the garage.
 
 ### `"EntityWhitelist"`
@@ -85,24 +98,32 @@ List of the entity class names that can be used as garage access point. The acti
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 If the expansion group mod is loaded the virtual garage includes some additional features that can be enabled/disabled here.
 
 ### `"GroupStoreMode"`
 Enum.
+
 0 - Group members can only store vehicles of other group members.
+
 1 - Group members can only retrieve vehicles of other group members.
+
 2 - Group members can store and retrieve vehicles of other group members.
 
 ### `"EnableMarketFeatures"`
 Bool.
 
 0 - Disable
+
 1 - Enable
+
 If the expansion market mod is loaded the virtual garage includes some additional features that can be enabled/disabled here.
 
 ### `"StorePricePercent"`
 Float.
+
 Controls the price percantage value for storing a vehicle. The base price is always the max. buy price of the vehicle in the expansion market settings. StaticStorePrice setting value need to be 0.
 
 ### `"StaticStorePrice"`
@@ -115,8 +136,10 @@ is deployed within a territory. The parking meter can be upgraded and depending 
 
 ### `"MaxStorableTier1 - MaxStorableTier3"`
 Integer.
+
 Controls how many vehicles can be stored in the territory garage by the territory members when the certain upgrade is installed.
 
 ### `"MaxRangeTier1- MaxRangeTier3"`
 Float.
+
 Controls the detection range within the parking meter detects vehicles that can be stored in the territory garage by the territory members when the certain upgrade is installed.
