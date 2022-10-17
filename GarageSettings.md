@@ -139,7 +139,7 @@ Integer.
 
 Controls how many vehicles can be stored in the territory garage by the territory members when the certain upgrade is installed.
 
-### `"MaxRangeTier1- MaxRangeTier3"`
+### `"MaxRangeTier1 - MaxRangeTier3"`
 Float.
 
 Controls the detection range within the parking meter detects vehicles that can be stored in the territory garage by the territory members when the certain upgrade is installed.
