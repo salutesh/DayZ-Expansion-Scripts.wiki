@@ -158,6 +158,21 @@ Float. How long of an invulnerability window is granted during desync.
 ### `"DamagedEngineStartupChancePercent"`
 Float. Likelyhood of being able to start a damaged (50% health) engine. Gradually approaches this value when the engine is no longer 100% health, and then gradually approaches zero as engine health gets lower than 50%. The transition is linear if startup chance is equal to 50%, and follows a power curve otherwise.
 
+### `"EnableVehicleCovers"`
+Bool. Enable covering vehicles with a camonet. Not only conceals the vehicle, but also good for server performance since the covered vehicle has no physics.
+
+### `"AllowCoveringDEVehicles"`
+Bool. Allow covering vehicles spawned by dynamic CE events (e.g. events.xml). Note that you should set nominal and min to zero in your events.xml files before enabling this, or each covered vehicle can respawn!
+
+### `"UseVirtualStorageForCoverCargo"`
+Bool. Instead of keeping items in cargo on the covered vehicle, they are saved to virtual storage and completely removed from the game world (will be restored when the vehicle is uncovered). May be good for server performance, but loot that is marked `count_in_cargo="1"` will be able to respawn.
+
+### `"VehicleAutoCoverTimeSeconds"`
+Float. Time in seconds until a vehicle which engine is not running and without driver or passengers will be automatically covered. Note that vehicles spawned by events.xml will not be automatically covered (see above), you can manually cover it once though which will remove it from the event spawner, after which it will be included for automatic covering.
+
+### `"VehicleAutoCoverRequireCamonet"`
+Bool. Require an attached camonet on the vehicle for autocover.
+
 ### `"VehiclesConfig"`
 Array. A list of classnames (vehicles) and their config for player attachment
 
