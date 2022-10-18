@@ -202,7 +202,7 @@ Integer.
 ### `"EnableVirtualStorage"`
 Bool.
 
-Instead of keeping items as attachments or in cargo of containers, they are saved to virtual storage and completely removed from the game world when the container is closed (will be restored when the container is opened). May be good for server performance, but loot that is marked `count_in_cargo="1"` will be able to respawn. Supports containers (e.g. barrels, wooden crate, sea chest, Expansion safe) and vanilla tents (only when locking/unlocking). Containers that are not openable/closable will show a "store/restore contents" action.
+Instead of keeping items as attachments or in cargo of containers, they are saved to virtual storage and completely removed from the game world when the container is closed (will be restored when the container is opened). May be good for server performance, but loot that is marked `count_in_cargo="1"` will be able to respawn. Supports most containers (e.g. barrels, wooden crate, sea chest, Expansion safe) and vanilla tents (only when locking/unlocking). Containers that are not openable/closable or modded items that act as containers will show a "store/restore contents" action.
 
 ### `"VirtualStorageExcludedContainers"`
 String array.
