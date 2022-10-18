@@ -21,6 +21,9 @@ Bool.
 
 Enable/Disable the garage system and its moudles.
 
+### `"AllowStoringDEVehicles"`
+Bool. Allow storing vehicles spawned by dynamic CE events (e.g. events.xml). Note that you should set nominal and min to zero in your events.xml files before enabling this, or each stored vehicle can respawn!
+
 ### `"GarageMode"`
 Enum.
 
