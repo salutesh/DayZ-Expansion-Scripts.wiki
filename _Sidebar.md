@@ -14,6 +14,8 @@
 
 - [DebugSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DebugSettings)
 
+- [GarageSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/GarageSettings)
+
 - [GeneralSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
 
 - [LogsSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-LogsSettings)
