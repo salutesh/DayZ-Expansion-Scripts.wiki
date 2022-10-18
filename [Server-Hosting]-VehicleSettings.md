@@ -168,7 +168,7 @@ Bool. Allow covering vehicles spawned by dynamic CE events (e.g. events.xml). No
 Bool. Instead of keeping items in cargo on the covered vehicle, they are saved to virtual storage and completely removed from the game world (will be restored when the vehicle is uncovered). May be good for server performance, but loot that is marked `count_in_cargo="1"` will be able to respawn.
 
 ### `"VehicleAutoCoverTimeSeconds"`
-Float. Time in seconds until a vehicle which engine is not running and without driver or passengers will be automatically covered. Note that vehicles spawned by events.xml will not be automatically covered (see above), you can manually cover it once though which will remove it from the event spawner, after which it will be included for automatic covering.
+Float. Time in seconds until a vehicle which engine is not running and without driver or passengers will be automatically covered. Note that vehicles spawned by events.xml will not be automatically covered (see above), you can manually cover it once though which will remove it from the event spawner, after which it will be included in automatic covering.
 
 ### `"VehicleAutoCoverRequireCamonet"`
 Bool. Require an attached camonet on the vehicle for autocover.
