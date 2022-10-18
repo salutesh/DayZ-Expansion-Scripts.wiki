@@ -199,6 +199,16 @@ Integer.
 - 1 = The player will be able to create a territory to protect his base.
 - 2 = The player will be able to create a territory to protect his base but he won't be able to customize his flag from the flag menu.
 
+### `"EnableVirtualStorage"`
+Bool.
+
+Instead of keeping items as attachments or in cargo of containers, they are saved to virtual storage and completely removed from the game world when the container is closed (will be restored when the container is opened). May be good for server performance, but loot that is marked `count_in_cargo="1"` will be able to respawn. Supports containers (e.g. barrels, wooden crate, sea chest, Expansion safe) and vanilla tents (only when locking/unlocking). Containers that are not openable/closable will show a "store/restore contents" action.
+
+### `"VirtualStorageExcludedContainers"`
+String array.
+
+List classnames that you want to exclude from virtual storage (if enabled, see above) here.
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/BaseBuildingSettings.json
