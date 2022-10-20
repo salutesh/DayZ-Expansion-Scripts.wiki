@@ -60,12 +60,6 @@ Float.
 Max. distance in meters within the the garage access points detects world vehicles.
 Vehicles standing outside of this range dont get displayed in the menu.
 
-### `"VehicleSearchRadius"`
-Float.
-
-Max. distance in meters within the the garage access points detects stored vehicles.
-Vehicles that have been stored outside of this range dont get displayed in the menu.
-
 ### `"CanStoreWithCargo"`
 Bool.
 
