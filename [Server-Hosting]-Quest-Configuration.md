@@ -300,7 +300,7 @@ A Achievement quest will get added to the player on first server connection but 
 Need to have the following parameter values to work as intended:
 ```c
 "PreQuest": -1, //! Make sure the quest has no pre-quest!
-"QuestGiverID": -1, //! Make sure the quest has no quest giver ID!
+"QuestGiverIDs": [], //! Make sure the quest has no quest giver IDs!
 "IsAchivement": 1, //! Make sure the quest is not flagged as achivement quest!
 "Autocomplete": 1, //! Make sure the quest is auto-completed when all quest objectives are completed!
 "IsGroupQuest": 0, //! Make sure the quest is not flagged as group quest!
