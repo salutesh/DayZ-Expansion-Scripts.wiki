@@ -124,6 +124,36 @@ Boolean
 
 Use UTC server time or not for all quest cooldown and reset times.
 
+### `"QuestCooldownTitle"`
+String.
+
+Text that will displayed in the notification title field when a quest is on cooldown.
+
+### `"QuestCooldownText"`
+String.
+
+Text that will displayed in the notification text field when a quest is on cooldown.
+
+### `"QuestNotInGroupTitle"`
+String.
+
+Text that will displayed in the notification title field when a group quest is accepted without beeing in a group.
+
+### `"QuestNotInGroupText"`
+String.
+
+Text that will displayed in the notification text field when a group quest is accepted without beeing in a group.
+
+### `"QuestNotGroupOwnerTitle"`
+String.
+
+Text that will displayed in the notification title field when a group quest is accepted/turned-in and the player is not the group owner.
+
+### `"QuestNotGroupOwnerText"`
+String.
+
+Text that will displayed in the notification text field when a group quest is accepted/turned-in and the player is not the group ownerp.
+
 ### `"GroupQuestMode"`
 Integer.
 
