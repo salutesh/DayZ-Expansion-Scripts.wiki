@@ -157,8 +157,10 @@ Text that will displayed in the notification text field when a group quest is ac
 ### `"GroupQuestMode"`
 Integer.
 
-0 - Only group owners can accept and turn-in group quests. 
+0 - Only group owners can accept and turn-in group quests.
+
 1 - Only group owner can turn-in group quest but all group members can accept them.
+
 2 - All group members can accept and turn-in group quests.
 
 ***
