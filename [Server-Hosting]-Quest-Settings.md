@@ -124,11 +124,18 @@ Boolean
 
 Use UTC server time or not for all quest cooldown and reset times.
 
+### `"GroupQuestMode"`
+Integer.
+
+0 - Only group owners can accept and turn-in group quests. 
+1 - Only group owner can turn-in group quest but all group members can accept them.
+2 - All group members can accept and turn-in group quests.
+
 ***
 Example:
 ```json
 {
-    "m_Version": 2,
+    "m_Version": 4,
     "EnableQuests": 1,
     "EnableQuestLogTab": 1,
     "CreateQuestNPCMarkers": 1,
@@ -151,6 +158,13 @@ Example:
     "WeeklyQuestResteMinute": 0,
     "DailyQuestResetHour": 8,
     "DailyQuestResetMinute": 0,
-    "UseUTCTime": 0
+    "UseUTCTime": 0,
+    "QuestCooldownTitle": "Quest Cooldown",
+    "QuestCooldownText": "This quest is still on cooldown! Come back in %1",
+    "QuestNotInGroupTitle": "Group Quest",
+    "QuestNotInGroupText": "Group quests can only accepted while in a group!",
+    "QuestNotGroupOwnerTitle": "Group Quest",
+    "QuestNotGroupOwnerText": "Only a group owner can accept and turn-in group quest!",
+    "GroupQuestMode": 1
 }
 ```
