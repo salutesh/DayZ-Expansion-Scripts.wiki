@@ -19,18 +19,9 @@ Make sure this ID is different for every single quest.
 Integer.
 
 Quest type from ExpansionQuestType enumeration.
-Make sure the quest type is the same as the main objective type of the quest.
+Only use type 1 for all quest.
 ```
-NONE = 1
-TARGET = 2
-TRAVEL = 3
-COLLECT = 4
-DELIVERY = 5
-TREASUREHUNT = 6
-AIPATROL = 7
-AICAMP = 8
-AIVIP = 9
-ACTION = 10
+NORMAL= 1
 ```
 
 ### `"Title"`
