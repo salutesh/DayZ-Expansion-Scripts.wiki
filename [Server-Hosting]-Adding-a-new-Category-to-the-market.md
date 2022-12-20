@@ -9,10 +9,11 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Market` and create a fi
 In this file add the following lines:
 ```json
 {
-    "m_Version": 9,
+    "m_Version": 12,
     "DisplayName": "My Category Name Players Will See",
     "Icon": "Deliver",
     "Color": "FBFCFEFF",
+    "IsExchange": 0,
     "InitStockPercent": 75.0,
     "Items": [
         {
