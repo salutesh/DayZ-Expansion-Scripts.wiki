@@ -13,10 +13,11 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Market` and open `MyCat
 The file you wish to modify should be similar to this example but with more items in it:
 ```json
 {
-    "m_Version": 9,
+    "m_Version": 12,
     "DisplayName": "My Category Name",
     "Icon": "Deliver",
     "Color": "FBFCFEFF",
+    "IsExchange": 0,
     "InitStockPercent": 75.0,
     "Items": [
         {
@@ -58,12 +59,12 @@ All you need to add in this file to have your new item in the **Market** are the
     "ClassName": "MyItem_ClassName",
     "MaxPriceThreshold": 2000,
     "MinPriceThreshold": 1000,
-    "SellPricePercent": -1,
+    "SellPricePercent": -1,    <== from 0.0 (0%) to 1.0 (100%). -1 mean it will use the GLOBAL sell price which will be in your traderzone json file
     "MaxStockThreshold": 100,  <== To make this item have a static stock, have this number equal (the same as) MinStockThreshold
     "MinStockThreshold": 1,
     "QuantityPercent": -1,
     "SpawnAttachments": [
-        "MyAttachments_ClassName", <== if your item doesn't have attachments, simply remove this two lines
+        "MyAttachments_ClassName",  <== if your item doesn't have attachments, simply remove this two lines
         "MyAttachments_ClassName2"  <== remove the comma if it's the last item from your list
     ],
     "Variants": []
@@ -76,15 +77,12 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Traders` and open `MyTr
 
 ```json
 {
-    "m_Version": 7,
+    "m_Version": 10,
     "TraderName": "Weapons",
     "DisplayName": "My Weapon Trader",
     "TraderIcon": "Shotgun",
     "Currencies": [
-        "expansiongoldbar",
-        "expansiongoldnugget",
-        "expansionsilverbar",
-        "expansionsilvernugget"
+        "ExpansionBanknoteEuro"
     ],
     "Categories": ["Assault_Rifles:1","Buttstocks:3"],
     "Items": {
