@@ -7,17 +7,18 @@ need to make some slight adjustments to the Exchange category configuration as w
 
 # Exchange/Currency Settings
 
-To define the values for your currencies, you need to add each currency item that you plan to use to the Exchange category located in your servers profile directory (`YOUR_SERVER_PROFILE_DIRECTORY/ExpansionMod/Market/Exchange.JSON`). Note that you can have several exchanges with different currencies if desired, the only requirement is that each category JSON filename must start with the word "`Exchange`" (without quotes, case insensitive) so it can be recognized by the system.
+The default file containing the currency configured by default is in your `YOUR_SERVER_PROFILE_DIRECTORY/ExpansionMod/Market/Exchange.JSON`. While we recommend to use this file for your currencies you can use any other files with any other names if you want to.
 
-You can define as many currency items as you want/need here. There is no limit.
+To flag a market file as a Exchange file (currency file) all you will have to do is to make sure the setting `IsExchange` is set to 1.
 
-Example: (**Exchange**_Euros.json)
+Then all you will have to do is to configure your items and how much they are worth as shown here:
 ```json
 {
-    "m_Version": 8,
-    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_EXCHANGE",
+    "m_Version": 12,
+    "DisplayName": "My Custom Currencies",
     "Icon": "Deliver",
     "Color": "FBFCFEFF",
+    "IsExchange": 1,
     "InitStockPercent": 75,
     "Items": [
         {
