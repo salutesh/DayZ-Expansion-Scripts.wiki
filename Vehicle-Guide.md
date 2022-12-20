@@ -86,7 +86,7 @@ Showcase video soon.
 
 ### How does it work ?
 
-You can cover your vehicle with a camo net, however some servers might require you to empty your vehicle inventory first (`CanCoverWithCargo`). However, depending on the configuration of the server. Some vehicles might not be coverable at all if they spawned naturally or from a vehicle trader or other modded event like spawned with admin tools. "Natural" vehicles are called "DEvehicles" for Dynamic Event which is what dayz used to spawn vehicles all around the map in vanilla.
+You can cover your vehicle with a camo net, however some servers might require you to empty your vehicle inventory first (`CanCoverWithCargo`). However, depending on the configuration of the server. Some vehicles might not be coverable at all if they spawned naturally or from a vehicle trader or other modded event like spawned with admin tools. "Natural" vehicles are called "DEvehicles" for Dynamic Event which is what dayz use to spawn vehicles all around the map in vanilla.
 If you cant cover one of this vehicles, it might be because `AllowCoveringDEVehicles` isn't enabled.
 
 Vehicles can also be automatically covered after a defined amount of seconds. By default this feature is disabled.
