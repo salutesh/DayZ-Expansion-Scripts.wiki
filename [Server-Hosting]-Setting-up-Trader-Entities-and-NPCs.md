@@ -114,6 +114,7 @@ List of default static trader NPCs:
     ExpansionTraderKeiko
     ExpansionTraderEva
     ExpansionTraderNaomi
+    ExpansionTraderBaty
 
 List of default AI trader NPCs:
 
@@ -147,3 +148,4 @@ List of default AI trader NPCs:
     ExpansionTraderAIKeiko
     ExpansionTraderAIEva
     ExpansionTraderAINaomi
+    ExpansionTraderAIBaty
