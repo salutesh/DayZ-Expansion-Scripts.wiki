@@ -19,7 +19,8 @@ Go to `mpmissions\dayzOffline.<mapname>\expansion\settings` and open the `MapSet
         143.0,
         12466.0
     ],
-    "m_Locked": 0
+    "m_Locked": 0,
+    "m_Persist": 1
 },
 ```
 
@@ -72,6 +73,9 @@ Any admin tools and editors should be able to give you this values. You could go
 ## `m_Locked`
 Not used for server markers as they are not draggable.
 
+## `m_Persist`
+Also not used for server markers. This setting is meant for modders to create non permanent personal (local) markers.
+
 ## Some examples !
 ```json
 {
@@ -88,7 +92,8 @@ Not used for server markers as they are not draggable.
                 143.0,
                 12466.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         },
         {
             "m_UID": "ServerMarker_Trader_Kamenka",
@@ -102,7 +107,8 @@ Not used for server markers as they are not draggable.
                 8.0,
                 2382.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         },
         {
             "m_UID": "ServerMarker_Boats_Kamenka",
@@ -116,7 +122,8 @@ Not used for server markers as they are not draggable.
                 4.0,
                 2027.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         },
         {
             "m_UID": "ServerMarker_Aircrafts_Balota",
@@ -130,7 +137,8 @@ Not used for server markers as they are not draggable.
                 12.0,
                 2436.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         },
         {
             "m_UID": "ServerMarker_Boats_Svetloyarsk",
@@ -144,7 +152,8 @@ Not used for server markers as they are not draggable.
                 6.0,
                 13256.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         },
         {
             "m_UID": "ServerMarker_Trader_Green_Montain",
@@ -158,7 +167,8 @@ Not used for server markers as they are not draggable.
                 405.0,
                 5988.0
             ],
-            "m_Locked": 0
+            "m_Locked": 0,
+            "m_Persist": 1
         }
     ]
 }
