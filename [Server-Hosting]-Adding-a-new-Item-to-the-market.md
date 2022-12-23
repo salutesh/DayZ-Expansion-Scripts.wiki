@@ -116,9 +116,9 @@ The manual (items) solution will always override the automatic (categories) way.
 ```
 
 This numbers mean:
-- 0 = Can only be bought from this trader, but not sold
+- 0 = Player can only Buy
 - 1 = Buy and Sell
-- 2 = Can only be sold to this trader, but not bought
+- 2 = Player can only Sell
 - 3 = Not visible but still available for item customisation (weapons, vests, backpacks) and attachments
 
 ## Automatic way
