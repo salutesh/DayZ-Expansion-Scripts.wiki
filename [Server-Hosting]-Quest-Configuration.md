@@ -161,7 +161,7 @@ Integer.
 How many units/items the player should get of the item.
 
 ### `"Rewards"`
-Array< [ExpansionQuestRewardConfig](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/ExpansionQuestRewardConfig.c) >.
+Array<[ExpansionQuestRewardConfig](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/ExpansionQuestRewardConfig.c)>.
 
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 ```json
