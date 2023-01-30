@@ -1,3 +1,5 @@
+`WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
+
 A quest always needs different components to get feeded with the right information to process and run the quest as inteded.
 
 1. The quest NPC/s that heads-out or takes-in the quest if the quest is not automaticly completed.
