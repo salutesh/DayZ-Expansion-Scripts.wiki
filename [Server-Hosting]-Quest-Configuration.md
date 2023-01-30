@@ -143,22 +143,6 @@ Mainly used for marker text labels if the Expansion Navigation mod is also loade
 Integer.
 Time in seconds the player has to complete the objective once the objective is active before the quest is failed and cancled.
 
-### `"QuestGiverIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
-
-### `"QuestTurnInIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
-
-### `"PreQuestIDs"`
-Array<Integer>.
-
-Pre-Quest Quest IDs.
-If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
-
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
 
@@ -170,8 +154,10 @@ Quest items that the player will recive when starting the quest. These items get
 }
 ```
 * `"ClassName"`
+String.
 Class name of the quest item.
 * `"Amount"`
+Integer.
 How many units/items the player should get of the item.
 
 ### `"Rewards"`
@@ -180,14 +166,24 @@ Array<ExpansionQuestRewardConfig>.
 Quest rewards that the player will revice when turning in the quest and all objectives are completed.
 ```json
 {
-    "ClassName": "TaloonBag_Blue",
-    "Amount": 1
+  "ClassName": "TaloonBag_Blue",
+  "Amount": 1,
+  "Attachments": [],
+  "HealthPercent": 100
 }
 ```
 * `"ClassName"`
+String.
 Class name of the reward item.
 * `"Amount"`
+Integer.
 How many units/items the player should get of the item.
+* `"Attachments"`
+Array<String>.
+Attachments that will be applied to the main reward item given.
+* `"HealthPercent"`
+Integer.
+The health of the reward item the player will get. Damage is also applied to the attachments when not 100.
 
 ### `"NeedToSelectReward"`
 Boolean.
@@ -199,12 +195,37 @@ Boolean.
 
 If enabled and the quest is a group quest only the group owner (quest owner) will recive the rewards added to the Rewards array.
 
-### `"HumanityReward"`
+### `"QuestGiverIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
+
+### `"QuestTurnInIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
+
+### `"QuestColor"`
+Integer.
+Main color of the quest that will be used to display it in the menus and quest HUD.
+
+### `"ReputationReward"`
 Integer.
 
-Only used if the Hardline mod is loaded and the "UseHumanity" setting in the HardlineSettings.JSON is enabled.
-Humanity reward the quest players will recive on quest completion. 
-Can be a positive or negative value!
+Only used if the Hardline mod is loaded and the "UseReputation" setting in the HardlineSettings.JSON is enabled.
+Reputation reward the quest players will recive on quest completion.
+
+### `"ReputationRequirement"`
+Integer.
+
+Only used if the Hardline mod is loaded and the "UseReputation" setting in the HardlineSettings.JSON is enabled.
+Reputation points needed to see and accept the quest next to other requirements like completed pre-quests.
+
+### `"PreQuestIDs"`
+Array<Integer>.
+
+Pre-Quest Quest IDs.
+If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
 
 ***
 Example configuration JSON file:
