@@ -101,7 +101,7 @@ This is used for custom scripted quests but is only for advanced quest users tha
 Leave this empty unless you know what you are doing.
 
 ### `"Objectives"`
-Array< ExpansionQuestObjectiveConfigBase >.
+Array<[ExpansionQuestObjectiveConfigBase](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/QuestObjectiveConfigs/ExpansionQuestObjectiveConfigBase.c)>.
 
 Quest objectives that the player needs to complete to complete the whole quest and to get the quest rewards if there is a reward defined.
 Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
@@ -144,7 +144,7 @@ Integer.
 Time in seconds the player has to complete the objective once the objective is active before the quest is failed and cancled.
 
 ### `"QuestItems"`
-Array< ExpansionQuestItemConfig >.
+Array<[ExpansionQuestItemConfig](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/ExpansionQuestItemConfig.c)>.
 
 Quest items that the player will recive when starting the quest. These items get deleted from the quest player/s when the quest is cancled/completed or the player logs out/server restarts. If the player reconnects the items get added back to the quest players as long as the quest is not completed.
 ```json
