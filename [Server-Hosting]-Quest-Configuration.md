@@ -45,27 +45,11 @@ String.
 
 Short objective desctiption text.
 
-### `"PreQuest"`
-Integer.
-
-Pre-Quest Quest ID.
-If this quest requires a other quest to be completed before it can be displayed/accepted add the quast ID of the quest that has to be completed here.
-
 ### `"FollowUpQuest"`
 Integer.
 
 Follow-up Quest ID.
 If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automaticaly shared to the player when he completes the pre-quest.
-
-### `"QuestGiverIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
-
-### `"QuestTurnInIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
 
 ### `"IsAchivement"`
 Bolean.
@@ -102,16 +86,6 @@ Bolean.
 
 Quest is a group quest.
 
-### `"IsBanditQuest"`
-Bolean.
-
-Quest for bandits only
-
-### `"IsHeroQuest"`
-Bolean.
-
-Quest for heros only
-
 ### `"ObjectSetFileName"`
 String.
 
@@ -120,10 +94,34 @@ Add the file name of the .map file that will get loaded without the `.map` exten
 
 The .map file need to be located in the mission directory at: `MISSION.MAPNAME/expansion/quests/objects`.
 
+### `"QuestClassName"`
+String.
+
+This is used for custom scripted quests but is only for advanced quest users that might want to create a scripted quest.
+Leave this empty unless you know what you are doing.
+
 ### `"Objectives"`
 Array<ExpansionQuestObjectiveConfigBase>.
 
 Quest objectives that the player need to complete to get the quest rewards.
+Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
+
+### `"QuestGiverIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
+
+### `"QuestTurnInIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
+
+### `"PreQuestIDs"`
+Array<Integer>.
+
+Pre-Quest Quest IDs.
+If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
+
 ```json
 {
     "ID": 1,
