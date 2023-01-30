@@ -20,7 +20,7 @@ Integer.
 Quest type from ExpansionQuestType enumeration.
 Only use type 1 for all quest.
 ```
-NORMAL= 1
+NORMAL = 1
 ```
 
 ### `"Title"`
