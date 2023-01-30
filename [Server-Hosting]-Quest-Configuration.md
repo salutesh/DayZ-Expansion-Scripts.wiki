@@ -103,7 +103,7 @@ Leave this empty unless you know what you are doing.
 ### `"Objectives"`
 Array<ExpansionQuestObjectiveConfigBase>.
 
-Quest objectives that the player need to complete to get the quest rewards.
+Quest objectives that the player needs to complete to complete the whole quest and to get the quest rewards if there is a reward defined.
 Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
 
 ### `"QuestGiverIDs"`
