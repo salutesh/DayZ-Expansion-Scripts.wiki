@@ -10,7 +10,7 @@ Please note we are not going to teach you how to use this tools.
 - [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - GUI Tool for the Expansion Settings (market, safezone, AI, quests, [...])
 
 # Quest Setup
-- [[Server Hosting] How do Quests Work](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
+- [[Server Hosting] How do Quests Work](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-do-Quests-work%3F!)
 - [[Server Hosting] How to setup the quest system](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-setup-the-quest-system)
 - [[Server Hosting] How to create a Treasure Hunt Quest](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
 - [[Server Hosting] How to create a Delivery Quest](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
