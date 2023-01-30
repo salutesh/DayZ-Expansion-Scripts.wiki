@@ -204,9 +204,9 @@ Can be a positive or negative value!
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 5,
+    "ConfigVersion": 7,
     "ID": 3,
-    "Type": 5,
+    "Type": 1,
     "Title": "Peter's package",
     "Descriptions": [
         "Oh right, here's what Peter wants. Bring it to him and he will be satisfied. Don't even think about opening the package! Just go and bring it to him.",
@@ -214,7 +214,6 @@ Example configuration JSON file:
         "Why did this take so long?... You got what I wanted? ** (He looks at the package with wide eyes and rips it out of your hands) ** Good!... What? Your way out? Well what should I say, but I lied to you. There is no fucking way out of this hell, and you will die here as we all. You can have this backpack and try your luck out there. I am sorry I lied to you, but we all have to see how we somehow survive here. I wish you good luck out there... You will need it."
     ],
     "ObjectiveText": "Go back to peter and give him the package from Steve.",
-    "PreQuest": 2,
     "FollowUpQuest": -1,
     "IsAchivement": 0,
     "Repeatable": 0,
@@ -223,13 +222,11 @@ Example configuration JSON file:
     "CancelQuestOnPlayerDeath": 0,
     "Autocomplete": 0,
     "IsGroupQuest": 0,
-    "IsBanditQuest": 0,
-    "IsHeroQuest": 0,
     "ObjectSetFileName": "",
     "QuestClassName": "",
     "Objectives": [
         {
-            "ConfigVersion": 9,
+            "ConfigVersion": 0,
             "ID": 2,
             "ObjectiveType": 5,
             "ObjectiveText": "",
@@ -241,32 +238,42 @@ Example configuration JSON file:
         {
             "ClassName": "TaloonBag_Blue",
             "Amount": 1,
-            "Attachments": []
+            "Attachments": [],
+            "HealthPercent": 100
         },
         {
             "ClassName": "TaloonBag_Green",
             "Amount": 1,
-            "Attachments": []
+            "Attachments": [],
+            "HealthPercent": 100
         },
         {
             "ClassName": "TaloonBag_Orange",
             "Amount": 1,
-            "Attachments": []
+            "Attachments": [],
+            "HealthPercent": 100
         },
         {
             "ClassName": "TaloonBag_Violet",
             "Amount": 1,
-            "Attachments": []
+            "Attachments": [],
+            "HealthPercent": 100
         }
     ],
     "NeedToSelectReward": 1,
     "RewardsForGroupOwnerOnly": 1,
-    "HumanityReward": 0,
     "QuestGiverIDs": [
         2
     ],
     "QuestTurnInIDs": [
         1
+    ],
+    "QuestColor": 0,
+    "ReputationReward": 0,
+    "ReputationRequirement": -1,
+    "PreQuestIDs": [
+        2,
+        0
     ]
 }
 ```
