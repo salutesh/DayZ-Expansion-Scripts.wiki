@@ -5,7 +5,7 @@ You can name a quest configuration file to what ever you want as long as it has 
 ### `"ConfigVersion"`
 Integer.
 
-Current config file verstion. NEVER CHANGE THIS!
+Current config file version. NEVER CHANGE THIS!
 
 ### `"ID"`
 Integer.
