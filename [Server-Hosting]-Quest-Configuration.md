@@ -1,5 +1,3 @@
-`WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
-
 ## File Information:
 You can name a quest configuration file to what ever you want as long as it has the .json file extention and is placed in the quest configurations folder it will get loaded by the quest system.
 
