@@ -106,29 +106,18 @@ Array<ExpansionQuestObjectiveConfigBase>.
 Quest objectives that the player needs to complete to complete the whole quest and to get the quest rewards if there is a reward defined.
 Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
 
-### `"QuestGiverIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
-
-### `"QuestTurnInIDs"`
-Array<Integer>.
-
-Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
-
-### `"PreQuestIDs"`
-Array<Integer>.
-
-Pre-Quest Quest IDs.
-If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
-
 ```json
 {
-    "ID": 1,
-    "ObjectiveType": 2,
-    "ObjectiveText": ""
+    "ConfigVersion": 0,
+    "ID": 2,
+    "ObjectiveType": 5,
+    "ObjectiveText": "",
+    "TimeLimit": -1
 }
 ```
+* `"ConfigVersion"`
+Integer.
+Same configuration version as used in the quest objective configuration files.
 * `"ID"`
 Integer.
 Objective ID from the objective configuration.
@@ -150,6 +139,25 @@ ACTION = 10
 String.
 Objective text.
 Mainly used for marker text labels if the Expansion Navigation mod is also loaded.
+* `"TimeLimit"`
+Integer.
+Time in seconds the player has to complete the objective once the objective is active before the quest is failed and cancled.
+
+### `"QuestGiverIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will head out the quest.
+
+### `"QuestTurnInIDs"`
+Array<Integer>.
+
+Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn-in the quest when completed.
+
+### `"PreQuestIDs"`
+Array<Integer>.
+
+Pre-Quest Quest IDs.
+If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
 
 ### `"QuestItems"`
 Array<ExpansionQuestItemConfig>.
