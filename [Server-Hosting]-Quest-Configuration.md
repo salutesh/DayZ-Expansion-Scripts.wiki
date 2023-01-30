@@ -108,7 +108,7 @@ Take a look at the [objectives configuration page](https://github.com/salutesh/D
 
 ```json
 {
-    "ConfigVersion": 0,
+    "ConfigVersion": 12,
     "ID": 2,
     "ObjectiveType": 5,
     "ObjectiveText": "",
@@ -253,7 +253,7 @@ Example configuration JSON file:
     "QuestClassName": "",
     "Objectives": [
         {
-            "ConfigVersion": 0,
+            "ConfigVersion": 12,
             "ID": 2,
             "ObjectiveType": 5,
             "ObjectiveText": "",
