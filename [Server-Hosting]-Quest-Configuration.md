@@ -325,7 +325,7 @@ Need to have the following parameter values to work as intended:
 ```c
 "PreQuest": -1, //! Make sure the quest has no pre-quest!
 "QuestGiverIDs": [], //! Make sure the quest has no quest giver IDs!
-"IsAchivement": 1, //! Make sure the quest is not flagged as achivement quest!
+"IsAchivement": 1, //! Make sure the quest is flagged as achivement quest!
 "Autocomplete": 1, //! Make sure the quest is auto-completed when all quest objectives are completed!
 "IsGroupQuest": 0, //! Make sure the quest is not flagged as group quest!
 ```
