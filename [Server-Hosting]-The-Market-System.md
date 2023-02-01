@@ -25,7 +25,7 @@ For more detailed information on all the settings you can change for the market,
 - [[Server Hosting] Market Settings - General](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)
 - [[Server Hosting] Market Settings - Items & Categories](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)  
 - [[Server Hosting] Market Settings - Traders](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
-- [[Server Hosting] Market Settings - TraderZones](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Zones-Settings)
+- [[Server Hosting] Market Settings - TraderZones](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-TraderZones-Settings)
 
 # Market Modding
 - [[Modding] Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
