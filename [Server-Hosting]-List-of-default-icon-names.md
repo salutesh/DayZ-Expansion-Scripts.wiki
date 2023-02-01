@@ -1,4 +1,4 @@
-List of default icon names for use in notifications, map markers, and market menu:
+List of the default **expansion** icon names for any **expansion** settings like market, map market, notification, quests.
 
 ```
 Airdrop
