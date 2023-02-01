@@ -28,7 +28,9 @@ ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHi
 
 `TraderEntityClassName`
 
-This is the entity/NPC class name (in this example ExpansionTraderDenis).
+This is the entity/NPC classname (in this example ExpansionTraderDenis).
+
+Scroll down to see a list of all the **default** expansion trader npc's we provide.
 
 `TraderFileName`
 
@@ -37,9 +39,15 @@ The TraderFileName parameter here needs to be the same as one of the configured 
 For further information, please take a look at our Wiki page about the trader settings:
 https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings
 
+![trader file name showcase](https://i.imgur.com/zYueOVN.png)
+
 `Position`
 
 Either a single position vector or a list of vectors (delimited by commas `,`) aka waypoints. **Waypoints will only work if the entity is an AI trader.**
+
+Reminder, dayz 3d world use the **Y** axis as the height/elevation axis. Use tools such as dayz editor, community online tools, vanilla plus plus admin tools to get this 3d positions.
+
+![](https://cdn.q.st-hatena.com/questions/1374502615.png)
 
 `Orientation`
 
