@@ -14,16 +14,53 @@ String.
 
 Display name of the trader that will be displayed on the top of the market menu when using this trader.
 
+You can use **Localized** strings `#STR_BLABLA` or raw text `Hello World !`. Here are two examples:
+
+```json
+"DisplayName": "#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS",
+```
+```json
+"DisplayName": "Vehicle Parts",
+```
+
+### `"MinRequiredReputation"` - Only if you have Expansion Hardline !
+Integer.
+
+The Minimum Reputation Required from the **player** to be able to interact with this trader.
+
+```json
+"MinRequiredReputation": 0,
+```
+
+### `"MaxRequiredReputation"` - Only if you have Expansion Hardline !
+Integer.
+
+The Maximum Reputation Required from the **player** to be able to interact with this trader.
+
+```json
+"MaxRequiredReputation": 2147483647,
+```
+
 ### `"TraderIcon"`
 String.
 
 Icon of the trader that will be displayed on the top of the market menu when using this trader, see [List of default icon names](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-List-of-default-icon-names).
 
+```json
+"TraderIcon": "Gas",
+```
+
 ### `"Currencies"`
 Array [String].
 
-Class names of the currency items this trader will accept. Needs to be a valid currency item with a configuration in
-an Exchange market category (ExpansionMod\Market\Exchange.JSON).
+Classnames of the currencies this trader will accept. This currencies will need to be first configured in your **Market** folder. For more informations please read this guide: https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies
+
+```json
+"Currencies": [
+    "expansionbanknotehryvnia",
+    "expansionbanknoteeuro"
+],
+```
 
 ### `"Categories"`
 Array [String].
