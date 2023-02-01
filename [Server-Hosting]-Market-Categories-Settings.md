@@ -12,22 +12,54 @@ String.
 
 Display name of the market category that will be used within the market menu.
 
+You can use **Localized** strings `#STR_BLABLA` or raw text `Hello World !`. Here are two examples:
+
+```json
+"DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_AMMOBOXES",
+```
+```json
+"DisplayName": "Ammo Boxes",
+```
+
 ### `"Icon"`
 String.
 
-Icon of the category that will be displayed. You can find a list of valid icon names at https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/How-to-configure-the-Expansion-Map-Markers#m_iconname
+Icon of the category that will be displayed. You can find a list of valid icon names at https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-List-of-default-icon-names
+
+```json
+"Icon": "Deliver",
+```
 
 ### `"Color"`
 String.
 
-The Hex color code for this category.
+The **Hex color code** for this category.
 
-https://www.color-hex.com/ (without the # )
+You can find many online tools and softwares to find the desired color like this website for example https://www.color-hex.com/ (without the # )
+
+```json
+"Color": "FBFCFEFF",
+```
+
+### `"IsExchange"`
+Bool.
+
+Is this category (this file) used for any type of currencies players will use to buy and sell items.
+
+Keep in mind enabling this setting (to 1) will make ALL the items in this file flagged as currency items. Make sure this file contain **only** currency items.
+
+```json
+"IsExchange": 0,
+```
 
 ### `"InitStockPercent"`
 Float.
 
-Percentage of max stock that each item will be initialized to in each zone on first server start (will only take effect for new zone files or zone files that did not have the item yet, or if you remove the item's existing entry from the existing zone file).
+`Percentage of max stock` that each item will be initialized to in each zone on first server start (will only take effect for new zone files or zone files that did not have the item yet, or if you remove the item's existing entry from the existing zone file).
+
+```json
+"InitStockPercent": 75.0,
+```
 
 ### `"Items"`
 Array of items.
@@ -48,6 +80,65 @@ If you have for example different color variations for an item, then you can add
 If you want an item to have static (infinite) stock, set both `MinStockThreshold` and `MaxStockThreshold` to 1.
 
 If you want an item to have static price, set both `MinPriceThreshold` and `MaxPriceThreshold` to the same value.
+
+a few examples:
+
+```json
+{
+    "ClassName": "ammobox_00buck_10rnd",
+    "MaxPriceThreshold": 80,
+    "MinPriceThreshold": 40,
+    "SellPricePercent": -1.0,
+    "MaxStockThreshold": 250,
+    "MinStockThreshold": 1,
+    "QuantityPercent": -1,
+    "SpawnAttachments": [],
+    "Variants": []
+},
+```
+```json
+{
+    "ClassName": "childbag_red",
+    "MaxPriceThreshold": 40,
+    "MinPriceThreshold": 20,
+    "SellPricePercent": -1.0,
+    "MaxStockThreshold": 100,
+    "MinStockThreshold": 1,
+    "QuantityPercent": -1,
+    "SpawnAttachments": [],
+    "Variants": [
+        "childbag_blue",
+        "childbag_green"
+    ]
+},
+{
+    "ClassName": "childbag_green",
+    "MaxPriceThreshold": 50,
+    "MinPriceThreshold": 25,
+    "SellPricePercent": -1.0,
+    "MaxStockThreshold": 100,
+    "MinStockThreshold": 1,
+    "QuantityPercent": -1,
+    "SpawnAttachments": [],
+    "Variants": []
+},
+```
+```json
+{
+    "ClassName": "fal",
+    "MaxPriceThreshold": 2000,
+    "MinPriceThreshold": 1700,
+    "SellPricePercent": -1.0,
+    "MaxStockThreshold": 100,
+    "MinStockThreshold": 1,
+    "QuantityPercent": -1,
+    "SpawnAttachments": [
+        "fal_oebttstck",
+        "mag_fal_20rnd"
+    ],
+    "Variants": []
+},
+```
 
 # Raw files
 
