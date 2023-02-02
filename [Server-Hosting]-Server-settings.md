@@ -10,9 +10,9 @@ We are also providing various **examples** which you can see at this link: https
 
 - [BookSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
 
-- ChatSettings - Not yet available
+- [ChatSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-ChatSettings)
 
-- DamageSystemSettings - Not yet available
+- [DamageSystemSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DamageSystemSettings)
 
 - [DebugSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DebugSettings)
 
