@@ -1,4 +1,9 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
+***
+
+### `"m_Version"`
+Integer.
 
 Contains the current setting version number, **never** change this value unless you _really_ know what you are doing as it's used internally for automatic conversion of old settings whenever we change something.
 
@@ -21,27 +26,30 @@ Bool.
 - 1 = It will enable the transport chat. The transport chat allow players to talk to anyone inside the same vehicle than you.
 
 ### `"ChatColors"`
-Key-Value pairs for chat colors.
+Array<String, String>.
 
-### `"SystemChatColor"`
-String. Chat color of the System side chat
+A list of **Hex colors** for each chat channels. The first part of the setting is the name of the chat channel we want to target and the second part it's new color.
 
-### `"AdminChatColor"`
-String. Chat color of the System admin chat
+```json
+"MyChannel_ChatColor": "EB45EBFF",
+```
 
-### `"GlobalChatColor"`
-String. Chat color of the System global chat
+You can find many online tools and softwares to find the desired color like this website for example https://www.color-hex.com/ (without the # )
 
-### `"DirectChatColor"`
-String. Chat color of the System direct (local) chat
+```json
+"SystemChatColor": "EB45EBFF",
+"AdminChatColor": "FF392BFF",
+"GlobalChatColor": "58C3FFFF",
+"DirectChatColor": "FFFFFFFF",
+"TransportChatColor": "FFCE09FF",
+"PartyChatColor": "0AFA7AFF",
+"TransmitterChatColor": "F9FF49FF"
+```
 
-### `"PartyChatColor"`
-String. Chat color of the System party chat
-
-### `"TransmitterChatColor"`
-String. Chat color of the System Transmitter (PE announcer) chat
-
-The format for all chat colors is hexadecimal RRGGBBAA, hexadecimal RGBA, or decimal R G B A with range 0-255 (alpha is optional in all cases).
-
-You can use this site to generate the hex color values for these settings: https://color.adobe.com/de/create/color-wheel
-(if you want alpha transparency, you have to add it manually after the first six digits)
+- SystemChatColor: When the **SERVER** is writting a message - Everyone can see this channel
+- AdminChatColor: When a **ADMIN** is writting a message - Everyone can see this channel
+- GlobalChatColor: When someone is writting a server wide (global) message.
+- DirectChatColor: The "local" chat, this chat is the default channel dayz provide.
+- TransportChatColor: When a player in the same vehicle than you is writting.
+- PartyChatColor: When a player from your group is writting. - Only if you have Expansion Party !
+- TransmitterChatColor: When a player is using PE in a town and you are in the area.
