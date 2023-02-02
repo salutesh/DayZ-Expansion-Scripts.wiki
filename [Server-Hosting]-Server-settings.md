@@ -16,7 +16,7 @@ We are also providing various **examples** which you can see at this link: https
 
 - [DebugSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DebugSettings)
 
-- GarageSettings - Not yet available
+- [GarageSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/GarageSettings)
 
 - [GeneralSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
 
