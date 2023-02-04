@@ -22,91 +22,114 @@ The hierarchy of the mod we have provided looks like this.
 
 ## config.cpp
 ```cpp
-	class CfgPatches
+class CfgPatches
+{
+	class ExpansionFlagSample
 	{
-		class ExpansionFlagSample
-		{
-			units[] = {};
-			weapons[] = {};
-			requiredVersion = 0.1;
-			requiredAddons[] = {"DZ_Data", "DayZExpansion_BaseBuilding_Scripts"};
-		};
+		units[] = {};
+		weapons[] = {};
+		requiredVersion = 0.1;
+		requiredAddons[] = {"DZ_Characters_Tops", "DZ_Gear_Camping"};
 	};
-	class CfgMods
+};
+class CfgMods
+{
+	class ExpansionFlagSample
 	{
-		class ExpansionFlagSample
+		dir = "ExpansionFlagSample";
+		picture = "";
+		action = "";
+		hideName = 1;
+		hidePicture = 1;
+		name = "ExpansionFlagSample";
+		credits = "ExpansionModTeam";
+		author = "ExpansionModTeam";
+		authorID = "0";
+		version = "1.0";
+		extra = 0;
+		type = "mod";
+		dependencies[] = {"Game"};
+		class defs
 		{
-			dir = "ExpansionFlagSample";
-			picture = "";
-			action = "";
-			hideName = 1;
-			hidePicture = 1;
-			name = "ExpansionFlagSample";
-			credits = "Not A Banana";
-			author = "Not A Banana";
-			authorID = "0";
-			version = "1.0";
-			extra = 0;
-			type = "mod";
-			dependencies[] = {"Game"};
-			class defs
+			class gameScriptModule
 			{
-				class gameScriptModule
-				{
-					value = "";
-					files[] = {"ExpansionFlagSample/scripts/3_Game"};
-				};
+				value = "";
+				files[] = {"ExpansionFlagSample/scripts/3_Game"};
 			};
 		};
 	};
-	//! Flag cloth item
-	class CfgVehicles
+};
+class CfgVehicles
+{
+	// config for the flag item
+	class Flag_Base;
+	class Expansion_Flag_BohemiaInteractive: Flag_Base
 	{
-		class Flag_Base;
-		class Expansion_Flag_BohemiaInteractive: Flag_Base
+		scope=2;
+		hiddenSelectionsTextures[]=
 		{
-			scope=2;
-			hiddenSelectionsTextures[]=
-			{
-				"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa"
-			};
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa"
+		};
+		color="Expansion_BohemiaInteractive"; // for armbands - optional
+	};
+
+	// config for the flag armband item - optional
+	class Armband_ColorBase;
+	class Expansion_Armband_BohemiaInteractive: Armband_ColorBase
+	{
+		scope=2;
+		visibilityModifier=0.94999999;
+		color="Expansion_BohemiaInteractive";
+		hiddenSelectionsTextures[]=
+		{
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa",
+			"\ExpansionFlagSample\data\flag_bohemiainteractive_co.paa"
 		};
 	};
+};
 ```
 ## FlagSample.c
 To add a flag texture you need to add the following lines and modifications to your mod within the game script module (3_Game):
 ```c
-	modded class ExpansionFlagTextures
+
+modded class ExpansionFlagTextures
+{
+	override void Load()
 	{
-		override void Load()
-		{
-			super.Load();
-			// This is where you want to add or remove flags !
-			Add("<path to flag texture>", "Flag Example 1");
-		};
+		super.Load();
+		// This is where you want to add or remove flags !
+		Add("<path to flag texture>", "Flag Example 1");
 	};
+};
 ```
 To add a flag you need to add the following line:
 ```c
-	Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
+Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
 ```
 If you want to remove a flag that is arleady added by expansion you will need to add the following line to that modification:
 ```c
-	Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
+Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 ```
 This is an example for adding 2 new flags and remove the expansion logo flag from the expansion mod:
 ```c
-	modded class ExpansionFlagTextures
+modded class ExpansionFlagTextures
+{
+	override void Load()
 	{
-		override void Load()
-		{
-			super.Load();
-			// This is where you want to add or remove flags !
-			Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
-			Add("ModName\\data\\flag_name2_co.paa", "MyFlagName2");
-			Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
-		};
+		super.Load();
+		// This is where you want to add or remove flags !
+		Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
+		Add("ModName\\data\\flag_name2_co.paa", "MyFlagName2");
+		Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 	};
+};
 ```
 ## Flag dimensions
 
