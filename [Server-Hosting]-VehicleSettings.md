@@ -79,12 +79,6 @@ Bool.
 - 0 = rotors of helicopters can't be damaged.
 - 1 = rotors of helicopters can be damaged and will spin if destroy making the helicopters almost unusable.
 
-### `"PlayerAttachment"`
-Bool.
-
-- 0 = Players will fall and take damage like in vanilla.
-- 1 = Allow players to stay on moving objects like cars, helicopters, planes or boats.
-
 ### `"Towing"`
 Bool.
 
