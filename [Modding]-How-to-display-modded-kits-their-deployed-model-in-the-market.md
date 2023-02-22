@@ -41,6 +41,10 @@ class CfgVehicles
 	{
 		//! your kit config
 	};
+	class MyCustomItem_Kit: Inventory_Base // also possible
+	{
+		//! your kit config
+	};
 	class MyCustomItem: Inventory_Base
 	{
 		//! your item config
