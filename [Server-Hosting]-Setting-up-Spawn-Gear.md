@@ -6,6 +6,12 @@ Go to `DayZServer\ServerProfile (or config)\ExpansionMod\Settings` and open the 
 
 ![Expansion Server Settings Path](https://i.imgur.com/aA6Ipod.png)
 
+## What is Spawn Gear good for ?
+
+SpawnGear is meant for server looking to spawn always the same items on a new player. For example food and water. It also allow to spawn random clothing (in no particular order).
+
+SpawnGear is NOT for random presets of items/clothing. If you are looking to make players spawn with a set theme behind each presets use the **Loadout** system at the end of the file.
+
 # Clothings
 
 Inside this file you should have something similar at the top of this file
