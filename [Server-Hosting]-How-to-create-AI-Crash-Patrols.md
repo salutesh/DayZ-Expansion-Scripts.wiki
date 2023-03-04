@@ -118,6 +118,13 @@ This setting allows you to make each of your waypoints randomized in a radius de
 ### `Chance`
 Spawn chance for this patrol as a value between 0.0 (0%) and 1.0 (100%).
 
+### `WaypointInterpolation`
+If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
+
+To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
+
+![Curve interpolation](https://i.imgur.com/dI8thJg.png)
+
 ### `DespawnTime`
 How long will it take for the patrol to despawn if no players are in MaxDistRadius.
 
@@ -129,15 +136,8 @@ How long until this patrol can respawn?
 - If set to -1 they won't respawn
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
-### `WaypointInterpolation`
-If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
-
-To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
-
-![Curve interpolation](https://i.imgur.com/dI8thJg.png)
-
-### `Waypoints`
-A list of positions the patrols will have to go to.
+### `Classname`
+The **scripted** Object to spawn onto
 
 ___
 
