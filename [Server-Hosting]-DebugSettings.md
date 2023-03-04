@@ -31,6 +31,11 @@ Integer.
 - 1 = CREATE
 - 2 = CREATE/DESTROY
 
+### `"ServerUpdateRateLimit"`
+Integer.
+
+This setting is limiting server script update rate (ServerUpdateRateLimit) per seconds. 
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/DebugSettings.json
