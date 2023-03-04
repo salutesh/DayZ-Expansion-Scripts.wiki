@@ -30,7 +30,7 @@ Each patrol will have the follow config:
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
     "ClassName": "Wreck_UH1Y"
-} <=== without a comma if it's the last waypoint
+} <=== without a comma if it's the last patrol
 ```
 
 ### `Faction`
