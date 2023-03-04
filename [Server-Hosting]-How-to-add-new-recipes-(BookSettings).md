@@ -24,4 +24,4 @@ String. The name to display of this category
 ### `"Results"`
 Array. Contain a list of **crafted** items. The system will automatically find what items need to be combined to craft this item.
 
-Yes this can be used with any items from any mods as long as they are from a crafting 'recipe' (item A + Item B = result)
+Yes this can be used with any items from any mods as long as they are from a crafting 'recipe' (item A + Item B = `result`)
