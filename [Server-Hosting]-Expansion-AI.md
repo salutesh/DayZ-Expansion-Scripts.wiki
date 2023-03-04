@@ -12,8 +12,8 @@ The Expansion Mod AI is the direct follow up of a discontinued mod named "Enfusi
 - [[Server Hosting] How to assign a player to a faction](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction)
 
 # AI Modding
-- [Modding] Adding a new Faction
-- [Modding] Adding a new Formation Group
+- [[Modding] Adding a new Faction](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-new-Faction)
+- [[Modding] Adding a new Formation Group](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-new-Formation-Group)
 
 # Misc
 - [Server Hosting] Community made configs
