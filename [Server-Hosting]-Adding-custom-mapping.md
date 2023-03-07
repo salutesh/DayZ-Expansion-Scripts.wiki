@@ -4,44 +4,14 @@
 You can [spawn objects](#spawning-objects) as well as [remove existing world objects](#removing-objects).
 
 # Requirements:
-DayZ-Editor (recommended)
 
---or--
+**Any tools which can spawn objects, place them and save will work**
 
-COM (Community Offline Mode)
+We recommend to use the [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298).
 
-We will only show how to use COM here though.
+Yes you can also use any other tools which can provide you the position of a object or use any other mapping formats for props and atms (but not for traders, they need to be in our .map format).
 
-# Using COM
-First, make sure to have Expansion COM installed and functional
-[https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-offline-mode](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Setting-up-offline-mode)
-
-## Placing Objects
-Once in game in the offline mode you are able to bring up the COM menu by pressing "U" on your keyboard.
-The menu will show up on the right side of your screen:
-![COT Menu](https://i.imgur.com/a9LJ2W8.jpg)
-
-Click on the first menu button to bring up the Items and Objects spawner menu:
-![COT Menu](https://i.imgur.com/7fSgnx5.jpg)
-
-Select the object you want to spawn in the list and doubleclick with the left mouse button on the position after that
-to place the object on that position:
-![COT Menu](https://i.imgur.com/K02pMDU.jpg)
-
-You can manage and change your placed object in the Object Info menu:
-![COT Menu](https://i.imgur.com/VduEw2o.jpg)
-
-## Export
-Once you have finished the placement of your objects you can export your work with a simple click on the Object Info menu button called "Export":
-![COT Menu](https://i.imgur.com/hqS0Ugt.jpg)
-
-This will copy all the lines to your clipboard.
-
-Make sure you save your work if you want to keep it for later use by pressing the Save button!
-This will create a file on your local drive with all the required information
-(Example: C:\Users\username\Documents\DayZ\CommunityOfflineMode\Scenes\latest.json) so it can be used again in offline mode.
-
-Once you have exported all the lines to your clipboard you will need to add them using `.map` files to your Expansion.WOLDNAME mission to so they work on your server.
+If you use VPP and want to use the VPP Editor, yes you can for example :)
 
 # `.map` files
 
@@ -49,7 +19,7 @@ Expansion loads custom mapping and removals from simple text files with the exte
 
 Create new `.map` file(s) in the directory:
 
-`Expansion.WORLDNAME\expansion\objects`
+`dayzOffline.WORLDNAME\expansion\objects`
 
 Paste in the exported lines. 
 
@@ -77,29 +47,3 @@ Example removing an existing world object:
 ```
 
 First column is the classname of the object preceded by a minus sign ("-") indicating that the object should be removed. The classname can contain a single asterisk ("*") as a placeholder character (e.g. `Land_House_*`). Second column is the position. An optional third column is the radius in meters (default 0.1).
-
-# Troubleshooting
-If you are using an old expansion mission, please **remove** the following lines...
-
-...from the top of your init.c file:
-
-```c
-#include "$CurrentDir:\\mpmissions\\MISSION_NAME_HERE.enoch\\expansion\\ExpansionObjectSpawnTools.c"
-#include "$CurrentDir:\\mpmissions\\MISSION_NAME_HERE\\expansion\\missions\\MissionConstructor.c"
-```
-
-...from inside the `void main()` function:
-
-```c
-	bool loadTraderObjects = false;
-	bool loadTraderNPCs = false;
-
-	string MissionWorldName = "empty";
-	GetGame().GetWorldName(MissionWorldName);
-
-	if (MissionWorldName != "empty")
-	{
-		//! Spawn mission objects and traders
-		FindMissionFiles(MissionWorldName, loadTraderObjects, loadTraderNPCs);
-	}
-```
