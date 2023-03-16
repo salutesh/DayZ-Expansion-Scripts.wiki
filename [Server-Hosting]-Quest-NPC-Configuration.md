@@ -234,37 +234,37 @@ Controls the faction of the NPC. Need to be the faction name.
 Example:
 ```json
 {
-    "ConfigVersion": 1,
+    "ConfigVersion": 4,
     "ID": 1,
-    "ClassName": "ExpansionQuestNpcAIDenis",
+    "ClassName": "ExpansionQuestNPCAIDenis",
     "IsAI": 1,
     "Position": [
-        8584.26953125,
-        14.729999542236329,
-        10511.599609375
+        8573.5400390625,
+        14.803199768066407,
+        10492.900390625
     ],
     "Orientation": [
-        200.0,
+        180.0,
         0.0,
         0.0
     ],
-    "QuestIDs": [
-        1,
-        3,
-        22
-    ],
-    "NPCName": "Peter",
-    "DefaultNPCText": "Hm?",
+    "NPCName": "Survivor Guard",
+    "DefaultNPCText": "Hmm?",
     "Waypoints": [
         [
-            8584.26953125,
-            14.729999542236329,
-            10511.599609375
+            8573.5400390625,
+            14.803199768066407,
+            10492.900390625
         ]
     ],
     "NPCEmoteID": 46,
     "NPCEmoteIsStatic": 0,
-    "NPCLoadoutFile": "NBCLoadout",
-    "IsStatic": 0
+    "NPCLoadoutFile": "SurvivorLoadout",
+    "IsStatic": 0,
+    "NPCInteractionEmoteID": 1,
+    "NPCQuestCancelEmoteID": 60,
+    "NPCQuestStartEmoteID": 58,
+    "NPCQuestCompleteEmoteID": 39,
+    "NPCFaction": "InvincibleObservers"
 }
 ```
