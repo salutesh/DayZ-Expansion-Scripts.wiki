@@ -112,12 +112,6 @@ Vector.
 
 Orientation of the NPC to be set when he gets spawned after server start.
 
-### `"QuestIDs"`
-Array<Integer>.
-
-Quest IDs this NPC is involved in. No matter if this quest NPC is the quest-giver or quest-turn in NPC add the related quest ID here.
-Make sure you dont add any quest IDs here that are not related to this NPC in any way!
-
 ### `"NPCName"`
 String.
 
@@ -199,6 +193,41 @@ Boolean.
 
 Is this NPC a Static Object type set this flag to true (1).
 Make sure there is no other flag enabled like "IsAI" and make sure its set to 0.
+
+### `"NPCInteractionEmoteID"`
+Integer.
+
+Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Make sure "IsAI" is set to 1!
+NPC Emote ID the NPC will play when interacting with him.
+
+### `"NPCQuestCancelEmoteID"`
+Integer.
+
+Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Make sure "IsAI" is set to 1!
+NPC Emote ID the NPC will play when a quest is cancled.
+
+### `"NPCQuestStartEmoteID"`
+Integer.
+
+Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Make sure "IsAI" is set to 1!
+NPC Emote ID the NPC will play when a quest is started/accepted.
+
+### `"NPCQuestCompleteEmoteID"`
+Integer.
+
+Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Make sure "IsAI" is set to 1!
+NPC Emote ID the NPC will play when a quest is completed.
+
+### `"NPCFaction"`
+String.
+
+Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Make sure "IsAI" is set to 1!
+Controls the faction of the NPC. Need to be the faction name.
 
 ***
 
