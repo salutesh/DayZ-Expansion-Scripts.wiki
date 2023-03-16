@@ -38,7 +38,7 @@ Inside each mods you should find a "key" folder with a bikey for each mods (if t
 
 **If you do not know where to get the mods**. Open your dayz launcher, right click on the desired mod, and choose "Open folder". A pop up will ask you if you know what you are doing, say yes and now windows explorer should open. You should see all the downloaded mods you have on your computer. All you have to do is to copy paste the mods you want in your server root directory as you can see with the first picture down below :)
 
-![Server root](https://i.imgur.com/OEaEuf8.png)
+![Server root](https://cdn.discordapp.com/attachments/537245663256379392/1086065403693908049/serverRootMods.PNG)
 
 Now you need to add the mods to your mod list. You maybe have a panel to load a mod in your server. But if this is not the case, you will probably need to edit a command line. Something similar to this:
 
