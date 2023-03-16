@@ -195,7 +195,7 @@ Positions where a AI unit will spawn at. The amount of vector positions in this 
 String.
 NPC speed definition. Same as for AI patrol settings.
 
-###`"NPCMode"`
+### `"NPCMode"`
 String.
 NPC mode definition. Same as for AI patrol settings.
 
