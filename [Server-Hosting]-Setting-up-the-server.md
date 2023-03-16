@@ -1,12 +1,19 @@
-![mods infographic](https://cdn.discordapp.com/attachments/537245663256379392/992456739591041174/DayZ-Expansion-Infographic-Split.png)
+![mods infographic](https://cdn.discordapp.com/attachments/523890175563137037/1086059294442659922/DayZ-Expansion-Infographic-Split.png)
 
 ## Downloading the mods you need/want
-- [CF](https://steamcommunity.com/workshop/filedetails/?id=1559212036)
-- [Dabs Framework](https://steamcommunity.com/workshop/filedetails/?id=2545327648)
-- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768)
+### The Essentials
+- [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) (CF)
+- [Dabs Framework](https://steamcommunity.com/workshop/filedetails/?id=2545327648) (DF)
+- [Community-Online-Tools](https://steamcommunity.com/workshop/filedetails/?id=1564026768) (COT - Optional) 
+***
+### "All in One"
+- [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
+- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322) (Not Included in Bundle)
+- [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069) (Not Included in Bundle)
+***
+### Individuals
 - [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
 - [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222)
-- [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069)
 - [DayZ-Expansion-Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2793893086)
 - [DayZ-Expansion-BaseBuilding](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 - [DayZ-Expansion-Chat](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982897)
@@ -16,14 +23,14 @@
 - [DayZ-Expansion-Navigation](https://steamcommunity.com/sharedfiles/filedetails/?id=2792984722)
 - [DayZ-Expansion-Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2792985069)
 - [DayZ-Expansion-Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785437)
-- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
 - [DayZ-Expansion-Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
 - [DayZ-Expansion-Name-Tags](https://steamcommunity.com/sharedfiles/filedetails/?id=2576460232)
 - [DayZ-Expansion-Spawn-Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=2804241648)
 - [DayZ-Expansion-Book](https://steamcommunity.com/workshop/filedetails/?id=2572324799)
-- [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
 - [DayZ-Expansion-Hardline](https://steamcommunity.com/sharedfiles/filedetails/?id=2828487396)
 - [DayZ-Expansion-Quests](https://steamcommunity.com/sharedfiles/filedetails/?id=2828486817)
+- [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322)
+- [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069)
 
 **Install the mods** where your server is installed (as shown in the first picture).
 
