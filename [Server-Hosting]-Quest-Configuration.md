@@ -107,11 +107,9 @@ Take a look at the [objectives configuration page](https://github.com/salutesh/D
 
 ```json
 {
-    "ConfigVersion": 12,
+    "ConfigVersion": 18,
     "ID": 2,
-    "ObjectiveType": 5,
-    "ObjectiveText": "",
-    "TimeLimit": -1
+    "ObjectiveType": 5
 }
 ```
 * `"ConfigVersion"`
