@@ -105,70 +105,45 @@ Controls how many times the action need to be executed to compelte this objectiv
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 8,
-    "ObjectiveText": "Kill all 10 bandits at the marked location",
+    "ObjectiveText": "Kill all 5 Soldiers at the marked location:",
     "TimeLimit": -1,
     "AICamp": {
         "Positions": [
             [
-                4351.330078125,
-                307.0679931640625,
-                6400.52001953125
+                7328.93017578125,
+                48.1505012512207,
+                10510.7001953125
             ],
             [
-                4389.02978515625,
-                302.802001953125,
-                6391.77001953125
+                7283.7001953125,
+                48.2599983215332,
+                10534.400390625
             ],
             [
-                4416.669921875,
-                301.97698974609377,
-                6395.7001953125
+                7309.75,
+                45.495601654052737,
+                10525.900390625
             ],
             [
-                4431.81982421875,
-                298.9010009765625,
-                6452.22021484375
+                7309.72021484375,
+                45.51839828491211,
+                10507.2001953125
             ],
             [
-                4418.52001953125,
-                299.6000061035156,
-                6441.919921875
-            ],
-            [
-                4475.16015625,
-                295.2200012207031,
-                6461.56982421875
-            ],
-            [
-                4485.009765625,
-                295.2200012207031,
-                6466.97021484375
-            ],
-            [
-                4435.5400390625,
-                297.74700927734377,
-                6470.2998046875
-            ],
-            [
-                4556.2998046875,
-                289.2749938964844,
-                6390.83984375
-            ],
-            [
-                4523.009765625,
-                290.427001953125,
-                6448.2998046875
+                7282.93994140625,
+                45.47999954223633,
+                10552.2998046875
             ]
         ],
         "NPCSpeed": "RUN",
         "NPCMode": "HALT",
-        "NPCFaction": "West",
-        "NPCLoadoutFile": "BanditLoadout.json",
-        "NPCAccuracyMin": 0.0,
-        "NPCAccuracyMax": 0.0,
+        "NPCFaction": "NAC",
+        "NPCLoadoutFile": "Namalsk_NAC.json",
+        "NPCAccuracyMin": 0.5,
+        "NPCAccuracyMax": 0.699999988079071,
         "ClassNames": [
             "eAI_SurvivorM_Mirek",
             "eAI_SurvivorM_Denis",
@@ -208,33 +183,49 @@ Example:
     "MinDistRadius": 50.0,
     "MaxDistRadius": 150.0,
     "DespawnRadius": 880.0,
-    "CanLootAI": 1
+    "CanLootAI": 0,
+    "InfectedDeletionRadius": 500
 }
 ```
 ### `"Positions"`
 Array[Vector].
 Positions where a AI unit will spawn at. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
+
+***
 ### `"NPCSpeed"`
 String.
 NPC speed definition. Same as for AI patrol settings.
+
+***
 ###`"NPCMode"`
 String.
 NPC mode definition. Same as for AI patrol settings.
+
+***
 ### `"NPCFaction"`
 String.
 NPC faction definition. Same as for AI patrol settings.
+
+***
 ### `"NPCLoadoutFile"`
 String.
 NPC loadout file. Same as for AI patrol settings.
+
+***
 ### `"ClassNames"`
 Array[String].
 Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+
+***
 ### `"SpecialWeapon"`
 Boolean.
 If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
+
+***
 ### `"AllowedWeapons"`
 Array[String]
 If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+
 ***
 ## AI Patrol Objective Configuration Parameters:
 
