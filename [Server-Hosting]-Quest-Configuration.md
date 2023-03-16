@@ -224,6 +224,23 @@ Array<Integer>.
 Pre-Quest Quest IDs.
 If this quest requires other quests to be completed before it can be displayed/accepted add the quest IDs of the quests that have to be completed first here.
 
+### `"RequiredFaction"`
+String.
+
+Only used if the AI mod is loaded.
+Name of the Expansion-AI faction the player need to be in to see/accept/complete this quest.
+
+### `"FactionReward"`
+String.
+
+Only used if the AI mod is loaded.
+Name of the Expansion-AI faction the player will join as a reward for completing this quest.
+
+### `"PlayerNeedQuestItems"`
+String.
+
+Controls if the quest will be canceled if the quest players are missing one of the quest items on relog/reconnection.
+
 ***
 Example configuration JSON file:
 ```json
