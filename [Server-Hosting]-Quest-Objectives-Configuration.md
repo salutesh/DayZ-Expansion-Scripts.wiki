@@ -189,35 +189,69 @@ Example:
 ```
 ### `"Positions"`
 Array[Vector].
+
 Positions where a AI unit will spawn at. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
 
 ### `"NPCSpeed"`
 String.
+
 NPC speed definition. Same as for AI patrol settings.
 
 ### `"NPCMode"`
 String.
+
 NPC mode definition. Same as for AI patrol settings.
 
 ### `"NPCFaction"`
 String.
+
 NPC faction definition. Same as for AI patrol settings.
 
 ### `"NPCLoadoutFile"`
 String.
+
 NPC loadout file. Same as for AI patrol settings.
 
 ### `"ClassNames"`
 Array[String].
+
 Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
 
 ### `"SpecialWeapon"`
 Boolean.
+
 If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
 
 ### `"AllowedWeapons"`
-Array[String]
+Array[String].
+
 If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+
+### `"MinDistRadius"`
+Float.
+
+Min. distance the player can be from the objective position so eliminations count.
+
+### `"MaxDistRadius"`
+Float.
+
+Max. distance the player can be from the objective position so eliminations count.
+
+### `"DespawnRadius"`
+Float.
+
+If all quest players leave the objective area and are away in the give range the AI despawn will trigger.
+
+### `"DespawnRadius"`
+Bolean.
+
+Controls if spawned AI can be looted or not.
+
+### `"InfectedDeletionRadius"`
+Integer.
+
+Controls the radius from the objective position that will mark the area within infected will get deleted.
+Set to 0 so infected dont get deleted when in that area.
 
 ## AI Patrol Objective Configuration Parameters:
 
