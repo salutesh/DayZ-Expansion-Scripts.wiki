@@ -93,12 +93,6 @@ Add the file name of the .map file that will get loaded without the `.map` exten
 
 The .map file need to be located in the mission directory at: `MISSION.MAPNAME/expansion/quests/objects`.
 
-### `"QuestClassName"`
-String.
-
-This is used for custom scripted quests but is only for advanced quest users that might want to create a scripted quest.
-Leave this empty unless you know what you are doing.
-
 ### `"Objectives"`
 Array<[ExpansionQuestObjectiveConfigBase](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/QuestObjectiveConfigs/ExpansionQuestObjectiveConfigBase.c)>.
 
@@ -237,9 +231,15 @@ Only used if the AI mod is loaded.
 Name of the Expansion-AI faction the player will join as a reward for completing this quest.
 
 ### `"PlayerNeedQuestItems"`
-String.
+Boolean.
 
 Controls if the quest will be canceled if the quest players are missing one of the quest items on relog/reconnection.
+
+### `"DeleteQuestItems"`
+Boolean.
+
+Controls if the quest items will be deleted when the quest is completed or not. 
+They still always get deleted when the quest is canceled!
 
 ***
 Example configuration JSON file:
