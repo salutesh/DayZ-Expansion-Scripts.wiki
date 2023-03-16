@@ -64,21 +64,23 @@ to reuse this objective in other quests with different time limit values or with
 Example:
 ```json
 {
-    "ConfigVersion": 9,
-    "ID": 1,
+    "ConfigVersion": 18,
+    "ID": 10,
     "ObjectiveType": 10,
-    "ObjectiveText": "",
+    "ObjectiveText": "Activate the flax flow control panel in A-3:",
     "TimeLimit": -1,
     "ActionNames": [
-        "ExpansionVehicleActionPickLock",
-        "ExpansionActionPickVehicleLockBase",
-        "ExpansionActionPickVehicleLock"
-    ]
+        "ActionFlaxControlPanel"
+    ],
+    "AllowedClassNames": [],
+    "ExcludedClassNames": [],
+    "ExecutionAmount": 1
 }
 ```
-* `"ActionNames"`
+### `"ActionNames"`
 Array[String].
 Class names of the action classes that will trigger this objective.
+
 ***
 ## AI Camp Objective Configuration Parameters:
 
@@ -191,28 +193,28 @@ Example:
     "CanLootAI": 1
 }
 ```
-* `"Positions"`
+### `"Positions"`
 Array[Vector].
 Positions where a AI unit will spawn at. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
-* `"NPCSpeed"`
+### `"NPCSpeed"`
 String.
 NPC speed definition. Same as for AI patrol settings.
-* `"NPCMode"`
+###`"NPCMode"`
 String.
 NPC mode definition. Same as for AI patrol settings.
-* `"NPCFaction"`
+### `"NPCFaction"`
 String.
 NPC faction definition. Same as for AI patrol settings.
-* `"NPCLoadoutFile"`
+### `"NPCLoadoutFile"`
 String.
 NPC loadout file. Same as for AI patrol settings.
-* `"ClassNames"`
+### `"ClassNames"`
 Array[String].
 Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
-* `"SpecialWeapon"`
+### `"SpecialWeapon"`
 Boolean.
 If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
-* `"AllowedWeapons"`
+### `"AllowedWeapons"`
 Array[String]
 If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
 ***
