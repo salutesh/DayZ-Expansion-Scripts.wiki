@@ -224,45 +224,40 @@ If "SpecialWeapon" is enabled then this array controlls the allowed weapons the 
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 7,
-    "ObjectiveText": "Kill all 4 units of the bandit patrol at the marked location",
+    "ObjectiveText": "Kill all 5 units of the NAC patrol at the marked location:",
     "TimeLimit": -1,
     "AIPatrol": {
-        "NPCUnits": 4,
+        "NPCUnits": 5,
         "Waypoints": [
             [
-                6914.7001953125,
-                403.0270080566406,
-                11381.7001953125
+                7674.0498046875,
+                3.5786099433898927,
+                10115.7001953125
             ],
             [
-                6931.27001953125,
-                399.8599853515625,
-                11456.7001953125
+                7633.830078125,
+                2.9364099502563478,
+                10080.900390625
             ],
             [
-                6891.919921875,
-                397.4549865722656,
-                11496.099609375
+                7545.85009765625,
+                8.462610244750977,
+                10091.400390625
             ],
             [
-                6850.8798828125,
-                399.1470031738281,
-                11468.099609375
-            ],
-            [
-                6883.97998046875,
-                403.1919860839844,
-                11380.7998046875
+                7648.47998046875,
+                10.765999794006348,
+                10136.900390625
             ]
         ],
         "NPCSpeed": "WALK",
         "NPCMode": "REVERSE",
-        "NPCFaction": "West",
+        "NPCFaction": "NAC",
         "NPCFormation": "RANDOM",
-        "NPCLoadoutFile": "BanditLoadout.json",
+        "NPCLoadoutFile": "Namalsk_NAC.json",
         "NPCAccuracyMin": 0.0,
         "NPCAccuracyMax": 0.0,
         "ClassNames": [
@@ -304,7 +299,7 @@ Example:
     "MinDistRadius": 50.0,
     "MaxDistRadius": 150.0,
     "DespawnRadius": 880.0,
-    "CanLootAI": 1
+    "CanLootAI": 0
 }
 ```
 ***
@@ -313,23 +308,19 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 9,
     "ObjectiveText": "Bring the VIP to the marked location.",
-    "TimeLimit": -1,
+    "TimeLimit": 180,
     "Position": [
-        3193.590087890625,
-        296.7070007324219,
-        6090.56982421875
+        8961.6396484375,
+        4.474669933319092,
+        10601.099609375
     ],
-    "MaxDistance": 20.0,
+    "MaxDistance": 10.0,
     "AIVIP": {
-        "NPCClassName": "",
-        "NPCSpeed": "RUN",
-        "NPCMode": "HALT",
-        "NPCFaction": "Passive",
-        "NPCLoadoutFile": "BanditLoadout.json"
+        "NPCLoadoutFile": "SurvivorLoadout.json"
     },
     "MarkerName": "Escort VIP",
     "ShowDistance": 1
@@ -341,15 +332,22 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 4,
-    "ObjectiveText": "Collect a Survivor Dogtag",
+    "ObjectiveText": "Catch and deliver 3 mackerel's.",
     "TimeLimit": -1,
-    "Collection": {
-        "Amount": 1,
-        "ClassName": "Dogtag_Survivor"
-    }
+    "Collections": [
+        {
+            "Amount": 3,
+            "ClassName": "Mackerel"
+        }
+    ],
+    "MaxDistance": 10.0,
+    "MarkerName": "Deliver Items",
+    "ShowDistance": 1,
+    "AddItemsToNearbyMarketZone": 0,
+    "NeedAnyCollection": 0
 }
 ```
 ***
@@ -358,14 +356,15 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 11,
-    "ObjectiveText": "",
+    "ObjectiveText": "Craft a stone knife:",
     "TimeLimit": -1,
     "ItemNames": [
-        "ImprovisedFishingRod"
-    ]
+        "StoneKnife"
+    ],
+    "ExecutionAmount": 1
 }
 ```
 ***
@@ -374,25 +373,21 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 5,
-    "ObjectiveText": "Deliver the note to Steve",
+    "ObjectiveText": "Deliver the note to the hunter \"Eddie\":",
     "TimeLimit": -1,
-    "Deliveries": [
+    "Collections": [
         {
             "Amount": 1,
             "ClassName": "ExpansionQuestItemPaper"
         }
     ],
-    "Position": [
-        3193.590087890625,
-        296.7070007324219,
-        6090.56982421875
-    ],
-    "MaxDistance": 20.0,
-    "MarkerName": "Talk to Steve",
-    "ShowDistance": 1
+    "MaxDistance": 5.0,
+    "MarkerName": "Talk to Eddie",
+    "ShowDistance": 1,
+    "AddItemsToNearbyMarketZone": 0
 }
 ```
 ***
@@ -401,17 +396,17 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 2,
-    "ObjectiveText": "Kill 10 Infected with a sledgehammer",
+    "ObjectiveText": "Eliminate 10 infected.",
     "TimeLimit": -1,
     "Position": [
-        2596.699951171875,
-        306.1000061035156,
-        6378.47021484375
+        0.0,
+        0.0,
+        0.0
     ],
-    "MaxDistance": 150.0,
+    "MaxDistance": 0.0,
     "Target": {
         "Amount": 10,
         "ClassNames": [
@@ -436,7 +431,7 @@ Example:
             "ZmbM_Jacket_Base",
             "ZmbM_Jacket_LT_Base",
             "ZmbM_JoggerSkinny_Base",
-            "ZmbM__Runner_Base",
+            "ZmbM_Runner_Base",
             "ZmbM_JournalistSkinny_Base",
             "ZmbM_MechanicSkinny_Base",
             "ZmbM_MotobikerFat_Base",
@@ -479,14 +474,19 @@ Example:
             "ZmbF_SurvivorNormal_Base",
             "ZmbF_SurvivorNormal_LT_Base",
             "ZmbF_VillagerOld_Base",
-            "ZmbF_VillagerOld_LT_Base"
+            "ZmbF_VillagerOld_LT_Base",
+            "ZmbM_PatrolNormal_Base",
+            "ZmbM_Soldier_Base",
+            "ZmbM_SoldierNormal_Base",
+            "ZmbM_usSoldier_normal_Base",
+            "ZmbM_NBC_Yellow",
+            "ZmbM_NBC_Grey"
         ],
         "CountSelfKill": 0,
-        "SpecialWeapon": 1,
-        "AllowedWeapons": [
-            "SledgeHammer"
-        ],
-        "ExcludedClassNames": []
+        "SpecialWeapon": 0,
+        "AllowedWeapons": [],
+        "ExcludedClassNames": [],
+        "CountAIPlayers": 0
     }
 }
 ```
@@ -496,19 +496,21 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
-    "ID": 1,
+    "ConfigVersion": 18,
+    "ID": 2,
     "ObjectiveType": 3,
-    "ObjectiveText": "Get to the Village",
+    "ObjectiveText": "Travel to the outpost in Jalovisko:",
     "TimeLimit": -1,
     "Position": [
-        4333.3701171875,
-        311.77899169921877,
-        6299.8798828125
+        8573.5400390625,
+        14.803199768066407,
+        10492.900390625
     ],
-    "MaxDistance": 20.0,
-    "MarkerName": "Get to the Village",
-    "ShowDistance": 1
+    "MaxDistance": 5.0,
+    "MarkerName": "Jalovisko Outpost",
+    "ShowDistance": 1,
+    "TriggerOnEnter": 1,
+    "TriggerOnExit": 1
 }
 ```
 ***
@@ -517,35 +519,43 @@ Example:
 Example:
 ```json
 {
-    "ConfigVersion": 9,
+    "ConfigVersion": 18,
     "ID": 1,
     "ObjectiveType": 6,
-    "ObjectiveText": "Find the location of the treasure",
+    "ObjectiveText": "Find the hidden stash at the marked location:",
     "TimeLimit": -1,
     "ShowDistance": 1,
-    "TreasureHunt": {
-        "Positions": [
-            [
-                2936.47998046875,
-                350.40399169921877,
-                6369.39013671875
-            ],
-            [
-                3143.35009765625,
-                365.7760009765625,
-                6942.0400390625
-            ],
-            [
-                5233.509765625,
-                290.8810119628906,
-                6246.3701171875
-            ]
-        ],
-        "Items": {
-            "Zucchini": 1,
-            "MoneyRuble": 100
+    "ContainerName": "ExpansionQuestSeaChest",
+    "DigInStash": 1,
+    "MarkerName": "???",
+    "MarkerVisibility": 4,
+    "Positions": [
+        [
+            8141.41015625,
+            16.381799697875978,
+            10659.7998046875
+        ]
+    ],
+    "Loot": [
+        {
+            "Name": "ExpansionBanknoteHryvnia",
+            "Attachments": [],
+            "Chance": 0.30000001192092898,
+            "QuantityPercent": -1,
+            "Max": -1,
+            "Variants": []
+        },
+        {
+            "Name": "Expansion_CigarettePack_Chernamorka",
+            "Attachments": [],
+            "Chance": 0.30000001192092898,
+            "QuantityPercent": -1,
+            "Max": -1,
+            "Variants": []
         }
-    }
+    ],
+    "LootItemsAmount": 2,
+    "MaxDistance": 10.0
 }
 ```
 ***
