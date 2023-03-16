@@ -228,17 +228,17 @@ If this quest requires other quests to be completed before it can be displayed/a
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 7,
-    "ID": 3,
+    "ConfigVersion": 14,
+    "ID": 1,
     "Type": 1,
-    "Title": "Peter's package",
+    "Title": "The Survivors",
     "Descriptions": [
-        "Oh right, here's what Peter wants. Bring it to him and he will be satisfied. Don't even think about opening the package! Just go and bring it to him.",
-        "What are you doing still here? Go to Peter!",
-        "Why did this take so long?... You got what I wanted? ** (He looks at the package with wide eyes and rips it out of your hands) ** Good!... What? Your way out? Well what should I say, but I lied to you. There is no fucking way out of this hell, and you will die here as we all. You can have this backpack and try your luck out there. I am sorry I lied to you, but we all have to see how we somehow survive here. I wish you good luck out there... You will need it."
+        "As you approach the camp, a few guards steps forward, one of them is blocking your path. He looks you up and down with suspicion and says, \"Hold it right there, stranger. This camp is for survivors only. We don't need any troublemakers or bandits causing problems.\" You explain that you're not here to harm anyone and that you are just looking for help. The guard's expression softens slightly, but he still seems wary. \"Fine. But don't try anything funny. I'll let you in, but you'll need to talk to John. He's in charge around here and if he vouches for you, you can stay. If not, we'll show you the door. Got it?\" The guard steps aside and lets you pass, but he keeps a close eye on you as you make your way to John's location. You can't help but feel a bit uneasy as you navigate the unfamiliar camp.",
+        "Talk to John, i have nothing else to say to you..",
+        "As you enter the small building you spot a guy standing near a barrel with a fire warming himself up. Is this John?"
     ],
-    "ObjectiveText": "Go back to peter and give him the package from Steve.",
-    "FollowUpQuest": -1,
+    "ObjectiveText": "Talk to John.",
+    "FollowUpQuest": 4,
     "IsAchivement": 0,
     "Repeatable": 0,
     "IsDailyQuest": 0,
@@ -247,58 +247,31 @@ Example configuration JSON file:
     "Autocomplete": 0,
     "IsGroupQuest": 0,
     "ObjectSetFileName": "",
-    "QuestClassName": "",
     "Objectives": [
         {
-            "ConfigVersion": 12,
-            "ID": 2,
-            "ObjectiveType": 5,
-            "ObjectiveText": "",
-            "TimeLimit": -1
+            "ConfigVersion": 18,
+            "ID": 3,
+            "ObjectiveType": 3
         }
     ],
     "QuestItems": [],
-    "Rewards": [
-        {
-            "ClassName": "TaloonBag_Blue",
-            "Amount": 1,
-            "Attachments": [],
-            "HealthPercent": 100
-        },
-        {
-            "ClassName": "TaloonBag_Green",
-            "Amount": 1,
-            "Attachments": [],
-            "HealthPercent": 100
-        },
-        {
-            "ClassName": "TaloonBag_Orange",
-            "Amount": 1,
-            "Attachments": [],
-            "HealthPercent": 100
-        },
-        {
-            "ClassName": "TaloonBag_Violet",
-            "Amount": 1,
-            "Attachments": [],
-            "HealthPercent": 100
-        }
-    ],
-    "NeedToSelectReward": 1,
+    "Rewards": [],
+    "NeedToSelectReward": 0,
     "RewardsForGroupOwnerOnly": 1,
     "QuestGiverIDs": [
-        2
-    ],
-    "QuestTurnInIDs": [
         1
     ],
-    "QuestColor": 0,
+    "QuestTurnInIDs": [
+        2
+    ],
+    "QuestColor": -8464673,
     "ReputationReward": 0,
     "ReputationRequirement": -1,
-    "PreQuestIDs": [
-        2,
-        0
-    ]
+    "PreQuestIDs": [],
+    "RequiredFaction": "",
+    "FactionReward": "",
+    "PlayerNeedQuestItems": 1,
+    "DeleteQuestItems": 1
 }
 ```
 ***
