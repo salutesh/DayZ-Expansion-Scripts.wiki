@@ -12,9 +12,6 @@ Please note we are not going to teach you how to use this tools.
 # Quest Setup
 - [[Server Hosting] How do Quests work?!](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-do-Quests-work%3F!)
 - [[Server Hosting] How to setup the Quest System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-setup-the-quest-system)
-- [[Server Hosting] How to create a Treasure Hunt Quest](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
-- [[Server Hosting] How to create a Delivery Quest](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
-- [[Server Hosting] How to create a Items to Collect Quest](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests/) - NOT YET AVAILABLE
 
 # Quests Settings
 - [[Server Hosting] Quest Configuration](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Configuration)
