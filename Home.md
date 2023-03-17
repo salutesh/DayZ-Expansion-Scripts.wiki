@@ -13,8 +13,10 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Basebuilding Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Basebuilding-Guide)
 * [Vehicle Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide)
 
-### Server Hosting
+### Tools
 * [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - Community made tool to make your settings, manage your market/quests/markers/safezones/...
+
+### Server Hosting
 * [Server settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
 * [How to setup a server with Expansion](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server)
 * [Community Online Tool, How to be Admin](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
