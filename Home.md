@@ -14,7 +14,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Vehicle Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide)
 
 ### Tools
-* [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - Community made tool to make your settings, manage your market/quests/markers/safezones/...
+* [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - Community made tool to manage your expansion settings and mission economy files.
 
 ### Server Hosting
 * [Server settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
