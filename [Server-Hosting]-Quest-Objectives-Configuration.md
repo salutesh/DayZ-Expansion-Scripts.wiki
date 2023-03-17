@@ -37,7 +37,7 @@ There is different objective types that all do something different when added to
 ```
 TARGET = Quest player/s will need to kill certain amount of mobs/players. (Optional: With a special weapon).
 TRAVEL = Quest player/s will need to go to location XY.
-COLLECT = Quest player/s will need to collect/find a certain amount of an item. 
+COLLECT = Quest player/s will need to collect/find a certain amount of an item.
 DELIVERY = Quest player will need to deliver a given item to a certain position and NPC.
 TREASUREHUNT = Quest player/s will need to find a certain location that contains a stashed treasure.
 AIPATROL = Quest player/s will need to clear a AI patrol. (Optional: With a special weapon).
@@ -242,7 +242,7 @@ Float.
 
 If all quest players leave the objective area and are away in the give range the AI despawn will trigger.
 
-### `"DespawnRadius"`
+### `"CanLootAI"`
 Bolean.
 
 Controls if spawned AI can be looted or not.
@@ -336,6 +336,71 @@ Example:
     "CanLootAI": 0
 }
 ```
+### `"NPCUnits"`
+Integer.
+
+Amount of patrol AI units to spawn.
+
+### `"Waypoints"`
+Array[Vector].
+
+Waypoint positions for the patrol route.
+
+### `"NPCSpeed"`
+String.
+
+NPC speed definition. Same as for AI patrol settings.
+
+### `"NPCMode"`
+String.
+
+NPC mode definition. Same as for AI patrol settings.
+
+### `"NPCFaction"`
+String.
+
+NPC faction definition. Same as for AI patrol settings.
+
+### `"NPCLoadoutFile"`
+String.
+
+NPC loadout file. Same as for AI patrol settings.
+
+### `"ClassNames"`
+Array[String].
+
+Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+
+### `"SpecialWeapon"`
+Boolean.
+
+If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
+
+### `"AllowedWeapons"`
+Array[String].
+
+If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+
+### `"MinDistRadius"`
+Float.
+
+Min. distance the player can be from the objective position so eliminations count.
+
+### `"MaxDistRadius"`
+Float.
+
+Max. distance the player can be from the objective position so eliminations count.
+
+### `"DespawnRadius"`
+Float.
+
+If all quest players leave the objective area and are away in the give range the AI despawn will trigger.
+
+### `"CanLootAI"`
+Bolean.
+
+Controls if spawned AI can be looted or not.
+
 ***
 ## AI VIP Objective Configuration Parameters:
 
@@ -360,6 +425,31 @@ Example:
     "ShowDistance": 1
 }
 ```
+### `"Position"`
+Vector.
+
+Objective position to where the VIP AI need to be escorted to.
+
+### `"MaxDistance"`
+Float.
+
+If the esorted AI is within the given range from the objective position the objective will be triggered as completed.
+
+### `"NPCLoadoutFile"`
+String.
+
+NPC loadout file. Same as for AI patrol settings.
+
+### `"MarkerName"`
+String.
+
+Text for the objective quest marker. Leave empty to create no marker.
+
+### `"ShowDistance"`
+Bolean.
+
+Controls if the distance to the objective position will be displayed in the quest HUD or not.
+
 ***
 ## Collection Objective Configuration Parameters:
 
@@ -384,6 +474,40 @@ Example:
     "NeedAnyCollection": 0
 }
 ```
+### `"Collections"`
+Array[ExpansionQuestObjectiveDelivery].
+
+Items the quest players need to/can collect for this objective.
+There is always a class name and amount needed to define a entry correctly.
+
+### `"MaxDistance"`
+Float.
+
+Distance for the range check to the quest turn-in NPC position before the objective range check triggers.
+The quest players need to have to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
+
+### `"MarkerName"`
+String.
+
+Text for the objective quest marker. Leave empty to create no marker.
+
+### `"ShowDistance"`
+Bolean.
+
+Controls if the distance to the objective position will be displayed in the quest HUD or not.
+
+### `"AddItemsToNearbyMarketZone"`
+Boolean.
+
+Only used when the market mod is loaded and the quest turn-in NPC is within a market zone.
+Controls if the objective items get added to the nearby market zone after the quest with this objective has been completed.
+The stock and items given in the "Collections" array will then be added to the related market zone on the next server restart.
+
+### `"NeedAnyCollection"`
+Boolean.
+
+Controls if the quest players need to collect all the items defined in the "Collections" array or only one.
+If this parameter is enabled and players still have more then one objective item then they will need to select the item they want to use to complete this quest when turning the quest in.
 ***
 ## Crafting Objective Configuration Parameters:
 
