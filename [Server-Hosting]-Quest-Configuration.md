@@ -321,6 +321,7 @@ Need to have the following parameter values to work as intended:
 ### Daily Quest
 Daily quests can be completed once per day and then get set on a cooldown until the servers daily quest reset happens on the next day.
 The servers daily reset time is controlled by the quest settings [LINK TO SETTING].
+
 Need to have the following parameter values to work as intended:
 ```c
 "Repeatable": 1, //! Make sure the quest is repeatable!
@@ -331,6 +332,7 @@ Need to have the following parameter values to work as intended:
 ### Weekly Quest
 Weekly quests can be completed once per week and then get set on a cooldown until the servers weekly quest reset happens on the next week.
 The servers weekly reset time and day is controlled by the quest settings [LINK TO SETTING].
+
 Need to have the following parameter values to work as intended:
 ```c
 "Repeatable": 1, //! Make sure the quest is repeatable!
