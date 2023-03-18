@@ -5,7 +5,7 @@
 Some examples:
 ```
 ExpansionNotification("Title Text", "My notification message").Success(identity);  // Example for a success message in expansion
-ExpansionNotification("Title Text", "My notification message").Fail(identity);     // Example for a fail message in expansion
+ExpansionNotification("Title Text", "My notification message").Error(identity);     // Example for a fail message in expansion
 ExpansionNotification("Title Text", "My notification message").Info(identity);     // Example for a info message in expansion
 
 // Examples for a message where you can control icon (parameter 3), color (parameter 4) and the time (parameter 5) how long the notification gets displayed
