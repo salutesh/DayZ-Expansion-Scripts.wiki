@@ -5,7 +5,7 @@ If you plan to add your custom personal storage object for the Expansion Persona
 object configuration as well as the needed script classes for the object here.
 
 Example **config.cpp**:
-```c#
+```cpp
 class CfgPatches
 {
     class MyMod_PersonalStorage_Objects
