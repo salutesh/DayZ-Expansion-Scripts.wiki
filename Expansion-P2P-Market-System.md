@@ -7,5 +7,6 @@ Players can define there own prices for the items they sell and items that get l
 `WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
 
 # P2P Market Settings
+- [[Server Hosting] P2P Market Trader Configuration](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-P2P-Market-Trader-Configuration)
 
 # Modding
