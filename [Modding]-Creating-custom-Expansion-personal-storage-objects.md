@@ -1,3 +1,6 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Expansion-Personal-Storage/)
+
+***
 If you plan to add your custom personal storage object for the Expansion Personal Storage system you can find some examples for the needed
 object configuration as well as the needed script classes for the object here.
 
