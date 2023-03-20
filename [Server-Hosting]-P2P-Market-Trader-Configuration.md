@@ -1,0 +1,110 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Expansion-P2P-Market-System)
+
+***
+You can name a personal storage configuration file to what ever you want as long as it has the .json file extention and is placed in the mpmissions\MISSIONNAME.MAPNAME\expansion\personalstorage folder it will get loaded by the personal storage system.
+
+## Configuration Parameters:
+### `"m_Version"`
+Integer.
+
+Current config file version. 
+NEVER CHANGE THIS UNLESS YOU KNOW WHAT YOU ARE DOING!
+
+### `"m_TraderID"`
+Integer.
+
+Unique trader ID for this trader.
+Never use the same ID twice unless you want that multiple traders display the same sale listings.
+
+### `"m_ClassName"`
+String.
+
+Class name of the trader object that will be used to spawn the trader object.
+Need to inherit from "ExpansionP2PMarketTraderNPCAI" when a AI NPC.
+Need to inherit from "ExpansionP2PMarketTraderNPC" when a normal NPC.
+Need to inherit from "ExpansionP2PMarketTraderStatic" when a static object.
+
+### `"m_Position"`
+Vector.
+
+World position where the p2p market trader object will be created at.
+
+### `"m_Orientation"`
+Vector.
+
+World orientation where the p2p market trader object will be facing at.
+
+### `"m_LoadoutFile"`
+String.
+
+Loadout file for the trader NPC if it is a AI or normal NPC.
+
+### `"m_VehicleSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn land vehicles at when purchased.
+
+### `"m_WatercraftSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn watercrafts at when purchased.
+
+### `"m_AircraftSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn aircrafts at when purchased.
+
+### `"m_DisplayName"`
+String.
+
+Display name that will be used in the p2p market menu or when the name-tags mod loaded and enabled next to the p2p market mod.
+
+### `"m_DisplayIcon"`
+String.
+
+Display icon that will be used in the p2p market menu or when the name-tags mod loaded and enabled next to the p2p market mod.
+Can be a ExpansionIcon or any valid image path.
+
+### `"m_Faction"`
+String.
+
+Faction for the NPC if it is a AI.
+
+***
+Example configuration JSON file:
+```json
+{
+    "m_Version": 3,
+    "m_TraderID": 1,
+    "m_ClassName": "ExpansionP2PTraderAIJudy",
+    "m_Position": [
+        8556.7900390625,
+        15.68220043182373,
+        10526.0
+    ],
+    "m_Orientation": [
+        300.0,
+        0.0,
+        0.0
+    ],
+    "m_LoadoutFile": "SurvivorLoadout",
+    "m_VehicleSpawnPosition": [
+        3741.679931640625,
+        402.8330078125,
+        5996.14013671875
+    ],
+    "m_WatercraftSpawnPosition": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "m_AircraftSpawnPosition": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "m_DisplayName": "Unknown",
+    "m_DisplayIcon": "Deliver",
+    "m_Faction": "InvincibleSurvivors"
+}
+```
