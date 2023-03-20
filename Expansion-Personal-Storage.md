@@ -6,3 +6,4 @@ It allows you (the server owner) to create storages on defined positions on the 
 `WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
 
 # Personal Storage Settings
+- [[Server Hosting] Personal Storage Configuration](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Personal-Storage-Configuration)
