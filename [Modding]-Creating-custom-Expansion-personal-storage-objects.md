@@ -23,11 +23,6 @@ class CfgPatches
 class CfgVehicles
 {
 	class ExpansionPersonalStorageBase;
-	class ExpansionPersonalStorageBase: ExpansionStaticObjectBase
-	{
-		scope = 0;
-		forceFarBubble = "true";
-	};
 	class MY_PERSONAL_STROAGE: ExpansionPersonalStorageBase
 	{
 		scope = 1;
