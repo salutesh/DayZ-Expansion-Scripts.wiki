@@ -1,3 +1,6 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Expansion-Personal-Storage/)
+
+***
 You can name a personal storage configuration file to what ever you want as long as it has the .json file extention and is placed in the MISSIONNAME.MAPNAME\expansion\p2pmarket folder it will get loaded by the personal storage system.
 
 ## Configuration Parameters:
