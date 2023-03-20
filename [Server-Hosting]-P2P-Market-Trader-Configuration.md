@@ -22,7 +22,9 @@ String.
 Class name of the trader object that will be used to spawn the trader object.
 
 `Need to inherit from "ExpansionP2PMarketTraderNPCAI" when a AI NPC.`
+
 `Need to inherit from "ExpansionP2PMarketTraderNPC" when a normal NPC.`
+
 `Need to inherit from "ExpansionP2PMarketTraderStatic" when a static object.`
 
 ### `"m_Position"`
