@@ -4,88 +4,107 @@
 You can name a personal storage configuration file to what ever you want as long as it has the .json file extention and is placed in the mpmissions\MISSIONNAME.MAPNAME\expansion\personalstorage folder it will get loaded by the personal storage system.
 
 ## Configuration Parameters:
-### `"ConfigVersion"`
+### `"m_Version"`
 Integer.
 
 Current config file version. 
 NEVER CHANGE THIS UNLESS YOU KNOW WHAT YOU ARE DOING!
 
-### `"StorageID"`
+### `"m_TraderID"`
 Integer.
 
-Unique storage ID for this personal storage.
-Never use the same ID twice unless you want that multiple storages can display the same content.
+Unique trader ID for this trader.
+Never use the same ID twice unless you want that multiple traders display the same sale listings.
 
-### `"ClassName"`
+### `"m_ClassName"`
 String.
 
-Class name of the object that will be used to spawn the personal storage object.
-Need to inherit from "ExpansionPersonalStorageBase".
+Class name of the trader object that will be used to spawn the trader object.
+Need to inherit from "ExpansionP2PMarketTraderNPCAI" when a AI NPC.
+Need to inherit from "ExpansionP2PMarketTraderNPC" when a normal NPC.
+Need to inherit from "ExpansionP2PMarketTraderStatic" when a static object.
 
-### `"DisplayName"`
+### `"m_Position"`
+Vector.
+
+World position where the p2p market trader object will be created at.
+
+### `"m_Orientation"`
+Vector.
+
+World orientation where the p2p market trader object will be facing at.
+
+### `"m_LoadoutFile"`
 String.
 
-Display name that will be used in the personal storage menu or when the name-tags mod loaded and enabled next to the personal stroage mod.
+Loadout file for the trader NPC if it is a AI or normal NPC.
 
-### `"DisplayIcon"`
+### `"m_VehicleSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn land vehicles at when purchased.
+
+### `"m_WatercraftSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn watercrafts at when purchased.
+
+### `"m_AircraftSpawnPosition"`
+Vector.
+
+World positions where the p2p market will spawn aircrafts at when purchased.
+
+### `"m_DisplayName"`
 String.
 
-Display icon that will be used in the personal storage menu or when the name-tags mod loaded and enabled next to the personal stroage mod.
+Display name that will be used in the p2p market menu or when the name-tags mod loaded and enabled next to the p2p market mod.
+
+### `"m_DisplayIcon"`
+String.
+
+Display icon that will be used in the p2p market menu or when the name-tags mod loaded and enabled next to the p2p market mod.
 Can be a ExpansionIcon or any valid image path.
 
-### `"Position"`
-Vector.
-
-World position where the personal storage will be created at.
-
-### `"Orientation"`
-Vector.
-
-World orientation where the personal storage will be facing at.
-
-### `"NeedUnlock"`
-Bolean.
-
-If this personal storage need to be unlocked thrue one of the following conditions then set this to 1.
-
-### `"QuestID"`
-Integer.
-
-If this personal storage need to be unlocked by completing a certain Expansion quest then add the certain quest ID here.
-
-### `"Reputation"`
-Integer.
-
-If this personal storage can only be accessed when the player has a certain reputation value then add the min. value here.
-
-
-### `"Faction"`
+### `"m_Faction"`
 String.
 
-If this personal storage can only be accessed when the player is in a certain faction then add the faction name here.
+Faction for the NPC if it is a AI.
 
 ***
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 0,
-    "StorageID": 1,
-    "ClassName": "ExpansionPersonalStorageChest",
-    "DisplayName": "Jalovisco - Personal Storage",
-    "DisplayIcon": "Backpack",
-    "Position": [
-        8617.609375,
-        14.767378807067871,
-        10521.810546875
+    "m_Version": 3,
+    "m_TraderID": 1,
+    "m_ClassName": "ExpansionP2PTraderAIJudy",
+    "m_Position": [
+        8556.7900390625,
+        15.68220043182373,
+        10526.0
     ],
-    "Orientation": [
-        -35.0,
+    "m_Orientation": [
+        300.0,
         0.0,
         0.0
     ],
-    "NeedUnlock": 1,
-    "QuestID": 501,
-    "Reputation": 0,
-    "Faction": "Survivors"
+    "m_LoadoutFile": "SurvivorLoadout",
+    "m_VehicleSpawnPosition": [
+        3741.679931640625,
+        402.8330078125,
+        5996.14013671875
+    ],
+    "m_WatercraftSpawnPosition": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "m_AircraftSpawnPosition": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "m_DisplayName": "Unknown",
+    "m_DisplayIcon": "Deliver",
+    "m_Faction": "InvincibleSurvivors"
 }
 ```
