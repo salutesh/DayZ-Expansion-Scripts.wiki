@@ -20,8 +20,7 @@ Never use the same ID twice unless you want that multiple storages display the s
 String.
 
 Class name of the object that will be used to spawn the personal storageobject.
-
-`Need to inherit from "ExpansionPersonalStorageBase".`
+* Need to inherit from "ExpansionPersonalStorageBase".
 
 ### `"DisplayName"`
 String.
