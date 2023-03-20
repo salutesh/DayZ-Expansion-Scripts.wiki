@@ -8,7 +8,7 @@ Example **config.cpp**:
 ```cpp
 class CfgPatches
 {
-    class MyMod_PersonalStorage_Objects
+    class MyMod_P2PMarket_Objects
     {
         units[]={};
         weapons[]={};
