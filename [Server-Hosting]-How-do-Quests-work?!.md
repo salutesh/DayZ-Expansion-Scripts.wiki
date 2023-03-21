@@ -1,3 +1,6 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests)
+
+***
 `WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
 
 A quest always needs different components to get feeded with the right information to process and run the quest as intended.
