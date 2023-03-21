@@ -14,7 +14,7 @@ NEVER CHANGE THIS UNLESS YOU KNOW WHAT YOU ARE DOING!
 Integer.
 
 Unique storage ID for this personal storage.
-Never use the same ID twice unless you want that multiple storages display the same deposited items.
+Never use the same ID twice!
 
 ### `"ClassName"`
 String.
@@ -58,6 +58,10 @@ String.
 
 If the player need to be a member of a certain faction add the faction name here.
 
+### `"IsGlobalStorage"`
+Bolean.
+
+If this storage should display all items from the player he deposited in any stroage in the world then set this to 1.
 ***
 Example configuration JSON file:
 ```json
