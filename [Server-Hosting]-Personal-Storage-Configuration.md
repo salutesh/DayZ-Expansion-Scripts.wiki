@@ -66,23 +66,24 @@ If this storage should display all items from the player he deposited in any str
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 1,
-    "StorageID": 1,
+    "ConfigVersion": 2,
+    "StorageID": 0,
     "ClassName": "ExpansionPersonalStorageChest",
     "DisplayName": "Jalovisco - Personal Storage",
     "DisplayIcon": "Backpack",
     "Position": [
-        8617.609375,
-        14.767378807067871,
-        10521.810546875
+        8619.3095703125,
+        14.788700103759766,
+        10518.400390625
     ],
     "Orientation": [
-        -35.0,
+        -54.31999969482422,
         0.0,
         0.0
     ],
-    "QuestID": 501,
+    "QuestID": -1,
     "Reputation": 0,
-    "Faction": "Survivors"
+    "Faction": "Survivors",
+    "IsGlobalStorage": 1
 }
 ```
