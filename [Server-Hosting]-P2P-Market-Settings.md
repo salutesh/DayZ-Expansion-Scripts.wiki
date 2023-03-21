@@ -10,7 +10,8 @@ Current setting file verstion. NEVER CHANGE THIS!
 ### `"Enabled"`
 Boolean.
 
-Enable\disable the P2P market system.
+- 0 = Disable the P2P market system.
+- 1 = Enablethe P2P market system.
 
 ### `"MaxListingTime"`
 Integer.
