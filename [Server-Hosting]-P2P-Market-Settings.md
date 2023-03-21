@@ -26,7 +26,7 @@ Maximum amount of listings per trader/market a player can list.
 ### `"ListingOwnerDiscountPercent"`
 Integer.
 
-Sellers can buy back their listings for a lower price than listed. This value sets the discount percent for the listing price.
+Players can buy back their listings for a lower price than listed. This value sets the discount percent for the listing price.
 Example for a listing with a price of 1000 and a `ListingOwnerDiscountPercent` setting of 70:
 
 (Price / 100) x `ListingOwnerDiscountPercent`
@@ -38,8 +38,13 @@ In this example the listing owner can buy his listing back for 300.
 ### `"ListingPricePercent"`
 Integer.
 
-Players need to pay a fee when listing a item depending on the price they set on the listing and the this value. This value sets the fee percent for the listing price.
-Example for a listing with a price of 1000 and a ListingPricePercent setting of 30: (1000 / 100) * 30 = 300.
+Players need to pay a fee when putting on sale (listing) a item depending on the price they set on the listing. This value sets the fee percent for the listing price.
+Example for putting on sale (listing) with a price of 1000 and a `ListingPricePercent` setting of 30:
+
+(Price / 100) x `ListingPricePercent`
+
+(1000 / 100) * 30 = 300 **fee**
+
 In this example the player needs to pay 300 to list a item for a price with 1000.
 
 ### `"ExcludedClassNames"`
