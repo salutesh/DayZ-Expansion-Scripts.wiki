@@ -13,8 +13,7 @@ NEVER CHANGE THIS UNLESS YOU KNOW WHAT YOU ARE DOING!
 ### `"m_TraderID"`
 Integer.
 
-Unique trader ID for this trader.
-Never use the same ID twice unless you want that multiple traders display the same sale listings.
+Unique trader ID for this trader. Never use the same ID twice!
 
 ### `"m_ClassName"`
 String.
