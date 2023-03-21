@@ -1,5 +1,6 @@
-`WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests)
 
+***
 ## Setting Parameters:
 ### `"m_Version"`
 Integer.
