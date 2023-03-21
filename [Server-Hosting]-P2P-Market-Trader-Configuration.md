@@ -70,6 +70,10 @@ String.
 
 Faction for the NPC if it is a AI.
 
+### `"m_IsGlobalTrader"`
+Bolean.
+
+If this trader should display all sale listings from all P2P market traders in the world then set this to 1.
 ***
 Example configuration JSON file:
 ```json
