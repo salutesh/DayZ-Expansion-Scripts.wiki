@@ -1,3 +1,6 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-Quests)
+
+***
 If you plan to add your custom quest entities for the Expansion Quest system you can find some examples for the needed
 object configuration as well as the needed script classes for NPCs here.
 
