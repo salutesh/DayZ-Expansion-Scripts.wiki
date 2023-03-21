@@ -78,16 +78,16 @@ If this trader should display all sale listings from all P2P market traders in t
 Example configuration JSON file:
 ```json
 {
-    "m_Version": 3,
-    "m_TraderID": 1,
+    "m_Version": 4,
+    "m_TraderID": -1,
     "m_ClassName": "ExpansionP2PTraderAIJudy",
     "m_Position": [
-        8556.7900390625,
-        15.68220043182373,
-        10526.0
+        8551.580078125,
+        15.703399658203125,
+        10529.900390625
     ],
     "m_Orientation": [
-        300.0,
+        120.0,
         0.0,
         0.0
     ],
@@ -109,6 +109,7 @@ Example configuration JSON file:
     ],
     "m_DisplayName": "Unknown",
     "m_DisplayIcon": "Deliver",
-    "m_Faction": "InvincibleSurvivors"
+    "m_Faction": "InvincibleObservers",
+    "m_IsGlobalTrader": 0
 }
 ```
