@@ -7,6 +7,7 @@ It allows you (the server owner) to create storages on defined positions on the 
 
 # Personal Storage Settings
 - [[Server Hosting] Personal Storage Configuration](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Personal-Storage-Configuration)
+- [[Server Hosting] Personal Storage Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Personal-Storage-Settings)
 
 # Modding
 - [[Modding] Creating custom Expansion personal storage objects](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-custom-Expansion-personal-storage-objects)
