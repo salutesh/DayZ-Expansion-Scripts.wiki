@@ -1,4 +1,4 @@
-![mods infographic](https://cdn.discordapp.com/attachments/523890175563137037/1086059294442659922/DayZ-Expansion-Infographic-Split.png)
+![mods infographic](https://cdn.discordapp.com/attachments/523890175563137037/1087805143115899000/DayZ-Expansion-Infographic-Split.png)
 
 ## Downloading the mods you need/want
 ### The Essentials
