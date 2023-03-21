@@ -29,7 +29,7 @@ Integer.
 Sellers can buy back their listings for a lower price than listed. This value sets the discount percent for the listing price.
 Example for a listing with a price of 1000 and a `ListingOwnerDiscountPercent` setting of 70:
 
-(Price / 100%) x `ListingOwnerDiscountPercent`
+(Price / 100) x `ListingOwnerDiscountPercent`
 
 (1000 / 100) * 70 = 700 **discount**
 
