@@ -27,10 +27,44 @@ Array[String].
 
 Class names of items that will never be displayed or be available to deposit in the personal storage.
 
+```json
+    "ExcludedClassNames": [
+        "MyClassnameWithACommaAtTheEnd",
+        "MyClassnameWithoutACommaSinceItsTheLastOne"
+    ],
+```
+
 ### `"MenuCategories"`
 Array[ExpansionP2PMarketMenuCategory].
 
 Menu categories for listed items.
+
+```json
+    "MenuCategories": [
+        {
+            "DisplayName": "My Category Name to Display !",
+            "IconPath": "set:dayz_inventory image:bullets",
+            "Included": [
+                "MyClassnameWithACommaAtTheEnd",
+                "MyClassnameWithoutACommaSinceItsTheLastOne"
+            ],
+            "Excluded": [
+                "MyClassnameWithACommaAtTheEnd",
+                "MyClassnameWithoutACommaSinceItsTheLastOne"
+            ],
+            "SubCategories": [
+                {
+                    "DisplayName": "My Sub Category Name to Display !",
+                    "IconPath": "set:dayz_inventory image:bullets",
+                    "Included": [
+                        "MyClassnameWithoutACommaSinceItsTheLastOne"
+                    ],
+                    "Excluded": []
+                }
+            ]
+        }
+    ],
+```
 
 ***
 Example:
