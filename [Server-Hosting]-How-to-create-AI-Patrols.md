@@ -75,6 +75,7 @@ Desired behaviour of your patrol.
 - LOOP -> The patrol will follow the waypoints from start to finish, then return to start and repeat. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
 - ALTERNATE -> The patrol will follow the waypoints from start to finish, then from finish to start and repeat
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either ALTERNATE or HALT
+- HALT_OR_LOOP -> The patrol will spawn with a random behaviour of either ALTERNATE or LOOP
 
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
