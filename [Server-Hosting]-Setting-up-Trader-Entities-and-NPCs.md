@@ -4,7 +4,7 @@
 
 All trader entities/NPCs need to be configured using `.map` files in the following directory:
 
-**mpmissions/Expansion.`<MapName>`/expansion/traders/MyTrader.map**
+**mpmissions/dayzoffline.`<MapName>`/expansion/traders/MyTrader.map**
 
 If you want to use the [DayZ-Expansion-AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069) for trader NPCs, be aware that AI traders have a higher performance impact than static NPCs.
 
