@@ -36,6 +36,10 @@ Integer.
 
 This setting is limiting server script update rate (ServerUpdateRateLimit) per seconds. 
 
+- 0 = let the game handle normaly
+- 60 = minimum allowed
+- 200 = recomended speed
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/DebugSettings.json
