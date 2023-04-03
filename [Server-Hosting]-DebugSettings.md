@@ -34,11 +34,11 @@ Integer.
 ### `"ServerUpdateRateLimit"`
 Integer.
 
-This setting is limiting server script update rate (ServerUpdateRateLimit) per seconds. 
+This setting is limiting server script update rate (vanilla) per seconds. 
 
-- 0 = let the game handle normaly
-- 60 = minimum allowed
-- 200 = recomended speed
+- 0 = let the game handle normally
+- 40 = minimum allowed
+- 200 = recommended
 
 # Raw file
 
