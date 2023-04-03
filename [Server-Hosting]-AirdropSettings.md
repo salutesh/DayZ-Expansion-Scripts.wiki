@@ -50,7 +50,11 @@ Float. The radius in meters where the enemy entities will spawn around the crate
 Float. Time in ms between each enemy entity spawn (used to stagger the spawn).
 
 ### `"ItemCount"`
-Float. The amount of items the dropped crate will have.
+Float. The amount of items the dropped crate will have. This is a general setting in case if the crate itself doesnt have a configured ItemCount or is set to -1 (set to use this setting instead).
+
+ItemCount has two modes:
+- the number is positive (25 for example), the crate will have exactly 25 items in it
+- the number is negative (-25 for example), the crate will have between 1 and 25 in it
 
 ### `"Containers"`
 Array. A list of airdrop containers with their loot and types of enemy entities.
@@ -134,7 +138,11 @@ To spawn AI when using the DayZ-Expansion-AI mod, specify each string like this 
 `"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false"`
 
 ### `"Containers"` -> `"ItemCount"`
-Integer. How many items can spawn in this container
+Integer. How many items can spawn in this container. You can also set it to -1 to use the ItemCount from the top of the airdropsettings file.
+
+ItemCount has two modes:
+- the number is positive (25 for example), the crate will have exactly 25 items in it
+- the number is negative (-25 for example), the crate will have between 1 and 25 in it
 
 ### `"Containers"` -> `"InfectedCount"`
 Integer. How many enemy entities can spawn at this container
