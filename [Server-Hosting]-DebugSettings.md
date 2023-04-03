@@ -17,7 +17,7 @@ Integer.
 ### `"ServerUpdateRateLimit"`
 Integer.
 
-This setting is limiting server script update rate (vanilla) per seconds. 
+This setting is limiting server script update rate (vanilla) per second. 
 
 - 0 = let the game handle normally
 - 40 = minimum allowed
