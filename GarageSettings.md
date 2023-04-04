@@ -1,7 +1,5 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
-`WORK IN PROGRESS - Please note that the content of this page may chage in the future and is not final!`
-
 [Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings/)
 
 ***
@@ -13,11 +11,10 @@ Contains the current setting version number, **never** change this value unless 
 
 
 ### `"Enabled"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 Enable/Disable the garage system and its modules.
 
@@ -27,27 +24,22 @@ Bool. Allow storing vehicles spawned by dynamic CE events (e.g. events.xml). Not
 ### `"GarageMode"`
 Enum.
 
-0 - Territory Mode: Player needs to be a member/owner of a territory to store/retrieve vehicles on garage points.
-
-1 - Personal Mode: Player can store/retrieve vehicles without any requirement on garage access points.
+- 0 = Territory Mode: Player needs to be a member/owner of a territory to store/retrieve vehicles on garage points.
+- 1 = Personal Mode: Player can store/retrieve vehicles without any requirement on garage access points.
 
 ### `"GarageStoreMode"`
 Enum.
 
-0 - Personal Mode: Only players can store there vehicles.
-
-1 - Shared Mode: All territory members can store a vehicles if the vehicle owner was a member.
-
-2 - Tyrannical Mode: Only the territory owner and moderators can store vehicles of territory members.
+- 0 = Personal Mode: Only players can store there vehicles.
+- 1 = Shared Mode: All territory members can store a vehicles if the vehicle owner was a member.
+- 2 = Tyrannical Mode: Only the territory owner and moderators can store vehicles of territory members.
 
 ### `"GarageRetrieveMode"`
 Enum.
 
-0 - Personal Mode: Only players can retrieve there vehicles.
-
-1 - Shared Mode: All territory members can retrieve vehicles if the vehicle was stored by a territory member.
-
-2 - Tyrannical Mode: Only the territory owner and moderators can retrieve vehicles if the vehicle was stored by a territory member.
+- 0 = Personal Mode: Only players can retrieve there vehicles.
+- 1 = Shared Mode: All territory members can retrieve vehicles if the vehicle was stored by a territory member.
+- 2 = Tyrannical Mode: Only the territory owner and moderators can retrieve vehicles if the vehicle was stored by a territory member.
 
 ### `"MaxStorableVehicles"`
 Integer.
@@ -61,29 +53,26 @@ Max. distance in meters within the the garage access points detects world vehicl
 Vehicles standing outside of this range dont get displayed in the menu.
 
 ### `"CanStoreWithCargo"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 Allow vehicles to be stored with there cargo items. This does not include the vehicles attachments as these get always stored by default.
 
 ### `"UseVirtualStorageForCargo"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 Normally, for if CanStoreWithCargo is enabled the cargo items of the vehicle are transferred to a hidden placeholder in the world, so that `count_in_cargo="1"` still works. When this setting is enabled, the cargo items are stored in the entity storage with the vehicle instead.
 
 ### `"NeedKeyToStore"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 A car key needs to be bound to the vehicle to store it the garage.
 
@@ -92,29 +81,25 @@ Array<Strign>.
 List of the entity class names that can be used as garage access point. The action will be displayed on all entities defined in this array.
 
 ### `"EnableGroupFeatures"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 If the expansion group mod is loaded the virtual garage includes some additional features that can be enabled/disabled here.
 
 ### `"GroupStoreMode"`
 Enum.
 
-0 - Group members can only store vehicles of other group members.
-
-1 - Group members can only retrieve vehicles of other group members.
-
-2 - Group members can store and retrieve vehicles of other group members.
+- 0 = Group members can only store vehicles of other group members.
+- 1 = Group members can only retrieve vehicles of other group members.
+- 2 = Group members can store and retrieve vehicles of other group members.
 
 ### `"EnableMarketFeatures"`
-Bool.
+Boolean.
 
-0 - Disable
-
-1 - Enable
+- 0 = Disable
+- 1 = Enable
 
 If the expansion market mod is loaded the virtual garage includes some additional features that can be enabled/disabled here.
 
@@ -136,7 +121,8 @@ Integer.
 
 Controls how many vehicles can be stored in the territory garage by the territory members when the certain upgrade is installed.
 
-### `"MaxRangeTier1 - MaxRangeTier3"`
-Float.
+### `"ParkingMeterEnableFlavor"`
+Boolean.
 
-Controls the detection range within the parking meter detects vehicles that can be stored in the territory garage by the territory members when the certain upgrade is installed.
+- 0 = Disable
+- 1 = Enable some cosmetic changes to the parking meter which doesnt affect gameplay in anyway. This is just a small easter egg.
