@@ -1,3 +1,7 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-AI)
+
+***
+
 YourMod/Scripts/3_Game
 ```c
 [eAIRegisterFaction(eAIFactionReforger)]
