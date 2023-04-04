@@ -135,7 +135,11 @@ Array. A list of enemy entity classnames (any valid class will do, can be actual
 
 To spawn AI when using the DayZ-Expansion-AI mod, specify each string like this (example):
 
-`"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false"`
+`"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout"`
+
+`"eAI_SurvivorM_Mirek|faction:Mercenaries,loadout:BanditLoadout,canbelooted:false,name:JenkinsLeeroy"`
+
+For more informations, you can read more at [https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-AI](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-AI)
 
 ### `"Containers"` -> `"ItemCount"`
 Integer. How many items can spawn in this container. You can also set it to -1 to use the ItemCount from the top of the airdropsettings file.
@@ -155,6 +159,6 @@ Boolean.
 
 Please make sure the last } of the loot list doesn't have the , in }, like in the example !
 
-# Raw file
+# Example file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/AirdropSettings.json
