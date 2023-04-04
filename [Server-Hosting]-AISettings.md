@@ -30,11 +30,7 @@ This setting can be overridden in each patrols themselves.
 ### `"Admins"`
 TStringArray. A list of steam id in quotes to allow access to a debug menu for AI
 
-You will need to give your [SteamID64](https://www.steamidfinder.com/) to make yourself admin
-
-```json
-"Admins":["76561198959715227"]
-```
+For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Debug-Menu)
 
 ### `"MaximumDynamicPatrols"`
 Integer. How many patrols are allowed to exist at once
@@ -62,7 +58,7 @@ Boolean.
 ### `"PlayerFactions"`
 TStringArray. A list of Factions in quotes. One of this listed factions will be randomly assigned to new players
 
-More info at [https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction)
+For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction)
 
 # Example file
 
