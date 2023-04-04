@@ -1,3 +1,7 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Expansion-AI)
+
+***
+
 YourMod/Scripts/4_World
 ```c
 class eAIFormationL: eAIFormation
