@@ -49,6 +49,12 @@ Bool.
 - 0 = Bookmarks won't be displayed for each book categories (pages)
 - 1 = Bookmarks will be displayed on the top of the book for quick navigation between the categories.
 
+### `"ShowHaBStats"`
+Bool. If the mod Heroes and Bandits is loaded, this setting will be added
+
+- 0 = Do not show any stats related to Heroes and Bandits
+- 1 = Display stats related to Heroes and Bandits
+
 ### `"RuleCategories"`
 Array. Contain all the rules categories.
 
