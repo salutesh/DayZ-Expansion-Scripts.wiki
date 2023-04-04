@@ -14,14 +14,19 @@ Inside this file you will see a setting similar to this:
 ```
 This setting allows you to specify what faction your players will be in (randomly). You can currently choose between these factions:
 
-- West -> Friendly toward Civilian and West
-- East -> Friendly toward Civilian and East
-- Raiders -> Hostile toward everyone, including other Raiders (unless they are part of the same group)
-- Mercenaries -> Hostile toward everyone except other Mercenaries
-- Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
-- Passive -> Always friendly toward others until attacked
-- Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
-- Shamans -> Friendly towards other shamans, won't attack or be attacked by Zs and animals
+| **Name**                | **Friendly With**                                                                                                                      |
+|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Civilian**            | Everyone                                                                                                                               |
+| **East**                | East and Civilian                                                                                                                      |
+| **West**                | West and Civilian                                                                                                                      |
+| **Guards**              | Guards and Passive and players as long as they dont act aggressive (punching, driving fast toward them, raising your weapon, etc)      |
+| **InvincibleGuards**    | Same than Guards but this faction (InvicibleGuards) cannot be killed                                                                   |
+| **Mercenaries**         | Nobody, including other Mercenaries (unless they are part of the same group) |
+| **Observers**           | Animals and Zombies                                                                                                                    |
+| **InvincibleObservers** | Same than Obervers but this faction (InvicibleObservers) cannot be killed                                                              |
+| **Passive**             | Always friendly toward others until attacked                                                                                                                               |
+| **Raiders**             | Nobody, including other Raiders (unless they are part of the same group)                                                                                                                                |
+| **Shamans**             | Shamans and Passive and Animals and Zombies (zombies and animals wont attack this faction)                                                                                            |
 
 ```json
 "PlayerFactions":["West"]
