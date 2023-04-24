@@ -22,7 +22,7 @@ Then all you will have to do is to configure your items and how much they are wo
     "InitStockPercent": 75,
     "Items": [
         {
-            "ClassName": "moneyeuro_1000",
+            "ClassName": "Example_moneyeuro_1000",
             "MaxPriceThreshold": 1000,
             "MinPriceThreshold": 1000,
             "SellPricePercent": -1,
@@ -32,7 +32,7 @@ Then all you will have to do is to configure your items and how much they are wo
             "Variants": []
         },
         {
-            "ClassName": "moneyeuro_100",
+            "ClassName": "Example_moneyeuro_100",
             "MaxPriceThreshold": 100,
             "MinPriceThreshold": 100,
             "SellPricePercent": -1,
@@ -42,7 +42,7 @@ Then all you will have to do is to configure your items and how much they are wo
             "Variants": []
         },
         {
-            "ClassName": "moneyeuro_10",
+            "ClassName": "Example_moneyeuro_10",
             "MaxPriceThreshold": 10,
             "MinPriceThreshold": 10,
             "SellPricePercent": -1,
@@ -52,7 +52,7 @@ Then all you will have to do is to configure your items and how much they are wo
             "Variants": []
         },
         {
-            "ClassName": "moneyeuro_1",
+            "ClassName": "Example_moneyeuro_1",
             "MaxPriceThreshold": 1,
             "MinPriceThreshold": 1,
             "SellPricePercent": -1,
@@ -88,10 +88,10 @@ The Market Trader settings files are located in your servers profile directory (
 Example:
 ```json
 "Currencies": [
-    "moneyeuro_1000",
-    "moneyeuro_100",
-    "moneyeuro_10",
-    "moneyeuro_1"
+    "Example_moneyeuro_1000",
+    "Example_moneyeuro_100",
+    "Example_moneyeuro_10",
+    "Example_moneyeuro_1"
 ],
 ```
 
@@ -107,10 +107,10 @@ The MarketSettings file is located in your mission directory (`mpmissions/dayzof
 Example:
 ```json
 "Currencies": [
-    "moneyeuro_1000",
-    "moneyeuro_100",
-    "moneyeuro_10",
-    "moneyeuro_1"
+    "Example_moneyeuro_1000",
+    "Example_moneyeuro_100",
+    "Example_moneyeuro_10",
+    "Example_moneyeuro_1"
 ],
 ```
 
