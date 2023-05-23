@@ -106,12 +106,9 @@ modded class ExpansionFlagTextures
 		super.Load();
 		// This is where you want to add or remove flags !
 		Add("<path to flag texture>", "Flag Example 1");
+		Add("<path to flag texture>", "Flag Example 2");  // etc
 	};
 };
-```
-To add a flag you need to add the following line:
-```c
-Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
 ```
 If you want to remove a flag that is already added by expansion you will need to add the following line to that modification:
 ```c
