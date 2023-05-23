@@ -96,7 +96,7 @@ class CfgVehicles
 };
 ```
 ## FlagSample.c
-To add a flag texture you need to add the following lines and modifications to your mod within the game script module (3_Game):
+In case you do **NOT** create a flag item as shown above, you have to add the flag texture for the flag menu manually by adding the following to your mod within the game script module (3_Game):
 ```c
 
 modded class ExpansionFlagTextures
@@ -113,7 +113,7 @@ To add a flag you need to add the following line:
 ```c
 Add("ModName\\data\\flag_name_co.paa", "MyFlagName");
 ```
-If you want to remove a flag that is arleady added by expansion you will need to add the following line to that modification:
+If you want to remove a flag that is already added by expansion you will need to add the following line to that modification:
 ```c
 Remove("DayZExpansion\\Objects\\Structures\\Flags\\data\\logos\\flag_expansion_co.paa");
 ```
