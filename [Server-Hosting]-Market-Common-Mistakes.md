@@ -61,5 +61,5 @@ Example :
 ![Trader not loading](https://cdn.discordapp.com/attachments/936296369755406377/1001923824490647572/unknown.png)
 
 Two possibilities : 
-1 - Your trader .json is broken, validate your file !
-2 - Your trader is not inside a `traderzone`
+1. Your trader .json is broken, validate your file !
+2. Your trader is not inside a `traderzone`
