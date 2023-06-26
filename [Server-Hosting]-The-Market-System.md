@@ -35,3 +35,4 @@ For more detailed information on all the settings you can change for the market,
 
 # Misc
 - [[Server Hosting] Community made configs for various mods](https://github.com/ExpansionModTeam/DayZ-Expansion-Unnoficial-Market-Settings)
+- [[Server Hosting] Common Mistakes (Troubleshooting)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Common-Mistakes)
