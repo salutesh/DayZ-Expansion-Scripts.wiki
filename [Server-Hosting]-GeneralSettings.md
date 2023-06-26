@@ -59,12 +59,12 @@ Bool. Only work for ChernarusPlus !
 Integer.
 
 - 0 = Disabled - The streets lights are off;
-- 1 = Generators - Currently unused. Would require you to fix a generator to make street lights work. - **CURRENTLY DOESNT WORK**
+- 1 = Generators - Currently unused. Would require you to fix a generator to make street lights work.
 - 2 = Always On - Street lights are emitting lights but some of them will stay off intentionnaly.
 - 3 = Always On (Everywhere) - Force every lights to be turned on;
 
 ### `"EnableGenerators"` - **CURRENTLY DOESNT WORK**
-Bool. Currently unused 
+Bool. Currently unused. However you can spawn yourself this generators as events !
 
 - 0 = No generators will be spawned inside the towns and villages.
 - 1 = Will spawn in towns and villages generators for the mode 1 for "EnableLamps".
