@@ -56,3 +56,10 @@ Example :
 }, <=== Remove the comma if it's the last spawn position of your list !
 ```
 2 - The other possibility is a **invalid** spawn position which is not safe to spawn a vehicle. It could be because of objects too close to the configured spawn position for example
+
+### `"Stuck at Loading Trader..."`
+![Trader not loading](https://cdn.discordapp.com/attachments/936296369755406377/1001923824490647572/unknown.png)
+
+Two possibilities : 
+1 - Your trader .json is broken, validate your file !
+2 - Your trader is not inside a `traderzone`
