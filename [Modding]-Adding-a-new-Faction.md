@@ -7,7 +7,7 @@ YourMod/Scripts/3_Game
 [eAIRegisterFaction(eAIFactionReforger)]
 class eAIFactionReforger : eAIFaction
 {
-	void eAIFactionEast()
+	void eAIFactionReforger()
 	{
 		// The name of your Faction
 		m_Name = "Reforger";
