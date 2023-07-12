@@ -1,169 +1,193 @@
 List of the default **expansion** icon names for any **expansion** settings like market, map market, notification, quests.
 
 ```
-Airdrop
+Ambush
 Animal Skull
 Apple
 Apple Core
-Arrow
 Arrows
 Axe
+Arrow
+Airdrop
+Anomaly
 Backpack
 Bandage
-Base
+Bandit
 Batteries
-Battery Empty
-Battery Full
-Battery Low
-Battery Med
-Bear
 Berries
 Binoculars
-Boat
 Bolt
 Bonfire
-Book 1
-Book 2
 Bottle
 Bow
+Base
+Boat
+Book 1
+Book 2
 Broken Lighter
-Can Of Beans Big
-Can Of Beans Small
+Bear
 Car
 Car 2
+Craft
+Can Of Beans Big
+Can Of Beans Small
 Car Keys
 Carrot
 Chain Saw
 Chicken
 Chocolate
 Cigarets
-Claw
+Circuit Board
 Cloth
 Compass
 Corn
-Cow
-Craft
-Cross
 Crowbar
+Cow
+Claw
+Coins
+Coins 2
+Codelock
 Deliver
 Dinosaur Skull
-Discord
-Drip
 Dry Wood
+Drip
 Ear
-Eatable Flowers
-Electrical Tape
-Ellipse
-Empty Can
+Eye
 Error
 Exclamationmark
-Expansion
-Expansion B/W
-Eye
+Ellipse
+Eatable Flowers
+Electrical Tape
+Empty Can
+Fishing
 Fireplace
 Fish
-Fishing
 Flare
 Flare Gun
 Flare Gun Ammo
 Flashlight
-Forums
 Fox
 Frying Pan
+Grab
+Group
 Gas
 Gas Mask
-GitHub
 Golf Club
 Goose
-Grab
 Grenade
-Group
-Guilded
 Guitar
 Gun
 Gun Bullets
-Hammer
 Heart
+Hook
 Helicopter
+Hammer
 Herbal Medicine
 Home Made Grenade
-Homepage
-Hook
 Human Skull
+Info
 Infected 1
 Infected 2
-Info
 Insect
+Knife
 Kitchen Knife
 Kitchen Knife Big
-Knife
 Ladder
 Lantern
 Lighter
-Machette
+Menu
+Marker
 Map
 Map Marker
-Marker
+Moon
+Machette
 Matches
 Medic Box
-Menu
-Moon
 Mushrooms
-Nails
 Note
+Nails
 Open Hand
 Orientation
-Paper
-Paper Map
-Patreon
-PayPal
+Options
 Pen
 Persona
 Pill
+Paper Map
+Paper
 Pills
 Pipe Wrench
 Powder
 Pumpkin
 Questionmark
 Questionmark 2
-Rabbit
-Racoon
 Radiation
 Radio
+Rabbit
+Racoon
 Radio
 Rat
-Reddit
 Rock 1
 Rock 2
 Rope
-Saw
-Scrap Metal
-Screwdriver
-Shield
-Shotgun
-Shotgun Bullets
-Shovel
 Skull 1
 Skull 2
 Skull 3
-Snow
-Soda
-Square
 Star
-Steam
 Sun
-Tent
-Tent
+Snow
+Square
+Shield
+Saw
+Scrap Metal
+Screwdriver
+Shotgun
+Shotgun Bullets
+Shovel
+Soda
+Soldier
+Status
 Territory
-Thermometer
 Trader
-Twitter
+Tent
+Thermometer
+Tent
 Vehicle Crash
-Walkie Talkie
 Water 1
 Water 2
+Walkie Talkie
 Water Jug
 Wild Pork
 Worms
+Three Stick
+Sleeping Bag
+Slingshot
+Molotov
+Lizard
+Cooked Meat 1
+Cooked Meat 2
+Cooked Meat 3
+Collection Of Bolts
+Collection Of Sticks 1
+Collection Of Sticks 2
+Collection Of Sticks 3
+Collection Of Sticks 4
+Discord
+Reddit
+Steam
+GitHub
+Homepage
+Forums
+Twitter
 YouTube
+Patreon
+Guilded
+PayPal
+Cross
+Battery Full
+Battery Med
+Battery Low
+Battery Empty
+Clock Blank
+Expansion
+Expansion B/W
 ```
