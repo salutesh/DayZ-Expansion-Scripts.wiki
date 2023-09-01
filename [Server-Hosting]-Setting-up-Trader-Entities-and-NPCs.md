@@ -72,7 +72,7 @@ ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loado
 For AI traders, you can also assign a different faction:
 
 ```
-ExpansionTraderDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout,faction:Guards
+ExpansionTraderAIDenis.Weapons|11833.576 140.605 12469.492|110 0 0|name:Mark,loadout:MyTraderLoadout,faction:Guards
 ```
 
 
