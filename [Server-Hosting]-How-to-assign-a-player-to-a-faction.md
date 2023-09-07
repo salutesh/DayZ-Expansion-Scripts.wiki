@@ -2,6 +2,8 @@
 
 ***
 
+Please Note: You can also give a faction to a player with DayZ Expansion Quests, however we wont explain you how in this guide.
+
 # 1) Finding AISettings.json
 
 Inside your server profile go inside `ExpansionMod/Settings/AISettings.json` (the server profile is where you will find the crash logs, script logs, rpt, permissionframework, expansionmod, console.log and many other folders related to mods. This folder sadly can be renamed and can be found under many names like "config", "instance", "profile" or "sc" to only name a few)
