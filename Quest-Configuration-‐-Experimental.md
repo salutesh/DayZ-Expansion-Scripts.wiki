@@ -53,11 +53,6 @@ Integer.
 Follow-up Quest ID.
 If this quest has a follow quest you need to add the quest ID of the follow-up quest here so it will be automatically shared with the player when he completes the pre-quest.
 
-### `"IsAchivement"`
-Bolean.
-
-Quest is an achievement quest and gets added to new players when they join the server for the first time automatically.
-
 ### `"Repeatable"`
 Boolean.
 
@@ -95,47 +90,6 @@ Can be used to spawn a set of objects when a quest player starts a certain quest
 Add the file name of the .map file that will get loaded without the `.map` extension.
 
 The .map file need to be located in the mission directory at: `MISSION.MAPNAME/expansion/quests/objects`.
-
-### `"Objectives"`
-Array<[ExpansionQuestObjectiveConfigBase](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/QuestObjectiveConfigs/ExpansionQuestObjectiveConfigBase.c)>.
-
-Quest objectives that the player needs to complete to complete the whole quest and to get the quest rewards if there is a reward defined.
-Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
-
-```json
-{
-    "ConfigVersion": 18,
-    "ID": 2,
-    "ObjectiveType": 5
-}
-```
-* `"ConfigVersion"`
-Integer.
-The same configuration version is used in the quest objective configuration files.
-* `"ID"`
-Integer.
-Objective ID from the objective configuration.
-* `"ObjectiveType"` 
-Integer.
-Objective Type from the objective configuration.
-```
-TARGET = 2
-TRAVEL = 3
-COLLECT = 4
-DELIVERY = 5
-TREASUREHUNT = 6
-AIPATROL = 7
-AICAMP = 8
-AIVIP = 9
-ACTION = 10
-```
-* `"ObjectiveText"`
-String.
-Objective text.
-Mainly used for marker text labels if the Expansion Navigation mod is also loaded.
-* `"TimeLimit"`
-Integer.
-Time in seconds the player has to complete the objective once the objective is active before the quest is failed and canceled.
 
 ### `"QuestItems"`
 Array<[ExpansionQuestItemConfig](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/ExpansionQuestItemConfig.c)>.
@@ -199,6 +153,45 @@ Array<Integer>.
 
 Unique quest NPC IDs from the quest NPC configuration of the NPCs that will turn in the quest when completed.
 
+### `"IsAchivement"`
+Bolean.
+
+Quest is an achievement quest and gets added to new players when they join the server for the first time automatically.
+
+### `"Objectives"`
+Array<[ExpansionQuestObjectiveConfigBase](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Quests/Scripts/4_World/DayZExpansion_Quests/Systems/Quests/QuestObjectiveConfigs/ExpansionQuestObjectiveConfigBase.c)>.
+
+Quest objectives that the player needs to complete to complete the whole quest and to get the quest rewards if there is a reward defined.
+Take a look at the [objectives configuration page](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration) for further information.
+
+```json
+{
+    "ConfigVersion": 18,
+    "ID": 2,
+    "ObjectiveType": 5
+}
+```
+* `"ConfigVersion"`
+Integer.
+The same configuration version is used in the quest objective configuration files.
+* `"ID"`
+Integer.
+Objective ID from the objective configuration.
+* `"ObjectiveType"` 
+Integer.
+Objective Type from the objective configuration.
+```
+TARGET = 2
+TRAVEL = 3
+COLLECT = 4
+DELIVERY = 5
+TREASUREHUNT = 6
+AIPATROL = 7
+AICAMP = 8
+AIVIP = 9
+ACTION = 10
+```
+
 ### `"QuestColor"`
 Integer.
 The main color of the quest will be used to display it in the menus and quest HUD.
@@ -248,18 +241,17 @@ They still always get deleted when the quest is canceled!
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 14,
+    "ConfigVersion": 19,
     "ID": 1,
     "Type": 1,
     "Title": "The Survivors",
     "Descriptions": [
-        "As you approach the camp, a few guards step forward, one of them is blocking your path. He looks you up and down with suspicion and says, \"Hold it right there, stranger. This camp is for survivors only. We don't need any troublemakers or bandits causing problems.\" You explain that you're not here to harm anyone and that you are just looking for help. The guard's expression softens slightly, but he still seems wary. \"Fine. But don't try anything funny. I'll let you in, but you'll need to talk to John. He's in charge around here and if he vouches for you, you can stay. If not, we'll show you the door. Got it?\" The guard steps aside and lets you pass, but he keeps a close eye on you as you make your way to John's location. You can't help but feel a bit uneasy as you navigate the unfamiliar camp.",
-        "Talk to John, I have nothing else to say to you..",
-        "As you enter the small building you spot a guy standing near a barrel with a fire warming himself up. Is this John?"
+        "As you approach the camp, a few guards steps forward, one of them is blocking your path. He looks you up and down with suspicion and says, \"Hold it right there, stranger. This camp is for survivors only. We don't need any troublemakers or bandits causing problems.\" You explain that you're not here to harm anyone and that you are just looking for help. The guard's expression softens slightly, but he still seems wary. \"Fine. But don't try anything funny. I'll let you in, but you'll need to talk to \"Victor\". He's in charge around here and if he vouches for you, you can stay. If not, we'll show you the door. Got it?\" The guard steps aside and lets you pass, but he keeps a close eye on you as you make your way to Victor's location. You can't help but feel a bit uneasy as you navigate the unfamiliar camp.",
+        "Talk to \"Viktor\", i have nothing else to say to you..",
+        "As you enter the small building you spot a guy standing near a barrel with a fire warming himself up. Is this Viktor?"
     ],
-    "ObjectiveText": "Talk to John.",
-    "FollowUpQuest": 4,
-    "IsAchivement": 0,
+    "ObjectiveText": "Talk to \"Victor\".",
+    "FollowUpQuest": 2,
     "Repeatable": 0,
     "IsDailyQuest": 0,
     "IsWeeklyQuest": 0,
@@ -267,16 +259,11 @@ Example configuration JSON file:
     "Autocomplete": 0,
     "IsGroupQuest": 0,
     "ObjectSetFileName": "",
-    "Objectives": [
-        {
-            "ConfigVersion": 18,
-            "ID": 3,
-            "ObjectiveType": 3
-        }
-    ],
     "QuestItems": [],
     "Rewards": [],
     "NeedToSelectReward": 0,
+    "RandomReward": 0,
+    "RandomRewardAmount": 0,
     "RewardsForGroupOwnerOnly": 1,
     "QuestGiverIDs": [
         1
@@ -284,14 +271,23 @@ Example configuration JSON file:
     "QuestTurnInIDs": [
         2
     ],
-    "QuestColor": -8464673,
+    "IsAchievement": 0,
+    "Objectives": [
+        {
+            "ConfigVersion": 21,
+            "ID": 3,
+            "ObjectiveType": 3
+        }
+    ],
+    "QuestColor": 0,
     "ReputationReward": 0,
     "ReputationRequirement": -1,
     "PreQuestIDs": [],
     "RequiredFaction": "",
     "FactionReward": "",
     "PlayerNeedQuestItems": 1,
-    "DeleteQuestItems": 1
+    "DeleteQuestItems": 1,
+    "SequentialObjectives": 1
 }
 ```
 ***
