@@ -1,5 +1,7 @@
 You can add your own icons which you can access by their name (must be unique!) in various systems like the map markers, notifications and market for categories/traders by overriding `ExpansionIcons::Generate` (don't forget to call `super` or you'll break icons elsewhere):
 
+This file need to be inside `3_Game`
+
 ```c
 modded class ExpansionIcons
 {
