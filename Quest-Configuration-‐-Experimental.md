@@ -29,7 +29,7 @@ NORMAL = 1
 ### `"Title"`
 String.
 
-> Quest title.
+Quest title.
 
 ### `"Descriptions"`
 Array<String>.
