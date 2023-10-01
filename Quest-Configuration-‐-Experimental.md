@@ -38,8 +38,8 @@ Should have only max. 3 entries in the array!
 Each index has its own use in the system.
 ```
 0 - Description of getting the quest.
-1 - Description while the quest is active.
-2 - Description when taking in quest.
+1 - Description while the quest is active (only visible at the given quest NPCs).
+2 - Description when taking in quest. (only visible at the given quest turn-in NPC).
 ```
 
 ### `"ObjectiveText"`
@@ -255,6 +255,11 @@ Boolean.
 
 Controls if the quest items will be deleted when the quest is completed or not. 
 They still always get deleted when the quest is canceled!
+
+### `"SequentialObjectives"`
+Boolean.
+
+Controls if the configured quest objectives need to be completed in sequential order or if they are all active and can be completed all the time when the quest is active.
 
 ***
 Example configuration JSON file:
