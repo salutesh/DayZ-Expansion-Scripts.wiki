@@ -117,7 +117,9 @@ Quest rewards that the player will receive when turning in the quest and all obj
   "ClassName": "TaloonBag_Blue",
   "Amount": 1,
   "Attachments": [],
-  "HealthPercent": 100
+  "DamagePercent": 0,
+  "QuestID": -1,
+  "Chance": 1.0
 }
 ```
 * `"ClassName"`
@@ -129,14 +131,30 @@ How many units/items should the player get of the item?
 * `"Attachments"`
 Array<String>.
 Attachments that will be applied to the main reward item given.
-* `"HealthPercent"`
+* `"DamagePercent"`
 Integer.
-The health of the reward item the player will get. Damage is also applied to the attachments when not 100.
+The damage percent value of the reward item the player will get. Damage is also applied to the attachments.
+* `"QuestID"`
+Integer.
+If the item should be usable and turn out a certain quest then add the quest ID of that quest here to make the reward item a quest giver item.
+* `"Chance"`
+Float.
+Only used if the "RandomReward" parameter is set to 1 (true). Sets the chance of the reward to be selected when the quest is completed and the rewards are selected randomly.
 
 ### `"NeedToSelectReward"`
 Boolean.
 
-If enabled and there are multiple rewards for the quest in the Rewards array the player needs to select one reward when he turns in the quest from the given rewards.
+If enabled and there are multiple rewards for the quest in the rewards array the player needs to select one reward when he turns in the quest from the given rewards.
+
+### `"RandomReward"`
+Boolean.
+
+If enabled and there are multiple rewards for the quest in the rewards array then random rewards will be selected on quest completion based on the given reward chances and the amount of reward items to spawn set in the "RandomRewardAmount" parameter.
+
+### `"RandomRewardAmount"`
+Integer.
+
+Amount of randomly selected reward items each quest player will get on quest completion when the "RandomReward" parameter is enabled and there are multiple rewards for the quest in the rewards array.
 
 ### `"RewardsForGroupOwnerOnly"`
 Boolean.
@@ -166,9 +184,9 @@ Take a look at the [objectives configuration page](https://github.com/salutesh/D
 
 ```json
 {
-    "ConfigVersion": 18,
-    "ID": 2,
-    "ObjectiveType": 5
+    "ConfigVersion": 21,
+    "ID": 3,
+    "ObjectiveType": 3
 }
 ```
 * `"ConfigVersion"`
@@ -188,8 +206,9 @@ DELIVERY = 5
 TREASUREHUNT = 6
 AIPATROL = 7
 AICAMP = 8
-AIVIP = 9
+AIESCORT = 9
 ACTION = 10
+CRAFTING = 11
 ```
 
 ### `"QuestColor"`
