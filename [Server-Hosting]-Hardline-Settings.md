@@ -136,7 +136,7 @@ Collectable = 10
 Ingredient = 11
 ```
 
-Example configuration JSON file:
+Example setting JSON file:
 ```json
 {
     "m_Version": 10,
