@@ -608,7 +608,7 @@ The stock and items given in the "Collections" array will then be added to the r
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 2,
     "ObjectiveText": "Eliminate 10 infected.",
@@ -698,7 +698,8 @@ Example:
         "SpecialWeapon": 0,
         "AllowedWeapons": [],
         "ExcludedClassNames": [],
-        "CountAIPlayers": 0
+        "CountAIPlayers": 0,
+        "AllowedTargetFactions": []
     }
 }
 ```
@@ -745,14 +746,19 @@ Class names of entities that will not count towards the objective when eliminate
 ### `"CountAIPlayers"`
 Boolean.
 
-If the target entitiy is a type of expansion AI unit this paramter controls if AI eliminations will count towards the quest objective.
+If the target entity is a type of expansion AI unit this parameter controls if AI eliminations will count towards the quest objective.
+
+### `"AllowedTargetFactions"`
+Array[String].
+
+Names of the factions a kill target can be in when it is a player or AI. Kills will be only counted when the target was in one of the given factions.
 ***
 ## Travel Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 2,
     "ObjectiveType": 3,
     "ObjectiveText": "Travel to the outpost in Jalovisko:",
@@ -804,7 +810,7 @@ Controls if the distance check will trigger and set the objective to incomplete 
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 6,
     "ObjectiveText": "Find the hidden stash at the marked location:",
