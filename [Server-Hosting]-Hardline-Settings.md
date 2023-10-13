@@ -2,47 +2,47 @@
 
 ## Setting Parameters:
 ### `"m_Version"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Current setting file version. Never change this unless you know what you are doing!
 
 ### `"PoorItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "poor".
 
 ### `"CommonItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "common".
 
 ### `"UncommonItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "uncommon".
 
 ### `"RareItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "rare".
 
 ### `"EpicItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "epic".
 
 ### `"LegendaryItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "legendary".
 
 ### `"MythicItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "mythic".
 
 ### `"ExoticItemRequirement"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
 
 Required player reputation points to buy/sell an item from the market that has the rarity "exotic".
 
@@ -97,7 +97,23 @@ Integer.
 Reputation points a player will lose whenever he dies to an enemy player or another entity.
 
 ### `"DefaultItemRarity"`
-Integer<[https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+Integer<[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+
+Default item rarity for all items that have no entry defined in the "ItemRarity" array.
+
+### `"EntityReputation"`
+Map<String, Integer>.
+
+Need to be a valid entity class name and a reputation value that should get added or deducted from the player when eliminating the certain entity.
+Can be a base class name or a specific one.
+
+### `"ItemRarity"`
+Map<String, [ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)>.
+
+Defines item rarity of an item when the "EnableItemRarity" parameter is enabled. Needs to be a valid item base class name and an item rarity value ([ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)).
+
+
+***
 
 Item rarities [[ExpansionHardlineItemRarity](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Hardline/Scripts/3_Game/DayZExpansion_Hardline/DayZExpansion_Hardline_Enums.c)]:
 ```
@@ -1602,6 +1618,8 @@ Example configuration JSON file:
         "ak_bayonet": 3,
         "hikingbootslow_beige": 3,
         "flag_apa": 3,
+***
+
         "pigsteakmeat": 3,
         "hatchback_02_door_1_1": 4,
         "hatchback_02_door_1_2": 4,
