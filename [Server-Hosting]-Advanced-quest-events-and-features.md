@@ -1,4 +1,4 @@
-The following methods can be used in your missions init.c to fire custom-coded events in different quest event scenarios.
+The following methods can be used in your missions init.c to fire custom-coded events in different quest event scenarios:
 
 ```c
 class CustomMission: MissionServer
