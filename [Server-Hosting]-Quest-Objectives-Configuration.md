@@ -67,7 +67,7 @@ to reuse this objective in other quests with different time limit values or with
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 10,
     "ObjectiveType": 10,
     "ObjectiveText": "Activate the flax flow control panel in A-3:",
@@ -95,12 +95,12 @@ Example: If we would add the name "PotatoSeed" in here and the player would need
 Array[String].
 
 Class names of items/entities that are not allowed for this action objective.
-Example: If we would add the name "PotatoSeed" in here and the player would need to execute the "Plant seed" action then the objective would only be completed when the player used any seed but not when he used "PotatoSeed" for the plant action.
+Example: If we add the name "PotatoSeed" in here and the player would need to execute the "Plant seed" action then the objective would only be completed when the player used any seed but not when he used "PotatoSeed" for the plant action.
 
 ### `"ExecutionAmount"`
 Integer.
 
-Controls how many times the action need to be executed to compelte this objective.
+Controls how many times the action needs to be executed to complete this objective.
 
 ***
 ## AI Camp Objective Configuration Parameters:
@@ -108,7 +108,7 @@ Controls how many times the action need to be executed to compelte this objectiv
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 8,
     "ObjectiveText": "Kill all 5 Soldiers at the marked location:",
@@ -228,7 +228,7 @@ If enabled the kills will only get counted when the killed unit has been killed 
 ### `"AllowedWeapons"`
 Array[String].
 
-If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
 
 ### `"MinDistRadius"`
 Float.
@@ -254,7 +254,7 @@ Controls if spawned AI can be looted or not.
 Integer.
 
 Controls the radius from the objective position that will mark the area within infected will get deleted.
-Set to 0 so infected dont get deleted when in that area.
+Set to 0 so infected don't get deleted when in that area.
 
 ## AI Patrol Objective Configuration Parameters:
 
@@ -410,7 +410,7 @@ Controls if spawned AI can be looted or not.
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 9,
     "ObjectiveText": "Bring the VIP to the marked location.",
@@ -422,10 +422,12 @@ Example:
     ],
     "MaxDistance": 10.0,
     "AIVIP": {
-        "NPCLoadoutFile": "SurvivorLoadout.json"
+        "NPCLoadoutFile": "SurvivorLoadout.json",
+        "NPCClassName": "eAI_SurvivorF_Frida"
     },
     "MarkerName": "Escort VIP",
-    "ShowDistance": 1
+    "ShowDistance": 1,
+    "CanLootAI": 0
 }
 ```
 ### `"Position"`
@@ -443,6 +445,11 @@ String.
 
 NPC loadout file. Same as for AI patrol settings.
 
+### `"NPCClassName"`
+String.
+
+NPC class name of the eAI entity that should be used to spawn in the VIP NPC. Leave the field empty to get a random AI unit.
+
 ### `"MarkerName"`
 String.
 
@@ -453,13 +460,18 @@ Boolean.
 
 Controls whether the distance to the objective position will be displayed in the quest HUD.
 
+### `"CanLootAI"`
+Boolean.
+
+Controls if spawned AI can be looted or not.
+
 ***
 ## Collection Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 4,
     "ObjectiveText": "Catch and deliver 3 mackerel's.",
@@ -467,7 +479,8 @@ Example:
     "Collections": [
         {
             "Amount": 3,
-            "ClassName": "Mackerel"
+            "ClassName": "Mackerel",
+            "QuantityPercent": -1
         }
     ],
     "MaxDistance": 10.0,
@@ -487,7 +500,7 @@ There is always a class name and amount needed to define an entry correctly.
 Float.
 
 Distance for the range check to the quest turn-in NPC position before the objective range check triggers.
-The quest players need to have to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
+The quest players need to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
 
 ### `"MarkerName"`
 String.
@@ -517,7 +530,7 @@ If this parameter is enabled and players still have more than one objective item
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 11,
     "ObjectiveText": "Craft a stone knife:",
@@ -543,7 +556,7 @@ How many times does the crafting action need to be executed to complete the obje
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 21,
     "ID": 1,
     "ObjectiveType": 5,
     "ObjectiveText": "Deliver the note to the hunter \"Eddie\":",
@@ -551,7 +564,8 @@ Example:
     "Collections": [
         {
             "Amount": 1,
-            "ClassName": "ExpansionQuestItemPaper"
+            "ClassName": "ExpansionQuestItemPaper",
+            "QuantityPercent": -1
         }
     ],
     "MaxDistance": 5.0,
@@ -564,12 +578,13 @@ Example:
 Array[ExpansionQuestObjectiveDelivery].
 
 Items the quest players need to deliver for this objective and will be spawned on the main quest player when the quest with this objective is accepted/started. There is always a class name and amount needed to define an entry correctly.
+"QuantityPercent" is needed when the player delivers items such as ammo or pills that can be stacked, "QuantityPercent" controls the stack size amount that gets spawned on the quest player when starting the quest. 10 should be used here as a value when the item has a quantity to match with the needed amount.
 
 ### `"MaxDistance"`
 Float.
 
 Distance for the range check to the quest turn-in NPC position before the objective range check triggers.
-The quest players need to have to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
+The quest players need to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
 
 ### `"MarkerName"`
 String.
