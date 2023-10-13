@@ -1,4 +1,10 @@
-`WORK IN PROGRESS - Please note that the content of this page may change in the future and is not final!`
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
+
+***
+
+# 1) Finding HardlineSettings.json
+
+Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find the **HardlineSettings.json**
 
 ## Setting Parameters:
 ### `"m_Version"`
