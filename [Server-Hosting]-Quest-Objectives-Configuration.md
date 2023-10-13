@@ -2,13 +2,13 @@
 
 ***
 ## File Information:
-You can name a objective configuration file to what ever you want as long as it has the .json file extention and is placed in the related objective configurations folder.
+You can name an objective configuration file to whatever you want as long as it has the .json file extension and is placed in the related objective configurations folder.
 
 ## Main Objective Configuration Parameters:
 ### `"ConfigVersion"`
 Integer.
 
-Current config file verstion. NEVER CHANGE THIS!
+Current config file version. NEVER CHANGE THIS!
 
 ### `"ID"`
 Integer.
@@ -33,18 +33,20 @@ AIPATROL = 7
 AICAMP = 8
 AIVIP = 9
 ACTION = 10
+CRAFTING = 11
 ```
-There is different objective types that all do something different when added to a quest and every objective has a different configuration depending on the objective type:
+There are different objective types that all do something different when added to a quest and every objective has a different configuration depending on the objective type:
 ```
 TARGET = Quest player/s will need to kill certain amount of mobs/players. (Optional: With a special weapon).
 TRAVEL = Quest player/s will need to go to location XY.
-COLLECT = Quest player/s will need to collect/find a certain amount of an item.
-DELIVERY = Quest player will need to deliver a given item to a certain position and NPC.
-TREASUREHUNT = Quest player/s will need to find a certain location that contains a stashed treasure.
-AIPATROL = Quest player/s will need to clear a AI patrol. (Optional: With a special weapon).
-AICAMP = Quest player/s will need to clear a AI Camp. (Optional: With a special weapon).
+COLLECT = Quest player/s will need to collect/find a certain amount of items.
+DELIVERY = The Quest player/s will need to deliver given items to a certain position and NPC.
+TREASUREHUNT = Quest player/s will need to find a location containing a stashed treasure.
+AIPATROL = Quest player/s will need to clear an AI patrol. (Optional: With a special weapon).
+AICAMP = Quest player/s will need to clear an AI Camp. (Optional: With a special weapon).
 AIVIP = Quest player/s will need to protect and escort a AI to a certain location.
 ACTION = Quest player/s will need to execute a certain Action.
+CRAFTING  = Quest player/s will need to craft certain items.
 ```
 
 ### `"ObjectiveText"`
@@ -191,7 +193,7 @@ Example:
 ### `"Positions"`
 Array[Vector].
 
-Positions where a AI unit will spawn at. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
+Positions where an AI unit will spawn. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
 
 ### `"NPCSpeed"`
 String.
@@ -216,7 +218,7 @@ NPC loadout file. Same as for AI patrol settings.
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+Class names that will be used to control kills. If a unit gets killed that is not in this array the kill will not count for this objective.
 
 ### `"SpecialWeapon"`
 Boolean.
@@ -241,10 +243,10 @@ Max. distance the player can be from the objective position so eliminations coun
 ### `"DespawnRadius"`
 Float.
 
-If all quest players leave the objective area and are away in the give range the AI despawn will trigger.
+If all quest players leave the objective area and are away in the given range the AI despawn will trigger.
 
 ### `"CanLootAI"`
-Bolean.
+Boolean.
 
 Controls if spawned AI can be looted or not.
 
@@ -370,7 +372,7 @@ NPC loadout file. Same as for AI patrol settings.
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+Class names that will be used to control kills. If a unit gets killed that is not in this array the kill will not count for this objective.
 
 ### `"SpecialWeapon"`
 Boolean.
@@ -380,7 +382,7 @@ If enabled the kills will only get counted when the killed unit has been killed 
 ### `"AllowedWeapons"`
 Array[String].
 
-If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
 
 ### `"MinDistRadius"`
 Float.
@@ -395,10 +397,10 @@ Max. distance the player can be from the objective position so eliminations coun
 ### `"DespawnRadius"`
 Float.
 
-If all quest players leave the objective area and are away in the give range the AI despawn will trigger.
+If all quest players leave the objective area and are away in the given range the AI despawn will trigger.
 
 ### `"CanLootAI"`
-Bolean.
+Boolean.
 
 Controls if spawned AI can be looted or not.
 
@@ -429,12 +431,12 @@ Example:
 ### `"Position"`
 Vector.
 
-Objective position to where the VIP AI need to be escorted to.
+Objective position to where the VIP AI needs to be escorted.
 
 ### `"MaxDistance"`
 Float.
 
-If the esorted AI is within the given range from the objective position the objective will be triggered as completed.
+If the escorted AI is within the given range from the objective position the objective will be triggered as completed.
 
 ### `"NPCLoadoutFile"`
 String.
@@ -447,9 +449,9 @@ String.
 Text for the objective quest marker. Leave empty to create no marker.
 
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ***
 ## Collection Objective Configuration Parameters:
@@ -479,7 +481,7 @@ Example:
 Array[ExpansionQuestObjectiveDelivery].
 
 Items the quest players need to/can collect for this objective.
-There is always a class name and amount needed to define a entry correctly.
+There is always a class name and amount needed to define an entry correctly.
 
 ### `"MaxDistance"`
 Float.
@@ -493,9 +495,9 @@ String.
 Text for the objective quest marker. Leave empty to create no marker.
 
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ### `"AddItemsToNearbyMarketZone"`
 Boolean.
@@ -508,7 +510,7 @@ The stock and items given in the "Collections" array will then be added to the r
 Boolean.
 
 Controls if the quest players need to collect all the items defined in the "Collections" array or only one.
-If this parameter is enabled and players still have more then one objective item then they will need to select the item they want to use to complete this quest when turning the quest in.
+If this parameter is enabled and players still have more than one objective item then they will need to select the item they want to use to complete this quest when turning the quest in.
 ***
 ## Crafting Objective Configuration Parameters:
 
@@ -534,7 +536,7 @@ Class names of the items the player is able to craft to complete this objective.
 ### `"ExecutionAmount"`
 Integer.
 
-How many times the crafting action need to be executed to complete the objective.
+How many times does the crafting action need to be executed to complete the objective?
 ***
 ## Delivery Objective Configuration Parameters:
 
@@ -561,8 +563,7 @@ Example:
 ### `"Collections"`
 Array[ExpansionQuestObjectiveDelivery].
 
-Items the quest players need to deliver for this objective and that will be spawned on the main quest player when the quest with this objective is accepted/started.
-There is always a class name and amount needed to define a entry correctly.
+Items the quest players need to deliver for this objective and will be spawned on the main quest player when the quest with this objective is accepted/started. There is always a class name and amount needed to define an entry correctly.
 
 ### `"MaxDistance"`
 Float.
@@ -576,9 +577,9 @@ String.
 Text for the objective quest marker. Leave empty to create no marker.
 
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ### `"AddItemsToNearbyMarketZone"`
 Boolean.
@@ -689,27 +690,27 @@ Example:
 ### `"Position"`
 Vector.
 
-Objective positions where the given entities need to be eleminated. Leave empty or set to vector 0 to disable this condition.
+Objective positions where the given entities need to be eliminated. Leave empty or set to vector 0 to disable this condition.
 
 ### `"MaxDistance"`
 Float.
 
-If a objective position is defined then the quest players need to be within given range when they eleminate a target.
+If an objective position is defined then the quest players need to be within a given range when they eliminate a target.
 
 ### `"Amount"`
 Integer.
 
-Amount of elememinations that need to be executed on given entities to complete this objective.
+Amount of eliminations that need to be executed on given entities to complete this objective.
 
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to control kills. If a unit get killed that is not in this array the kill will not count for this objective.
+Class names that will be used to control kills. If a unit gets killed that is not in this array the kill will not count for this objective.
 
 ### `"CountSelfKill"`
-Bolean.
+Boolean.
 
-If the target entitiy is a type of player this paramter controls if player suicides or eliminations on the quest players will count towards the quest objective.
+If the target entity is a type of player this parameter controls if player suicides or eliminations on the quest players will count towards the quest objective.
 
 ### `"SpecialWeapon"`
 Boolean.
@@ -719,12 +720,12 @@ If enabled the kills will only get counted when the killed unit has been killed 
 ### `"AllowedWeapons"`
 Array[String].
 
-If "SpecialWeapon" is enabled then this array controlls the allowed weapons the quest players can and need to use to kill the certain objective targets.
+If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
 
 ### `"ExcludedClassNames"`
 Array[String].
 
-Class names of entities that will not count towards the objective when eleminated.
+Class names of entities that will not count towards the objective when eliminated.
 
 ### `"CountAIPlayers"`
 Boolean.
@@ -761,7 +762,7 @@ Objective positions where the quest players need to travel to.
 ### `"MaxDistance"`
 Float.
 
-If a quest player is within given range to the objective position the objective will get triggered as completed.
+If a quest player is within the given range to the objective position the objective will get triggered as completed.
 
 ### `"MarkerName"`
 String.
@@ -769,17 +770,17 @@ String.
 Text for the objective quest marker. Leave empty to create no marker.
 
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ### `"TriggerOnEnter"`
 Bolean.
 
-Controls if the distance check will trigger when entering the defined objective area. Should always be enabled as this objective type will not complete otherwise!
+Controls if the distance check will trigger when entering the defined objective area. Should always be enabled as this objective type will not be complete otherwise!
 
 ### `"TriggerOnExit"`
-Bolean.
+Boolean.
 
 Controls if the distance check will trigger and set the objective to incomplete when leaving the defined objective area.
 ***
@@ -828,19 +829,19 @@ Example:
 }
 ```
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ### `"ContainerName"`
 String.
 
-Container entity class name that will be used for this objective. The entity class always need to inherit from "ExpansionQuestContainerBase".
+Container entity class name that will be used for this objective. The entity class always needs to inherit from "ExpansionQuestContainerBase".
 
 ### `"DigInStash"`
-Bolean.
+Boolean.
 
-Controls if the container will be digged-in into a underground stash or not.
+Controls if the container will be dug into an underground stash or not.
 
 ### `"MarkerName"`
 String.
@@ -853,14 +854,14 @@ Integer.
 Defines the visibility of the objective quest marker. (4 - visible on map | 2 - visible in world | 6 - visible on map and in world.)
 
 ### `"ShowDistance"`
-Bolean.
+Boolean.
 
-Controls if the distance to the objective position will be displayed in the quest HUD or not.
+Controls whether the distance to the objective position will be displayed in the quest HUD.
 
 ### `"Positions"`
 Array[Vector].
 
-A random position from this array will be selected when the quest with this objective is started and sets it as the stash and objective position.
+A random position from this array will be selected when the quest with this objective is started and set as the stash and objective position.
 
 ### `"Loot"`
 Array[ExpansionLoot].
@@ -870,10 +871,10 @@ Loot reward items that will get spawned/attached into/on the stash.
 ### `"LootItemsAmount"`
 Integer.
 
-Max amount of loot items that will get selected and spawned into the stash from defined expansion loot configuration.
+Max amount of loot items that will get selected and spawned into the stash from the defined expansion loot configuration.
 
 ### `"MaxDistance"`
 Float.
 
-If a quest player is within given range to the objective position the stash will be created and spawned.
+If a quest player is within a given range of the objective position the stash will be created and spawned.
 ***
