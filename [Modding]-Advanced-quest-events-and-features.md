@@ -1,3 +1,5 @@
+# Mission file modding
+
 The following methods can be used in your missions **init.c** to fire custom-coded events in different quest event scenarios.
 Please take note that these are not all useful methods that can be used here. For more information, you can dig in our [script repository](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion).
 
@@ -73,7 +75,65 @@ ExpansionQuestModule.GetModuleInstance().TempQuestHolderExists(4000)
 Advanced useful quest methods:
 ```c
 ExpansionQuest quest;
-//! Condition check if any other quest with the given quests ID is active for other players.
-//! Returns true if an other active quest instance with the same quest ID is found.
+//! Condition check if any other quest with the given quest ID is active for other players.
+//! Returns true if another active quest instance with the same quest ID is found.
 ExpansionQuestModule.GetModuleInstance().IsOtherQuestInstanceActive(quest);
+```
+
+# Mission file modding examples:
+
+Example modifications for mission init.c that can be used with the DayZ-Expansion-Quests mod in combination with the DayZ-Expansion-Hardline and DayZ-Expansion-AI mods.
+
+### Add specific faction reputation to quest players when completing a certain quest
+```c
+class CustomMission: MissionServer
+{
+    //! Event method that fires on quest completion	
+    override void Expansion_OnQuestCompletion(ExpansionQuest quest)
+    {
+        int factionID;
+
+        switch (quest.GetQuestConfig().GetID())
+        {
+            //! Quest ID of the quest where this event should fire
+            case 1:
+            {
+                typename factionType = eAIFactionEast; //! Faction type class name for that the player should get reputation.
+                factionID = eAIRegisterFaction.s_FactionIDs[factionType];
+                if (factionID != 0)
+                {
+                    //! If the quest is a group quest we add the reputation to all members unless the "RewardsForGroupOwnerOnly" is set to 1 (true).
+                    if (quest.GetQuestConfig().IsGroupQuest())
+                    {
+                        set<string> memberUIDs = quest.GetPlayerUIDs();
+                        foreach (string memberUID: memberUIDs)
+                        {
+                            if (m_Config.RewardsForGroupOwnerOnly())
+                            {
+                                if (memberUID != quest.GetPlayerUID())
+                                    continue;
+                            }
+
+                            PlayerBase groupPlayer = PlayerBase.GetPlayerByUID(memberUID);
+                            if (!groupPlayer)
+                                continue;
+
+                            groupPlayer.Expansion_AddFactionReputation(100, factionID);
+                        }
+                    }
+                    //! If the quest is not a group quest we just add the reputation to the main quest player.
+                    else
+                    {
+                        PlayerBase player = quest.GetPlayer();
+                        if (player)
+                            player.Expansion_AddFactionReputation(100, factionID);
+                    }
+                }
+            }
+            break;
+        }
+
+        super.Expansion_OnQuestCompletion(quest);
+    }
+};
 ```
