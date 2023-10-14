@@ -1,4 +1,5 @@
-The following methods can be used in your missions init.c to fire custom-coded events in different quest event scenarios:
+The following methods can be used in your missions **init.c** to fire custom-coded events in different quest event scenarios.
+Please take note that these are not all useful methods that can be used here. For more information, you can dig in our [script repository](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion).
 
 ```c
 class CustomMission: MissionServer
