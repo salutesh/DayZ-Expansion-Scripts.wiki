@@ -229,7 +229,7 @@ Controls the faction of the NPC. Need to be the faction name.
 ### `"NPCType"`
 Integer<ExpansionQuestNPCType>.
 
-NPC type to set the right spawn event for the NPC. Need to set correctly depending on the entity class type used for the NPC set in the "ClassName" parameter.
+NPC type to set the right spawn event for the NPC. Need to be set correctly depending on the entity class type used for the NPC set in the "ClassName" parameter.
 
 ```
 NORMAL = 0 //! Object type
