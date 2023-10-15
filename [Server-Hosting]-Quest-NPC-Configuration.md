@@ -2,13 +2,13 @@
 
 ***
 ## File Information:
-You can name a quest npc configuration file to what ever you want as long as it has the .json file extention and is placed in the quest npc configurations folder it will get loaded by the quest system.
+You can name a quest npc configuration file to whatever you want as long as it has the .json file extension and is placed in the quest npc configurations folder it will get loaded by the quest system.
 
 ## Main Objective Configuration Parameters:
 ### `"ConfigVersion"`
 Integer.
 
-Current config file verstion. NEVER CHANGE THIS!
+Current config file version. NEVER CHANGE THIS!
 
 ### `"ID"`
 Integer.
@@ -19,9 +19,9 @@ Make sure this ID is different for every single NPC configuration!
 ### `"ClassName"`
 String.
 
-NPC Class name to use for this NPC. There is several different default types provided by the quest mod.
+NPC Class name to use for this NPC. There are several different default types provided by the quest mod.
 
-NPC Types:
+Default NPC types:
 ```log
 ExpansionQuestNPCMirek
 ExpansionQuestNPCDenis
@@ -56,7 +56,7 @@ ExpansionQuestNPCNaomi
 ExpansionQuestNPCBaty
 ```
 
-AI NPC Types (Only usable if the Expansion-AI mod is loaded):
+Default AI NPC types (Only usable if the Expansion-AI mod is loaded):
 ```log
 ExpansionQuestNPCAIMirek
 ExpansionQuestNPCAIDenis
@@ -91,27 +91,23 @@ ExpansionQuestNPCAINaomi
 ExpansionQuestNPCAIBaty
 ```
 
-Static Object Types:
+Default static object types:
 ```log
 ExpansionQuestObjectBoard
+ExpansionQuestBoardSmall
+ExpansionQuestBoardLarge
+ExpansionQuestObjectLocker
 ```
-
-### `"IsAI"`
-Boolean.
-
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
-Is this NPC a AI type set this flag to true (1).
-Make sure there is no other flag enabled like "IsStatic" and make sure its set to 0.
 
 ### `"Position"`
 Vector.
 
-Position of the NPC to be spawned at in the world after server start.
+Position of the NPC to be spawned in the world after the server starts.
 
 ### `"Orientation"`
 Vector.
 
-Orientation of the NPC to be set when he gets spawned after server start.
+The orientation of the NPC is to be set when he gets spawned after the server starts.
 
 ### `"NPCName"`
 String.
@@ -121,20 +117,20 @@ NPC name that gets displayed on the action.
 ### `"DefaultNPCText"`
 String.
 
-Default text that gets displayed in the quest menu when interacting with this NPC and there are no quest available for the player.
+Default text that is displayed in the quest menu when interacting with this NPC and there are no quests available for the player.
 
 ### `"Waypoints"`
 Array<Vector>.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
-Should contain the NPCs position as first waypoint entry!
-NPC will follow the waypoint path if there are more then one waypoints.
+Should contain the NPCs position as the first waypoint entry!
+NPC will follow the waypoint path if there is more than one waypoint configured.
 
 ### `"NPCEmoteID"`
 Integer.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 NPC Emote ID the NPC will play randomly sometimes.
 
@@ -185,51 +181,61 @@ ID_EMOTE_DEBUG = 1000;
 ### `"NPCEmoteIsStatic"`
 Boolean.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 NPC Emote ID the NPC will play. Forces the NPC into this animation and he will never change it.
 
-### `"IsStatic"`
-Boolean.
+### `"NPCLoadoutFile"`
+String.
 
-Is this NPC a Static Object type set this flag to true (1).
-Make sure there is no other flag enabled like "IsAI" and make sure its set to 0.
+Loadout file name from the expansion loadout's folder that should get applied to the NPC if it is a normal or AI NPC.
+NPC will spawn with the configured geat from the given loadout file.
 
 ### `"NPCInteractionEmoteID"`
 Integer.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 NPC Emote ID the NPC will play when interacting with him.
 
 ### `"NPCQuestCancelEmoteID"`
 Integer.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
-NPC Emote ID the NPC will play when a quest is cancled.
+NPC Emote ID the NPC will play when a quest is canceled.
 
 ### `"NPCQuestStartEmoteID"`
 Integer.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 NPC Emote ID the NPC will play when a quest is started/accepted.
 
 ### `"NPCQuestCompleteEmoteID"`
 Integer.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 NPC Emote ID the NPC will play when a quest is completed.
 
 ### `"NPCFaction"`
 String.
 
-Only used if the NPC is a AI type and the Expansion-AI mod is loaded next to the quest mod.
+Only used if the NPC is an AI type and the Expansion-AI mod is loaded next to the quest mod.
 Make sure "IsAI" is set to 1!
 Controls the faction of the NPC. Need to be the faction name.
 
+### `"NPCType"`
+Integer<ExpansionQuestNPCType>.
+
+NPC type to set the right spawn event for the NPC. Need to set correctly depending on the entity class type used for the NPC set in the "ClassName" parameter.
+
+```
+NORMAL = 0 //! Object type
+OBJECT = 1 //! Normal NPC type
+AI = 2 //! AI NPC type
+```
 ***
 
 Example:
