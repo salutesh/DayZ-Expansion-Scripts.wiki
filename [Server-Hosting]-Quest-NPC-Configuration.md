@@ -232,7 +232,7 @@ Integer<ExpansionQuestNPCType>.
 NPC type to set the right spawn event for the NPC. Need to be set correctly depending on the entity class type used for the NPC set in the "ClassName" parameter.
 
 ```
-NORMAL = 0 //! Normals NPC type
+NORMAL = 0 //! Normal NPC type
 OBJECT = 1 //! Object type
 AI = 2 //! AI NPC type
 ```
