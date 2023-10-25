@@ -261,11 +261,31 @@ Boolean.
 
 Controls if the configured quest objectives need to be completed in sequential order or if they are all active and can be completed all the time when the quest is active.
 
+### `"FactionReputationRequirements"`
+Map<String, integer>.
+
+This map controls how many reputation points are needed for certain factions to see and start the quest.
+```json
+"FactionReputationRequirements": {
+        "Survivors": 500
+    },
+```
+
+### `"FactionReputationRewards"`
+Map<String, integer>.
+
+This map controls how many reputation points the player gets for certain factions on quest completion as a reward.
+```json
+"FactionReputationRewards": {
+        "Survivors": 500
+    }
+```
+
 ***
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 19,
+    "ConfigVersion": 20,
     "ID": 1,
     "Type": 1,
     "Title": "The Survivors",
@@ -298,7 +318,7 @@ Example configuration JSON file:
     "IsAchievement": 0,
     "Objectives": [
         {
-            "ConfigVersion": 21,
+            "ConfigVersion": 22,
             "ID": 3,
             "ObjectiveType": 3
         }
@@ -311,7 +331,9 @@ Example configuration JSON file:
     "FactionReward": "",
     "PlayerNeedQuestItems": 1,
     "DeleteQuestItems": 1,
-    "SequentialObjectives": 1
+    "SequentialObjectives": 1,
+    "FactionReputationRequirements": {},
+    "FactionReputationRewards": {}
 }
 ```
 ***
