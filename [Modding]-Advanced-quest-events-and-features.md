@@ -151,7 +151,7 @@ class CustomMission: MissionServer
 
         switch (questConfig.GetID())
         {
-            // In this example we want to fail quest 10 and 22 if the player logged of or crashed
+            // In this example we want to fail the quest 10 or quest 22 if the player logged of or crashed
             // before completing the quest
             case 10:
             case 22:
