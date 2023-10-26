@@ -137,3 +137,33 @@ class CustomMission: MissionServer
     }
 };
 ```
+
+### Fail specific quest if the player leave the server
+```c
+class CustomMission: MissionServer
+{
+    //! Event method that fires on player reconnect for already started quests
+    override void Expansion_OnQuestContinue(ExpansionQuest quest)
+    {
+        super.Expansion_OnQuestContinue(quest);
+
+        ExpansionQuestConfig questConfig = quest.GetQuestConfig();
+
+        switch (questConfig.GetID())
+        {
+            // In this example we want to fail quest 10 and 22 if the player logged of or crashed
+            // before completing the quest
+            case 10:
+            case 22:
+            {
+                ExpansionQuestModule questModule;
+                if (!CF_Modules<ExpansionQuestModule>.Get(questModule))
+                    return;
+
+                questModule.CancelQuestServer(quest);
+            }
+            break;
+        }
+    }
+};
+```
