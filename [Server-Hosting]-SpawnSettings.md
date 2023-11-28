@@ -249,6 +249,22 @@ Bool.
 - 0 = All the gear items with that the player spawns are in a pristine condition.
 - 1 = All the gear items with that the player character spawned are in a random condition.
 
+### `"UseLoadouts"`
+Bool.
+
+- 0 = When respawning, the system wont use loadouts.
+- 1 = When respawning, the loadouts will be used. You can combine the starting gear and starting clothing with loadouts if you want. You could use loadouts to pick a random outfit set and use the above settings to give the generic items you want players to always have for example.
+
+### `"MaleLoadouts"`
+Array. List of loadouts and chance to be picked
+- Loadout Name
+- Chance from 0.0 to 1.0
+
+### `"FemaleLoadouts"`
+Array. List of loadouts and chance to be picked
+- Loadout Name
+- Chance from 0.0 to 1.0
+
 ### `"SpawnHealthValue"`
 Float. How much Health (not the blood icon) the player will spawn with
 
@@ -258,7 +274,6 @@ Float. How much Energy (food) the player will spawn with
 ### `"SpawnWaterValue"`
 Float. How much Water (thirst) the player will spawn with
 
-# New with Experimental 1.7 (Version 1.6.56):
 ### `"EnableRespawnCooldowns"`
 Bool.
 
