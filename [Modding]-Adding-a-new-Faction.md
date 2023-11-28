@@ -2,6 +2,8 @@
 
 ***
 
+In this example we are creating a new faction named "Reforger". If you want to create a faction with a different name, simply rename ALL the "Reforger" mentions.
+
 YourMod/Scripts/3_Game
 ```c
 [eAIRegisterFaction(eAIFactionReforger)]
