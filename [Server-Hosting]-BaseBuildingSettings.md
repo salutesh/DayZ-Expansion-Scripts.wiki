@@ -209,6 +209,15 @@ String array.
 
 List classnames that you want to exclude from virtual storage (if enabled, see above) here.
 
+Example : 
+```json
+    "VirtualStorageExcludedContainers": [
+        "classname01_withaCommaAtTheEnd",
+        "classname02_withaCommaAtTheEnd",
+        "classname03_withoutCommaAtTheEndBecauseItsTheLastOne"
+    ],
+```
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/BaseBuildingSettings.json
