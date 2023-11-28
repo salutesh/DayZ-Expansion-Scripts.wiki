@@ -118,6 +118,15 @@ Bool.
 ### `"ItemLifetimeInSafeZone"`
 Integer. Items dropped in a safezone will have this lifetime instead of their default lifetime. This time is in second(s)
 
+### `"EnableForceSZCleanupVehicles"`
+Bool.
+
+- 0 = Vehicles wont be removed from safezones.
+- 1 = Vehicles will be removed from the safezones (deleted) once their lifetime will have reached 0.
+
+### `"VehicleLifetimeInSafeZone"`
+Float. How long this vehicle will stay in the safezone before being removed. Time in seconds.
+
 ### `"ForceSZCleanup_ExcludedItems"`
 Array. A list of classnames which cannot be impacted by the safezone cleanup system.
 
