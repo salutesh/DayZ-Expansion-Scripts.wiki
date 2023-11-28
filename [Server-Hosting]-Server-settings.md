@@ -54,8 +54,6 @@ This Settings are tied to your **mpmissions** as they are "mission specific".
 
 - [BaseBuildingSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
 
-- [GarageSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/GarageSettings)
-
 - [HardlineSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Hardline-Settings)
 
 - [Market TraderZones Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-TraderZones-Settings)
