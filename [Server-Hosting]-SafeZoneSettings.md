@@ -38,6 +38,30 @@ Vector. The position of the Zone in a 3D space (X,Y,Z)
 ### `"CircleZones"` -> `"Radius"`
 Float. The size of this zone in meters.
 
+### `"CylinderZones"`
+Array. A list of Cylinder Zones acting as safezones.
+
+```json
+{
+    "Center": [
+        3728.27001953125,
+        403.0,
+        6003.60009765625
+    ],
+    "Radius": 500.0,
+    "Height": 120.0
+}
+```
+
+### `"CylinderZones"` -> `"Center"`
+Vector. The position of the Zone in a 3D space (X,Y,Z)
+
+### `"CylinderZones"` -> `"Radius"`
+Float. The size of this zone in meters.
+
+### `"CylinderZones"` -> `"Height"`
+Float. The height of this zone in meters.
+
 ### `"PolygonZones"`
 Array. A list of Polygones Zones acting as safezones.
 
