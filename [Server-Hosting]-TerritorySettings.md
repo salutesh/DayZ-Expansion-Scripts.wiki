@@ -32,6 +32,9 @@ Integer. The max amount of members allowed per territories. If <= 0, unlimited t
 ### `"MaxTerritoryPerPlayer"`
 Integer. The max amount of territories allowed per player. If <= 0, unlimited territory allowed.
 
+### `"TerritoryAuthenticationRadius"`
+Float. The radius from where a player can accept a territory invite.
+
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/TerritorySettings.json
