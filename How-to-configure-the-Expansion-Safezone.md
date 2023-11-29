@@ -25,6 +25,29 @@ The easiest method we recommend you to do is to go at the location you want to a
 
 Think to remove the `,` in `},` at the last bracket.
 
+# Adding a Cylinder Safezone
+
+Add the following lines:
+
+```json
+    {
+        "Center": [
+            3728.27001953125,
+            403.0,
+            6003.60009765625
+        ],
+        "Radius": 500,
+        "Height": 120.0
+    },
+```
+- `Center` is a array where you will need to specify the X Y Z coordinates of your safezone.
+- `Radius` is the size of your safezone (meters).
+- `Height` is the Height of your safezone (meters).
+
+The easiest method we recommend you to do is to go at the location you want to add your safezone and open your admin tool to get this coordinates.
+
+Think to remove the `,` in `},` at the last bracket.
+
 # Adding a Polygon Safezone
 
 Add the following lines (you have a picture to show how it should be done)
