@@ -43,17 +43,35 @@ Boolean.
 - 0 = AI wont vault
 - 1 = AI can vault over objects
 
+### `"SniperProneDistanceThreshold"`
+Float. Distance in meters before an IA holding a bolt action rifle will go prone to engage a target
+
 ### `"Manners"`
 Boolean.
 
 - 0 = AI wont taunt
 - 1 = AI will taunt the target after killing it
 
+### `"MemeLevel"`
+Integrer. Make the AI behave in goofy ways
+
+- 0 = Turned off
+- ??? = Do something
+
+### `"CanRecruitFriendly"`
+Boolean.
+
+- 0 = Friendly AI cannot be recruited
+- 1 = Players can recruit Friendly AIs (Based on Faction relations)
+
 ### `"CanRecruitGuards"`
 Boolean.
 
 - 0 = Guards cannot be recruited
 - 1 = Players can recruit Guards
+
+### `"PreventClimb"`
+TStringArray. A list of objects classnames the AI shouldn't be able to climb. For example "Land_Mil_Airfield_HQ" (this one is hardcoded)
 
 ### `"PlayerFactions"`
 TStringArray. A list of Factions in quotes. One of this listed factions will be randomly assigned to new players
