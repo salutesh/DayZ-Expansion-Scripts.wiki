@@ -245,18 +245,16 @@ A bit more confusing. 0 will be 0 but 100 won't mean 100%. In this case, assume 
         }
     ],
     "PantsGear": [],
-    "BackpackGear": [
-        {
+    "BackpackGear": [],
+    "VestGear": [],
+    "PrimaryWeapon": {
             "ClassName": "AKM",
             "Quantity": 1,
             "Attachments": [
                 "AK_PlasticBttstck",
                 "AK_PlasticHndgrd"
             ]
-        }
-    ],
-    "VestGear": [],
-    "PrimaryWeapon": {},
+        },
     "SecondaryWeapon": {}
 },
 "SpawnHealthValue": 100,
