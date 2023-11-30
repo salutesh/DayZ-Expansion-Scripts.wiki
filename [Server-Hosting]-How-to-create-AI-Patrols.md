@@ -188,21 +188,30 @@ ___
 This is how it should look like once configured
 ```json
 {
+    "Name": "BDU Group inland",
     "Faction": "West",
     "LoadoutFile": "BDUSoldierLoadout",
-    "NumberOfAI": 5,
+    "NumberOfAI": 4,
     "Behaviour": "ALTERNATE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
-    "UnlimitedReload": 1,
+    "UnlimitedReload": 0,
+    "SniperProneDistanceThreshold": 0.0,
+    "AccuracyMin": -1.0,
+    "AccuracyMax": -1.0,
+    "ThreatDistanceLimit": -1.0,
+    "DamageMultiplier": -1.0,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
+    "DespawnRadius": -2.200000047683716,
     "MinSpreadRadius": 1.0,
     "MaxSpreadRadius": 100.0,
     "Chance": 1.0,
     "WaypointInterpolation": "CatmullRom",
+    "DespawnTime": -1.0,
     "RespawnTime": -2.0,
+    "UseRandomWaypointAsStartPoint": 1,
     "Waypoints": [
         [
             4211.22265625,
