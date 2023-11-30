@@ -11,31 +11,38 @@ Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find t
 Each patrol will have the follow config:
 ```
 {
+    "Name": "USA Soldiers UH1Y",
     "Faction": "West",
-    "Formation": "",
-    "LoadoutFile": "",
-    "NumberOfAI": -3,
-    "Behaviour": "HALT_OR_ALTERNATE",
+    "Formation": "RANDOM",
+    "FormationLooseness": 2.0,
+    "LoadoutFile": "MyLoadout",
+    "NumberOfAI": 4,
+    "Behaviour": "ALTERNATE",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
     "UnlimitedReload": 0,
+    "SniperProneDistanceThreshold": 150,
     "AccuracyMin": -1.0,
     "AccuracyMax": -1.0,
     "ThreatDistanceLimit": -1.0,
     "DamageMultiplier": -1.0,
     "MinDistRadius": -2.0,
     "MaxDistRadius": -2.0,
-    "DespawnRadius": -2.200000047683716,
-    "MinSpreadRadius": 5.0,
-    "MaxSpreadRadius": 20.0,
+    "DespawnRadius": -2.0,
+    "MinSpreadRadius": 1.0,
+    "MaxSpreadRadius": 100.0,
     "Chance": 1.0,
     "WaypointInterpolation": "",
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
+    "UseRandomWaypointAsStartPoint": 1,
     "ClassName": "Wreck_UH1Y"
 } <=== without a comma if it's the last patrol
 ```
+
+### `Name`
+Wont do anything ingame, this setting is only exist to allow you to give a name for each patrols so you know what is what.
 
 ### `Faction`
 This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
@@ -51,6 +58,9 @@ This setting allows you to specify what faction this patrol will be in. You can 
 
 ### `Formation`
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
+
+### `FormationLooseness`
+How much spread apart the AI will be between each others. In meters.
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
@@ -96,6 +106,9 @@ If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the
 ### `UnlimitedReload`
 If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
+### `SniperProneDistanceThreshold`
+Distance in meters before an IA holding a bolt action rifle will go prone to engage a target.
+
 ### `AccuracyMin`
 Minimum accuracy of this patrol (0.0-1.0)
 
@@ -105,6 +118,21 @@ Minimum accuracy of this patrol (0.0-1.0)
 Maximum accuracy of this patrol (0.0-1.0)
 
 - If set to -1 will use the AccuracyMax setting used on the top of the config file.
+
+### `ThreatDistanceLimit`
+Distance in meters when the target will start be considered a potential threat
+
+- If set to -2 will use the setting used on the top of the config file.
+
+### `DamageMultiplier`
+Damage multiplier from the AI (0.1-2.0). Base damage they will deal multiplied by this value.
+
+- If set to -2 will use the setting used on the top of the config file.
+
+### `DespawnRadius`
+The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn
+
+- If set to -2 will use the DespawnRadius setting used on the top of the config file.
 
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
