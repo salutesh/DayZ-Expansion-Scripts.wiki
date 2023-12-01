@@ -36,7 +36,7 @@ class eAIFactionReforger : eAIFaction
 	// Used to check if the target EntityAI should be considered Friendly
 	// You do not need to add this function unless if you want a special behavior
 	// The default behaviour doesnt require this function.
-	override bool IsFriendly(EntityAI other)
+	override bool IsFriendlyEntity(EntityAI other)
 	{
 		return other.IsInherited(DayZCreatureAI);
 	}
