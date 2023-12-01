@@ -38,7 +38,6 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Adding custom loading screen](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-loading-screen)
 * [Adding flags textures](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-flag-textures-&-flag-cloth-item)
 * [Adding skins](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-skins)
-* PLANNED [Adding mission events](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-mission-events)
 * [Sample Boat](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Boat)
 * [Sample Helicopter](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-Helicopter)
 * [Allowing player to attach to your vehicle](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Allowing-player-to-attach-to-your-vehicle)
