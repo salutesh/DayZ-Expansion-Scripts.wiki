@@ -281,21 +281,31 @@ This map controls how many reputation points the player gets for certain faction
     }
 ```
 
+### `"SuppressQuestLogOnCompetion"`
+Boolean.
+
+Suppressed display of the quest log on quest completion when the quest configuration has no `"QuestGiverIDs"` set.
+
+### `"Active"`
+Boolean.
+
+Enable/disable this configuration file from being loaded my the quest system.
+
 ***
 Example configuration JSON file:
 ```json
 {
-    "ConfigVersion": 20,
-    "ID": 1,
+    "ConfigVersion": 21,
+    "ID": 2,
     "Type": 1,
-    "Title": "The Survivors",
+    "Title": "A favor for Steve...",
     "Descriptions": [
-        "As you approach the camp, a few guards steps forward, one of them is blocking your path. He looks you up and down with suspicion and says, \"Hold it right there, stranger. This camp is for survivors only. We don't need any troublemakers or bandits causing problems.\" You explain that you're not here to harm anyone and that you are just looking for help. The guard's expression softens slightly, but he still seems wary. \"Fine. But don't try anything funny. I'll let you in, but you'll need to talk to \"Victor\". He's in charge around here and if he vouches for you, you can stay. If not, we'll show you the door. Got it?\" The guard steps aside and lets you pass, but he keeps a close eye on you as you make your way to Victor's location. You can't help but feel a bit uneasy as you navigate the unfamiliar camp.",
-        "Talk to \"Viktor\", i have nothing else to say to you..",
-        "As you enter the small building you spot a guy standing near a barrel with a fire warming himself up. Is this Viktor?"
+        "So, Peter sends you, hmm? Well I have what he wants, although he still owes me something... But I'm also not a bad guy. Let's say if you do me a favor, too, I'll give you what Peter wants and even more. I gotta keep watch and make sure no shit happens around here. I want you to take this sledgehammer and clean up the village with it. There are a few Infected that have to be eliminated before they start moving into the camp.",
+        "You are not done yet? How hard can it be to smash some heads with that hammer... Come back when the job is done!",
+        "Oh there you are! I thought the Infected got your ass and killed you... Well, here is your reward."
     ],
-    "ObjectiveText": "Talk to \"Victor\".",
-    "FollowUpQuest": 2,
+    "ObjectiveText": "Kill 10 civilian Infected with Steve's sledgehammer.",
+    "FollowUpQuest": 3,
     "Repeatable": 0,
     "IsDailyQuest": 0,
     "IsWeeklyQuest": 0,
@@ -303,14 +313,38 @@ Example configuration JSON file:
     "Autocomplete": 0,
     "IsGroupQuest": 0,
     "ObjectSetFileName": "",
-    "QuestItems": [],
-    "Rewards": [],
+    "QuestItems": [
+        {
+            "ClassName": "SledgeHammer",
+            "Amount": 1
+        }
+    ],
+    "Rewards": [
+        {
+            "ClassName": "WaterBottle",
+            "Amount": 1,
+            "Attachments": [],
+            "DamagePercent": 0,
+            "HealthPercent": 0,
+            "QuestID": -1,
+            "Chance": 1.0
+        },
+        {
+            "ClassName": "TunaCan",
+            "Amount": 1,
+            "Attachments": [],
+            "DamagePercent": 0,
+            "HealthPercent": 0,
+            "QuestID": -1,
+            "Chance": 1.0
+        }
+    ],
     "NeedToSelectReward": 0,
     "RandomReward": 0,
     "RandomRewardAmount": 0,
     "RewardsForGroupOwnerOnly": 1,
     "QuestGiverIDs": [
-        1
+        2
     ],
     "QuestTurnInIDs": [
         2
@@ -318,22 +352,31 @@ Example configuration JSON file:
     "IsAchievement": 0,
     "Objectives": [
         {
-            "ConfigVersion": 22,
-            "ID": 3,
+            "ConfigVersion": 26,
+            "ID": 2,
             "ObjectiveType": 3
+        },
+        {
+            "ConfigVersion": 26,
+            "ID": 1,
+            "ObjectiveType": 2
         }
     ],
     "QuestColor": 0,
     "ReputationReward": 0,
     "ReputationRequirement": -1,
-    "PreQuestIDs": [],
+    "PreQuestIDs": [
+        1
+    ],
     "RequiredFaction": "",
     "FactionReward": "",
     "PlayerNeedQuestItems": 1,
     "DeleteQuestItems": 1,
     "SequentialObjectives": 1,
     "FactionReputationRequirements": {},
-    "FactionReputationRewards": {}
+    "FactionReputationRewards": {},
+    "SuppressQuestLogOnCompetion": 0,
+    "Active": 1
 }
 ```
 ***
