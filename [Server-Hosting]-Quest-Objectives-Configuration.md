@@ -61,19 +61,27 @@ Time limit in seconds the quest player/s has/have to complete this objective.
 This should be set and added in the quest configuration file that will contain this objective in its objectives array as it allows you
 to reuse this objective in other quests with different time limit values or without one.
 
+### `"Active"`
+Boolean.
+
+Enable/disable this objective configuration file from being loaded by the quest system.
+
 ***
 ## Action Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 21,
-    "ID": 10,
+    "ConfigVersion": 26,
+    "ID": 1,
     "ObjectiveType": 10,
-    "ObjectiveText": "Activate the flax flow control panel in A-3:",
+    "ObjectiveText": "Lockpick a vehicle",
     "TimeLimit": -1,
+    "Active": 1,
     "ActionNames": [
-        "ActionFlaxControlPanel"
+        "ExpansionVehicleActionPickLock",
+        "ExpansionActionPickVehicleLockBase",
+        "ExpansionActionPickVehicleLock"
     ],
     "AllowedClassNames": [],
     "ExcludedClassNames": [],
@@ -108,153 +116,777 @@ Controls how many times the action needs to be executed to complete this objecti
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 8,
-    "ObjectiveText": "Kill all 5 Soldiers at the marked location:",
+    "ObjectiveText": "Kill all 10 bandits at the marked location",
     "TimeLimit": -1,
-    "AICamp": {
-        "Positions": [
-            [
-                7328.93017578125,
-                48.1505012512207,
-                10510.7001953125
+    "Active": 1,
+    "InfectedDeletionRadius": 500.0,
+    "AISpawns": [
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4351.330078125,
+                    307.0679931640625,
+                    6400.52001953125
+                ]
             ],
-            [
-                7283.7001953125,
-                48.2599983215332,
-                10534.400390625
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
             ],
-            [
-                7309.75,
-                45.495601654052737,
-                10525.900390625
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4389.02978515625,
+                    302.802001953125,
+                    6391.77001953125
+                ]
             ],
-            [
-                7309.72021484375,
-                45.51839828491211,
-                10507.2001953125
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
             ],
-            [
-                7282.93994140625,
-                45.47999954223633,
-                10552.2998046875
-            ]
-        ],
-        "NPCSpeed": "RUN",
-        "NPCMode": "HALT",
-        "NPCFaction": "NAC",
-        "NPCLoadoutFile": "Namalsk_NAC.json",
-        "NPCAccuracyMin": 0.5,
-        "NPCAccuracyMax": 0.699999988079071,
-        "ClassNames": [
-            "eAI_SurvivorM_Mirek",
-            "eAI_SurvivorM_Denis",
-            "eAI_SurvivorM_Boris",
-            "eAI_SurvivorM_Cyril",
-            "eAI_SurvivorM_Elias",
-            "eAI_SurvivorM_Francis",
-            "eAI_SurvivorM_Guo",
-            "eAI_SurvivorM_Hassan",
-            "eAI_SurvivorM_Indar",
-            "eAI_SurvivorM_Jose",
-            "eAI_SurvivorM_Kaito",
-            "eAI_SurvivorM_Lewis",
-            "eAI_SurvivorM_Manua",
-            "eAI_SurvivorM_Niki",
-            "eAI_SurvivorM_Oliver",
-            "eAI_SurvivorM_Peter",
-            "eAI_SurvivorM_Quinn",
-            "eAI_SurvivorM_Rolf",
-            "eAI_SurvivorM_Seth",
-            "eAI_SurvivorM_Taiki",
-            "eAI_SurvivorF_Linda",
-            "eAI_SurvivorF_Maria",
-            "eAI_SurvivorF_Frida",
-            "eAI_SurvivorF_Gabi",
-            "eAI_SurvivorF_Helga",
-            "eAI_SurvivorF_Irena",
-            "eAI_SurvivorF_Judy",
-            "eAI_SurvivorF_Keiko",
-            "eAI_SurvivorF_Eva",
-            "eAI_SurvivorF_Naomi",
-            "eAI_SurvivorF_Baty"
-        ],
-        "SpecialWeapon": 0,
-        "AllowedWeapons": []
-    },
-    "MinDistRadius": 50.0,
-    "MaxDistRadius": 150.0,
-    "DespawnRadius": 880.0,
-    "CanLootAI": 0,
-    "InfectedDeletionRadius": 500
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4416.669921875,
+                    301.97698974609377,
+                    6395.7001953125
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4431.81982421875,
+                    298.9010009765625,
+                    6452.22021484375
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4418.52001953125,
+                    299.6000061035156,
+                    6441.919921875
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4475.16015625,
+                    295.2200012207031,
+                    6461.56982421875
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4485.009765625,
+                    295.2200012207031,
+                    6466.97021484375
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4435.5400390625,
+                    297.74700927734377,
+                    6470.2998046875
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4556.2998046875,
+                    289.2749938964844,
+                    6390.83984375
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        },
+        {
+            "NumberOfAI": 1,
+            "NPCName": "Quest Target",
+            "Waypoints": [
+                [
+                    4523.009765625,
+                    290.427001953125,
+                    6448.2998046875
+                ]
+            ],
+            "Behaviour": 0,
+            "Formation": "RANDOM",
+            "Loadout": "BanditLoadout",
+            "Faction": "West",
+            "Speed": 0.0,
+            "ThreatSpeed": 3.0,
+            "MinAccuracy": 0.0,
+            "MaxAccuracy": 0.0,
+            "CanBeLooted": 1,
+            "UnlimitedReload": 1,
+            "ThreatDistanceLimit": 150.0,
+            "DamageMultiplier": 1.0,
+            "DamageReceivedMultiplier": 1.0,
+            "ClassNames": [
+                "eAI_SurvivorF_Eva",
+                "eAI_SurvivorF_Frida",
+                "eAI_SurvivorF_Gabi",
+                "eAI_SurvivorF_Helga",
+                "eAI_SurvivorF_Irena",
+                "eAI_SurvivorF_Judy",
+                "eAI_SurvivorF_Keiko",
+                "eAI_SurvivorF_Linda",
+                "eAI_SurvivorF_Maria",
+                "eAI_SurvivorF_Naomi",
+                "eAI_SurvivorF_Baty",
+                "eAI_SurvivorM_Boris",
+                "eAI_SurvivorM_Cyril",
+                "eAI_SurvivorM_Denis",
+                "eAI_SurvivorM_Elias",
+                "eAI_SurvivorM_Francis",
+                "eAI_SurvivorM_Guo",
+                "eAI_SurvivorM_Hassan",
+                "eAI_SurvivorM_Indar",
+                "eAI_SurvivorM_Jose",
+                "eAI_SurvivorM_Kaito",
+                "eAI_SurvivorM_Lewis",
+                "eAI_SurvivorM_Manua",
+                "eAI_SurvivorM_Mirek",
+                "eAI_SurvivorM_Niki",
+                "eAI_SurvivorM_Oliver",
+                "eAI_SurvivorM_Peter",
+                "eAI_SurvivorM_Quinn",
+                "eAI_SurvivorM_Rolf",
+                "eAI_SurvivorM_Seth",
+                "eAI_SurvivorM_Taiki"
+            ],
+            "SniperProneDistanceThreshold": 300.0,
+            "RespawnTime": 1.0,
+            "DespawnTime": 1.0,
+            "MinDistanceRadius": 50.0,
+            "MaxDistanceRadius": 150.0,
+            "DespawnRadius": 880.0
+        }
+    ],
+    "MaxDistance": -1.0,
+    "MinDistance": -1.0,
+    "AllowedWeapons": [],
+    "AllowedDamageZones": []
 }
 ```
-### `"Positions"`
-Array[Vector].
+### `"InfectedDeletionRadius"`
+Float.
 
-Positions where an AI unit will spawn. The amount of vector positions in this array also controlls the amout of units the player/s has/have to kill to complete this objective.
+Deletion radius for infected/zombies within the objective area. Set to 0 to disable the deletion of infected.
 
-### `"NPCSpeed"`
+### `"AISpawns"`
+array<ExpansionQuestAISpawn>.
+
+An array of AI unit spawn entries. Each entry is for one AI unit and every unit can be configured individually.
+**The following parameters can be set for each entry:**
+
+### `"NumberOfAI"`
+Integer.
+
+Amount of spawned AI units for this certain spawn entry, will and should always be 1.
+
+### `"NPCName"`
 String.
 
-NPC speed definition. Same as for AI patrol settings.
+Name of the NPC that will be displayed in all name tags and tooltips for the spawned AI unit.
 
-### `"NPCMode"`
+### `"Waypoints"`
+array<Vector>.
+
+Waypoints that will be used for the spawned AI unit to follow. The first entry should always be the initial spawn position.
+
+### `"Behaviour"`
+[eAIWaypointBehavior](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/a57d77e0acc3ed4ddf144e5ee3d5972a256156d9/DayZExpansion/AI/Scripts/3_Game/DayZExpansion_AI/Enums/AIenums.c#L1).
+
+Waypoint behavior that will be used for the spawned AI unit.
+
+* 0 = HALT
+* 1 = LOOP
+* 2 = ALTERNATE,
+* 3 = HALT_OR_LOOP
+* 4 = HALT_OR_ALTERNATE
+
+### `"Formation"`
 String.
 
-NPC mode definition. Same as for AI patrol settings.
+Formation used for the spawned AI unit. Should be always "RANDOM" as the spawned unit is not in a group with any of the other units.
 
-### `"NPCFaction"`
+### `"Faction"`
 String.
 
-NPC faction definition. Same as for AI patrol settings.
+Faction used for the spawned AI unit.
 
-### `"NPCLoadoutFile"`
+### `"Loadout"`
 String.
 
-NPC loadout file. Same as for AI patrol settings.
+NPC loadout file used from the AI loaded folder. Same as for AI patrol settings.
+
+### `"Faction"`
+String.
+
+[eAIFaction](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion/AI/Scripts/3_Game/DayZExpansion_AI/Factions) type used for the spawned AI unit.
+
+### `"Speed"`
+String.
+
+NPC min. speed of the spawned AI unit.
+
+### `"ThreatSpeed"`
+Float.
+
+NPC max. speed of spawned AI unit when in threat mode.
+
+### `"MinAccuracy"`
+Float.
+
+### `"MaxAccuracy"`
+Float.
+
+### `"CanBeLooted"`
+Boolean.
+
+### `"UnlimitedReload"`
+Boolean.
+
+### `"ThreatDistanceLimit"`
+Float.
+
+### `"DamageMultiplier"`
+Float.
+
+### `"DamageReceivedMultiplier"`
+Float.
 
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to control kills. If a unit gets killed that is not in this array the kill will not count for this objective.
+Class names that will be used to spawn the AI, have to be a valid eAIBase entity type.
 
-### `"SpecialWeapon"`
-Boolean.
-
-If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
-
-### `"AllowedWeapons"`
-Array[String].
-
-If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
-
-### `"MinDistRadius"`
+### `"SniperProneDistanceThreshold"`
 Float.
 
-Min. distance the player can be from the objective position so eliminations count.
-
-### `"MaxDistRadius"`
+### `"RespawnTime"`
 Float.
 
-Max. distance the player can be from the objective position so eliminations count.
+### `"DespawnTime"`
+Float.
+
+### `"MinDistanceRadius"`
+Float.
+
+### `"MaxDistanceRadius"`
+Float.
 
 ### `"DespawnRadius"`
 Float.
 
-If all quest players leave the objective area and are away in the given range the AI despawn will trigger.
+***
 
-### `"CanLootAI"`
-Boolean.
+### `"MaxDistance"`
+Float.
 
-Controls if spawned AI can be looted or not.
+### `"MinDistance"`
+Float.
 
-### `"InfectedDeletionRadius"`
-Integer.
+### `"AllowedWeapons"`
+Array[String].
 
-Controls the radius from the objective position that will mark the area within infected will get deleted.
-Set to 0 so infected don't get deleted when in that area.
+If not empty then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets. Leave empty to disable this check.
+
+### `"AllowedDamageZones"`
+Array[String].
 
 ## AI Patrol Objective Configuration Parameters:
 
@@ -898,4 +1530,3 @@ Max amount of loot items that will get selected and spawned into the stash from 
 Float.
 
 If a quest player is within a given range of the objective position the stash will be created and spawned.
-***
