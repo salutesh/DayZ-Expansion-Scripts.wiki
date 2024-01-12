@@ -1171,24 +1171,24 @@ If not empty then you can define valid hit zones where the player needs to hit t
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 9,
     "ObjectiveText": "Bring the VIP to the marked location.",
     "TimeLimit": 180,
+    "Active": 1,
     "Position": [
-        8961.6396484375,
-        4.474669933319092,
-        10601.099609375
+        3193.590087890625,
+        296.7070007324219,
+        6090.56982421875
     ],
-    "MaxDistance": 10.0,
-    "AIVIP": {
-        "NPCLoadoutFile": "SurvivorLoadout.json",
-        "NPCClassName": "eAI_SurvivorF_Frida"
-    },
+    "MaxDistance": 20.0,
     "MarkerName": "Escort VIP",
     "ShowDistance": 1,
-    "CanLootAI": 0
+    "CanLootAI": 0,
+    "NPCLoadoutFile": "BanditLoadout",
+    "NPCClassName": "",
+    "NPCName": "Survivor"
 }
 ```
 ### `"Position"`
@@ -1200,16 +1200,6 @@ Objective position to where the VIP AI needs to be escorted.
 Float.
 
 If the escorted AI is within the given range from the objective position the objective will be triggered as completed.
-
-### `"NPCLoadoutFile"`
-String.
-
-NPC loadout file. Same as for AI patrol settings.
-
-### `"NPCClassName"`
-String.
-
-NPC class name of the eAI entity that should be used to spawn in the VIP NPC. Leave the field empty to get a random AI unit.
 
 ### `"MarkerName"`
 String.
@@ -1226,26 +1216,41 @@ Boolean.
 
 Controls if spawned AI can be looted or not.
 
+### `"NPCLoadoutFile"`
+String.
+
+NPC loadout file. Same as for AI patrol settings.
+
+### `"NPCClassName"`
+String.
+
+NPC class name of the eAI entity that should be used to spawn in the VIP NPC. Leave the field empty to get a random AI unit.
+
+### `"NPCName"`
+String.
+
+Name of the AI units that will be displayed in all name tags and tooltips for the spawned AI unit.
+
 ***
 ## Collection Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 4,
-    "ObjectiveText": "Catch and deliver 3 mackerel's.",
+    "ObjectiveText": "Collect 5 apples",
     "TimeLimit": -1,
+    "Active": 1,
     "Collections": [
         {
-            "Amount": 3,
-            "ClassName": "Mackerel",
-            "QuantityPercent": -1
+            "Amount": 5,
+            "ClassName": "Apple",
+            "QuantityPercent": -1,
+            "MinQuantityPercent": 0
         }
     ],
-    "MaxDistance": 10.0,
-    "MarkerName": "Deliver Items",
     "ShowDistance": 1,
     "AddItemsToNearbyMarketZone": 0,
     "NeedAnyCollection": 0
@@ -1255,18 +1260,26 @@ Example:
 Array[ExpansionQuestObjectiveDelivery].
 
 Items the quest players need to/can collect for this objective.
-There is always a class name and amount needed to define an entry correctly.
 
-### `"MaxDistance"`
-Float.
+### `"Amount"`
+Integer.
 
-Distance for the range check to the quest turn-in NPC position before the objective range check triggers.
-The quest players need to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
+Amount needed for the objective item.
 
-### `"MarkerName"`
+### `"ClassName"`
 String.
 
-Text for the objective quest marker. Leave empty to create no marker.
+Class name of the item needed.
+
+### `"QuantityPercent"`
+Integer.
+
+Max. quantity percentage of the item so it gets counted by the objective.
+
+### `"MinQuantityPercent"`
+Integer.
+
+Min. quantity percentage of the item so it gets counted by the objective.
 
 ### `"ShowDistance"`
 Boolean.
@@ -1305,7 +1318,7 @@ Example:
 ### `"Collections"`
 Array[String].
 
-Class names of the items the player is able to craft to complete this objective.
+Class names of the items the player can craft to complete this objective.
 
 ### `"ExecutionAmount"`
 Integer.
@@ -1317,40 +1330,51 @@ How many times does the crafting action need to be executed to complete the obje
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 5,
-    "ObjectiveText": "Deliver the note to the hunter \"Eddie\":",
+    "ObjectiveText": "Deliver the note to Steve",
     "TimeLimit": -1,
+    "Active": 1,
     "Collections": [
         {
             "Amount": 1,
             "ClassName": "ExpansionQuestItemPaper",
-            "QuantityPercent": -1
+            "QuantityPercent": -1,
+            "MinQuantityPercent": 0
         }
     ],
-    "MaxDistance": 5.0,
-    "MarkerName": "Talk to Eddie",
     "ShowDistance": 1,
-    "AddItemsToNearbyMarketZone": 0
+    "AddItemsToNearbyMarketZone": 0,
+    "MaxDistance": 10.0,
+    "MarkerName": "Deliver Items"
 }
 ```
 ### `"Collections"`
 Array[ExpansionQuestObjectiveDelivery].
 
-Items the quest players need to deliver for this objective and will be spawned on the main quest player when the quest with this objective is accepted/started. There is always a class name and amount needed to define an entry correctly.
+Items the quest players need to deliver for this objective and that will be spawned on the main quest player when the quest with this objective is accepted/started. There is always a class name and amount needed to define an entry correctly.
 "QuantityPercent" is needed when the player delivers items such as ammo or pills that can be stacked, "QuantityPercent" controls the stack size amount that gets spawned on the quest player when starting the quest. 10 should be used here as a value when the item has a quantity to match with the needed amount.
 
-### `"MaxDistance"`
-Float.
+### `"Amount"`
+Integer.
 
-Distance for the range check to the quest turn-in NPC position before the objective range check triggers.
-The quest players need to collect the items and reach this distance to the quest turn-in NPC position before the objective is triggered as completed.
+Amount needed for the objective item.
 
-### `"MarkerName"`
+### `"ClassName"`
 String.
 
-Text for the objective quest marker. Leave empty to create no marker.
+Class name of the item needed.
+
+### `"QuantityPercent"`
+Integer.
+
+Max. quantity percentage of the item so it gets counted by the objective.
+
+### `"MinQuantityPercent"`
+Integer.
+
+Min. quantity percentage of the item so it gets counted by the objective.
 
 ### `"ShowDistance"`
 Boolean.
@@ -1363,6 +1387,17 @@ Boolean.
 Only used when the market mod is loaded and the quest turn-in NPC is within a market zone.
 Controls if the objective items get added to the nearby market zone after the quest with this objective has been completed.
 The stock and items given in the "Collections" array will then be added to the related market zone on the next server restart.
+
+### `"MaxDistance"`
+Float.
+
+Max. distance to the turn-in NPC position to complete the distance check for the objective.
+
+### `"MarkerName"`
+String.
+
+Given text is used for the quest objective marker when the Expansion-Navigation mod is loaded and 2D or 3D markers are enabled.
+
 ***
 ## Target Objective Configuration Parameters:
 
