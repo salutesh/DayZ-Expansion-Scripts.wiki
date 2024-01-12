@@ -831,23 +831,37 @@ NPC max. speed of spawned AI unit when in threat mode.
 ### `"MinAccuracy"`
 Float.
 
+Min. weapon accuracy of the spawned AI unit.
+
 ### `"MaxAccuracy"`
 Float.
+
+Max. weapon accuracy of the spawned AI unit.
 
 ### `"CanBeLooted"`
 Boolean.
 
+Enable/disable if the spawned AI unit can be looted or not.
+
 ### `"UnlimitedReload"`
 Boolean.
+
+Enable/disable if the spawned AI unit has unlimited reloads with weapons.
 
 ### `"ThreatDistanceLimit"`
 Float.
 
+Max. distance from the AI unit`s spawn position the AI unit can be away from before it will lose its current threat target. 
+
 ### `"DamageMultiplier"`
 Float.
 
+Damage multiplier the AI will have for all its damage dealt on hit targets. Can also be a negative value to reduce the damage dealt on target.
+
 ### `"DamageReceivedMultiplier"`
 Float.
+
+Damage multiplier the AI will have for all its damage received. Can also be a negative value to reduce incoming damage.
 
 ### `"ClassNames"`
 Array[String].
@@ -857,11 +871,17 @@ Class names that will be used to spawn the AI, have to be a valid eAIBase entity
 ### `"SniperProneDistanceThreshold"`
 Float.
 
+Distance to a current target the AI can have within the unit will use the prone stance to increase its accuracy.
+
 ### `"RespawnTime"`
 Float.
 
+Respawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters. 
+
 ### `"DespawnTime"`
 Float.
+
+Despawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters.
 
 ### `"MinDistanceRadius"`
 Float.
@@ -869,16 +889,24 @@ Float.
 ### `"MaxDistanceRadius"`
 Float.
 
+Spawns AI unit when a player is not within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters from the AI unit spawn position.
+
 ### `"DespawnRadius"`
 Float.
+
+Despawns AI unit when a player is outside the defined proximity range from the AI unit's spawn position.
 
 ***
 
 ### `"MaxDistance"`
 Float.
 
+Min. distance a player can have to an executed AI unit to count the kill for the objective.
+
 ### `"MinDistance"`
 Float.
+
+Max. distance a player can have to an executed AI unit to count the kill for the objective.
 
 ### `"AllowedWeapons"`
 Array[String].
@@ -887,6 +915,8 @@ If not empty then this array controls the allowed weapons the quest players can 
 
 ### `"AllowedDamageZones"`
 Array[String].
+
+If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective. 
 
 ## AI Patrol Objective Configuration Parameters:
 
