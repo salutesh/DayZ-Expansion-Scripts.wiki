@@ -799,7 +799,7 @@ Waypoint behavior that will be used for the spawned AI unit.
 * 4 = HALT_OR_ALTERNATE
 
 ### `"Formation"`
-String.
+[eAuFormation](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion/AI/Scripts/4_World/DayZExpansion_AI/Classes/Formations).
 
 Formation used for the spawned AI unit. Should be always "RANDOM" as the spawned unit is not in a group with any of the other units.
 
@@ -811,7 +811,7 @@ Faction used for the spawned AI unit.
 ### `"Loadout"`
 String.
 
-NPC loadout file used from the AI loaded folder. Same as for AI patrol settings.
+AI unit loadout file used from the AI loaded folder. Same as for AI patrol settings.
 
 ### `"Faction"`
 String.
@@ -821,12 +821,12 @@ String.
 ### `"Speed"`
 String.
 
-NPC min. speed of the spawned AI unit.
+Min. speed of the spawned AI unit.
 
 ### `"ThreatSpeed"`
 Float.
 
-NPC max. speed of spawned AI unit when in threat mode.
+Max. speed of spawned AI unit when in threat mode.
 
 ### `"MinAccuracy"`
 Float.
@@ -1018,31 +1018,26 @@ Example:
     "AllowedDamageZones": []
 }
 ```
-### `"AISpawns"`
-array<ExpansionQuestAISpawn>.
-
-An array of AI unit spawn entries. Each entry is for one AI unit and every unit can be configured individually.
-**The following parameters can be set for each entry:**
 
 ### `"NumberOfAI"`
 Integer.
 
-Amount of spawned AI units for this certain spawn entry, will and should always be 1.
+Amount of spawned AI units for this patrol group.
 
 ### `"NPCName"`
 String.
 
-Name of the NPC that will be displayed in all name tags and tooltips for the spawned AI unit.
+Name of the AI units that will be displayed in all name tags and tooltips for the spawned AI unit.
 
 ### `"Waypoints"`
 array<Vector>.
 
-Waypoints that will be used for the spawned AI unit to follow. The first entry should always be the initial spawn position.
+Waypoints that will be used for the spawned AI patrol to follow. The first entry should always be the initial spawn position.
 
 ### `"Behaviour"`
 [eAIWaypointBehavior](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/a57d77e0acc3ed4ddf144e5ee3d5972a256156d9/DayZExpansion/AI/Scripts/3_Game/DayZExpansion_AI/Enums/AIenums.c#L1).
 
-Waypoint behavior that will be used for the spawned AI unit.
+Waypoint behavior that will be used for the spawned AI patrol.
 
 * 0 = HALT
 * 1 = LOOP
@@ -1051,19 +1046,19 @@ Waypoint behavior that will be used for the spawned AI unit.
 * 4 = HALT_OR_ALTERNATE
 
 ### `"Formation"`
-String.
+[eAuFormation](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion/AI/Scripts/4_World/DayZExpansion_AI/Classes/Formations).
 
-Formation used for the spawned AI unit. Should be always "RANDOM" as the spawned unit is not in a group with any of the other units.
+The eAIFormation used for the spawned AI patrol.
 
 ### `"Faction"`
 String.
 
-Faction used for the spawned AI unit.
+Faction used for the spawned AI patrol.
 
 ### `"Loadout"`
 String.
 
-NPC loadout file used from the AI loaded folder. Same as for AI patrol settings.
+AI unit loadout file used from the AI loaded folder. Same as for AI patrol settings.
 
 ### `"Faction"`
 String.
@@ -1073,67 +1068,67 @@ String.
 ### `"Speed"`
 String.
 
-NPC min. speed of the spawned AI unit.
+Min. speed of the spawned AI patrol.
 
 ### `"ThreatSpeed"`
 Float.
 
-NPC max. speed of spawned AI unit when in threat mode.
+Max. speed of spawned AI patrol when in threat mode.
 
 ### `"MinAccuracy"`
 Float.
 
-Min. weapon accuracy of the spawned AI unit.
+Min. weapon accuracy of the spawned AI patrol.
 
 ### `"MaxAccuracy"`
 Float.
 
-Max. weapon accuracy of the spawned AI unit.
+Max. weapon accuracy of the spawned AI patrol.
 
 ### `"CanBeLooted"`
 Boolean.
 
-Enable/disable if the spawned AI unit can be looted or not.
+Enable/disable if the spawned AI patrol can be looted or not.
 
 ### `"UnlimitedReload"`
 Boolean.
 
-Enable/disable if the spawned AI unit has unlimited reloads with weapons.
+Enable/disable if the spawned AI patrol has unlimited reloads with weapons.
 
 ### `"ThreatDistanceLimit"`
 Float.
 
-Max. distance from the AI unit`s spawn position the AI unit can be away from before it will lose its current threat target. 
+Max. distance from the AI patrol`s spawn position the AI unit can be away from before it loses its current threat target. 
 
 ### `"DamageMultiplier"`
 Float.
 
-Damage multiplier the AI will have for all its damage dealt on hit targets. Can also be a negative value to reduce the damage dealt on target.
+Damage multiplier the AI units will have for all its damage dealt on hit targets. Can also be a negative value to reduce the damage dealt on target.
 
 ### `"DamageReceivedMultiplier"`
 Float.
 
-Damage multiplier the AI will have for all its damage received. Can also be a negative value to reduce incoming damage.
+Damage multiplier the AI units will have for all its damage received. Can also be a negative value to reduce incoming damage.
 
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to spawn the AI, have to be a valid eAIBase entity type.
+Class names that will be used to spawn the AI patrol units, have to be a valid eAIBase entity type.
 
 ### `"SniperProneDistanceThreshold"`
 Float.
 
-Distance to a current target the AI can have within the unit will use the prone stance to increase its accuracy.
+Distance to a current target the AI patrol units can have within the units will use the prone stance to increase there accuracy.
 
 ### `"RespawnTime"`
 Float.
 
-Respawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters. 
+Respawn time of the AI units when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters. 
 
 ### `"DespawnTime"`
 Float.
 
-Despawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters.
+Despawn time of the AI units when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters.
 
 ### `"MinDistanceRadius"`
 Float.
@@ -1141,12 +1136,12 @@ Float.
 ### `"MaxDistanceRadius"`
 Float.
 
-Spawns AI unit when a player is not within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters from the AI unit spawn position.
+Spawns AI patrol units when a player is not within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters from the AI unit spawn position.
 
 ### `"DespawnRadius"`
 Float.
 
-Despawns AI unit when a player is outside the defined proximity range from the AI unit's spawn position.
+Despawns AI patrol units when a player is outside the defined proximity range from the AI unit's spawn position.
 
 ***
 
