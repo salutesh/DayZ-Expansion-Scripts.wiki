@@ -1304,18 +1304,19 @@ If this parameter is enabled and players still have more than one objective item
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 11,
-    "ObjectiveText": "Craft a stone knife:",
+    "ObjectiveText": "Craft an improvised fishing rod",
     "TimeLimit": -1,
+    "Active": 1,
     "ItemNames": [
-        "StoneKnife"
+        "ImprovisedFishingRod"
     ],
     "ExecutionAmount": 1
 }
 ```
-### `"Collections"`
+### `"ItemNames"`
 Array[String].
 
 Class names of the items the player can craft to complete this objective.
@@ -1404,99 +1405,95 @@ Given text is used for the quest objective marker when the Expansion-Navigation 
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 2,
-    "ObjectiveText": "Eliminate 10 infected.",
+    "ObjectiveText": "Kill 10 Infected with a sledgehammer",
     "TimeLimit": -1,
+    "Active": 1,
     "Position": [
-        0.0,
-        0.0,
-        0.0
+        2596.699951171875,
+        306.1000061035156,
+        6378.47021484375
     ],
-    "MaxDistance": 0.0,
-    "Target": {
-        "Amount": 10,
-        "ClassNames": [
-            "ZmbM_CitizenASkinny_Base",
-            "ZmbM_CitizenASkinny_LT_Base",
-            "ZmbM_CitizenBFat_Base",
-            "ZmbM_ClerkFat_Base",
-            "ZmbM_ClerkFat_LT_Base",
-            "ZmbM_CommercialPilotOld_Base",
-            "ZmbM_CommercialPilotOld_LT_Base",
-            "ZmbM_ConstrWorkerNormal_Base",
-            "ZmbM_DoctorFat_Base",
-            "ZmbM_FarmerFat_Base",
-            "ZmbM_FarmerFat_LT_Base",
-            "ZmbM_FirefighterNormal_Base",
-            "ZmbM_FishermanOld_Base",
-            "ZmbM_HandymanNormal_Base",
-            "ZmbM_HeavyIndustryWorker_Base",
-            "ZmbM_HermitSkinny_Base",
-            "ZmbM_HikerSkinny_Base",
-            "ZmbM_HunterOld_Base",
-            "ZmbM_Jacket_Base",
-            "ZmbM_Jacket_LT_Base",
-            "ZmbM_JoggerSkinny_Base",
-            "ZmbM_Runner_Base",
-            "ZmbM_JournalistSkinny_Base",
-            "ZmbM_MechanicSkinny_Base",
-            "ZmbM_MotobikerFat_Base",
-            "ZmbM_OffshoreWorker_Base",
-            "ZmbM_ParamedicNormal_Base",
-            "ZmbM_PatientSkinny_Base",
-            "ZmbM_PolicemanFat_Base",
-            "ZmbM_PolicemanSpecForce_Base",
-            "ZmbM_priestPopSkinny_Base",
-            "ZmbM_PrisonerSkinny_Base",
-            "ZmbM_SkaterYoung_Base",
-            "ZmbM_SkaterYoung_LT_Base",
-            "ZmbM_SurvivorDean_Base",
-            "ZmbM_VillagerOld_Base",
-            "ZmbM_VillagerOld_LT_Base",
-            "ZmbF_BlueCollarFat_Base",
-            "ZmbF_CitizenANormal_Base",
-            "ZmbF_CitizenANormal_LT_Base",
-            "ZmbF_CitizenBSkinny_Base",
-            "ZmbF_Clerk_Normal_Base",
-            "ZmbF_ClerkFat_Base",
-            "ZmbF_Clerk_Normal_LT_Base",
-            "ZmbF_DoctorSkinny_Base",
-            "ZmbF_HikerSkinny_Base",
-            "ZmbF_JoggerSkinny_Base",
-            "ZmbF_Runner_Base",
-            "ZmbF_JournalistNormal_Base",
-            "ZmbF_JournalistNormal_LT_Base",
-            "ZmbF_MechanicNormal_Base",
-            "ZmbF_MilkMaidOld_Base",
-            "ZmbF_MilkMaidOld_LT_Base",
-            "ZmbF_NurseFat_Base",
-            "ZmbF_ParamedicNormal_Base",
-            "ZmbF_PatientOld_Base",
-            "ZmbF_PoliceWomanNormal_Base",
-            "ZmbF_ShortSkirt_Base",
-            "ZmbF_ShortSkirt_LT_Base",
-            "ZmbF_SkaterYoung_Base",
-            "ZmbF_SkaterYoung_LT_Base",
-            "ZmbF_SurvivorNormal_Base",
-            "ZmbF_SurvivorNormal_LT_Base",
-            "ZmbF_VillagerOld_Base",
-            "ZmbF_VillagerOld_LT_Base",
-            "ZmbM_PatrolNormal_Base",
-            "ZmbM_Soldier_Base",
-            "ZmbM_SoldierNormal_Base",
-            "ZmbM_usSoldier_normal_Base",
-            "ZmbM_NBC_Yellow",
-            "ZmbM_NBC_Grey"
-        ],
-        "CountSelfKill": 0,
-        "SpecialWeapon": 0,
-        "AllowedWeapons": [],
-        "ExcludedClassNames": [],
-        "CountAIPlayers": 0,
-        "AllowedTargetFactions": []
-    }
+    "MaxDistance": 150.0,
+    "MinDistance": -1.0,
+    "Amount": 10,
+    "ClassNames": [
+        "ZmbM_CitizenASkinny_Base",
+        "ZmbM_CitizenASkinny_LT_Base",
+        "ZmbM_CitizenBFat_Base",
+        "ZmbM_ClerkFat_Base",
+        "ZmbM_ClerkFat_LT_Base",
+        "ZmbM_CommercialPilotOld_Base",
+        "ZmbM_CommercialPilotOld_LT_Base",
+        "ZmbM_ConstrWorkerNormal_Base",
+        "ZmbM_DoctorFat_Base",
+        "ZmbM_FarmerFat_Base",
+        "ZmbM_FarmerFat_LT_Base",
+        "ZmbM_FirefighterNormal_Base",
+        "ZmbM_FishermanOld_Base",
+        "ZmbM_HandymanNormal_Base",
+        "ZmbM_HeavyIndustryWorker_Base",
+        "ZmbM_HermitSkinny_Base",
+        "ZmbM_HikerSkinny_Base",
+        "ZmbM_HunterOld_Base",
+        "ZmbM_Jacket_Base",
+        "ZmbM_Jacket_LT_Base",
+        "ZmbM_JoggerSkinny_Base",
+        "ZmbM_Runner_Base",
+        "ZmbM_JournalistSkinny_Base",
+        "ZmbM_MechanicSkinny_Base",
+        "ZmbM_MotobikerFat_Base",
+        "ZmbM_OffshoreWorker_Base",
+        "ZmbM_ParamedicNormal_Base",
+        "ZmbM_PatientSkinny_Base",
+        "ZmbM_PolicemanFat_Base",
+        "ZmbM_PolicemanSpecForce_Base",
+        "ZmbM_priestPopSkinny_Base",
+        "ZmbM_PrisonerSkinny_Base",
+        "ZmbM_SkaterYoung_Base",
+        "ZmbM_SkaterYoung_LT_Base",
+        "ZmbM_SurvivorDean_Base",
+        "ZmbM_VillagerOld_Base",
+        "ZmbM_VillagerOld_LT_Base",
+        "ZmbF_BlueCollarFat_Base",
+        "ZmbF_CitizenANormal_Base",
+        "ZmbF_CitizenANormal_LT_Base",
+        "ZmbF_CitizenBSkinny_Base",
+        "ZmbF_Clerk_Normal_Base",
+        "ZmbF_ClerkFat_Base",
+        "ZmbF_Clerk_Normal_LT_Base",
+        "ZmbF_DoctorSkinny_Base",
+        "ZmbF_HikerSkinny_Base",
+        "ZmbF_JoggerSkinny_Base",
+        "ZmbF_Runner_Base",
+        "ZmbF_JournalistNormal_Base",
+        "ZmbF_JournalistNormal_LT_Base",
+        "ZmbF_MechanicNormal_Base",
+        "ZmbF_MilkMaidOld_Base",
+        "ZmbF_MilkMaidOld_LT_Base",
+        "ZmbF_NurseFat_Base",
+        "ZmbF_ParamedicNormal_Base",
+        "ZmbF_PatientOld_Base",
+        "ZmbF_PoliceWomanNormal_Base",
+        "ZmbF_ShortSkirt_Base",
+        "ZmbF_ShortSkirt_LT_Base",
+        "ZmbF_SkaterYoung_Base",
+        "ZmbF_SkaterYoung_LT_Base",
+        "ZmbF_SurvivorNormal_Base",
+        "ZmbF_SurvivorNormal_LT_Base",
+        "ZmbF_VillagerOld_Base",
+        "ZmbF_VillagerOld_LT_Base"
+    ],
+    "CountSelfKill": 0,
+    "AllowedWeapons": [
+        "SledgeHammer"
+    ],
+    "ExcludedClassNames": [],
+    "CountAIPlayers": 0,
+    "AllowedTargetFactions": [],
+    "AllowedDamageZones": []
 }
 ```
 ### `"Position"`
@@ -1507,7 +1504,12 @@ Objective positions where the given entities need to be eliminated. Leave empty 
 ### `"MaxDistance"`
 Float.
 
-If an objective position is defined then the quest players need to be within a given range when they eliminate a target.
+If an objective position is defined then the quest players need to be outside the given range when they eliminate a target to count it for the objective.
+
+### `"MinDistance"`
+Float.
+
+If an objective position is defined then the quest players need to be within the given range when they eliminate a target to count it for the objective.
 
 ### `"Amount"`
 Integer.
@@ -1524,15 +1526,10 @@ Boolean.
 
 If the target entity is a type of player this parameter controls if player suicides or eliminations on the quest players will count towards the quest objective.
 
-### `"SpecialWeapon"`
-Boolean.
-
-If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
-
 ### `"AllowedWeapons"`
 Array[String].
 
-If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
+If not empty then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets. If empty this check is disabled.
 
 ### `"ExcludedClassNames"`
 Array[String].
@@ -1547,28 +1544,35 @@ If the target entity is a type of expansion AI unit this parameter controls if A
 ### `"AllowedTargetFactions"`
 Array[String].
 
-Names of the factions a kill target can be in when it is a player or AI. Kills will be only counted when the target was in one of the given factions.
+Names of the factions a kill target can be in when it is a player or AI. Kills will be only counted when the target is in one of the given factions.
+
+### `"AllowedDamageZones"`
+Array[String].
+
+If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective.
+
 ***
 ## Travel Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 21,
-    "ID": 2,
+    "ConfigVersion": 26,
+    "ID": 1,
     "ObjectiveType": 3,
-    "ObjectiveText": "Travel to the outpost in Jalovisko:",
+    "ObjectiveText": "Get to the Village",
     "TimeLimit": -1,
+    "Active": 1,
     "Position": [
-        8573.5400390625,
-        14.803199768066407,
-        10492.900390625
+        4333.3701171875,
+        311.77899169921877,
+        6299.8798828125
     ],
-    "MaxDistance": 5.0,
-    "MarkerName": "Jalovisko Outpost",
+    "MaxDistance": 20.0,
+    "MarkerName": "Get to the Village",
     "ShowDistance": 1,
     "TriggerOnEnter": 1,
-    "TriggerOnExit": 1
+    "TriggerOnExit": 0
 }
 ```
 ### `"Position"`
@@ -1606,11 +1610,12 @@ Controls if the distance check will trigger and set the objective to incomplete 
 Example:
 ```json
 {
-    "ConfigVersion": 21,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 6,
-    "ObjectiveText": "Find the hidden stash at the marked location:",
+    "ObjectiveText": "Find the location of the treasure",
     "TimeLimit": -1,
+    "Active": 1,
     "ShowDistance": 1,
     "ContainerName": "ExpansionQuestSeaChest",
     "DigInStash": 1,
@@ -1618,30 +1623,46 @@ Example:
     "MarkerVisibility": 4,
     "Positions": [
         [
-            8141.41015625,
-            16.381799697875978,
-            10659.7998046875
+            2936.47998046875,
+            350.6139831542969,
+            6369.39013671875
+        ],
+        [
+            3143.35009765625,
+            365.7760009765625,
+            6942.0400390625
+        ],
+        [
+            5233.509765625,
+            290.8810119628906,
+            6246.3701171875
         ]
     ],
     "Loot": [
         {
-            "Name": "ExpansionBanknoteHryvnia",
-            "Attachments": [],
-            "Chance": 0.30000001192092898,
-            "QuantityPercent": -1,
-            "Max": -1,
+            "Name": "AKM",
+            "Attachments": [
+                "AK_WoodBttstck",
+                "AK_WoodHndgrd",
+                "Mag_AKM_30Rnd"
+            ],
+            "Chance": 1.0,
+            "QuantityPercent": -2,
+            "Max": 1,
+            "Min": 0,
             "Variants": []
         },
         {
-            "Name": "Expansion_CigarettePack_Chernamorka",
+            "Name": "Mag_AKM_30Rnd",
             "Attachments": [],
-            "Chance": 0.30000001192092898,
-            "QuantityPercent": -1,
-            "Max": -1,
+            "Chance": 1.0,
+            "QuantityPercent": -2,
+            "Max": 2,
+            "Min": 2,
             "Variants": []
         }
     ],
-    "LootItemsAmount": 2,
+    "LootItemsAmount": 3,
     "MaxDistance": 10.0
 }
 ```
