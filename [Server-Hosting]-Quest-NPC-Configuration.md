@@ -238,40 +238,45 @@ AI = 2 //! AI NPC type
 ```
 ***
 
+### `"Active"`
+Boolean.
+
+Enable/disable this configuration file from being loaded by the quest system.
+
 Example:
 ```json
 {
-    "ConfigVersion": 4,
+    "ConfigVersion": 6,
     "ID": 1,
     "ClassName": "ExpansionQuestNPCAIDenis",
-    "IsAI": 1,
     "Position": [
-        8573.5400390625,
-        14.803199768066407,
-        10492.900390625
+        3706.27001953125,
+        402.0119934082031,
+        5987.080078125
     ],
     "Orientation": [
-        180.0,
+        282.0,
         0.0,
         0.0
     ],
-    "NPCName": "Survivor Guard",
+    "NPCName": "Peter",
     "DefaultNPCText": "Hmm?",
     "Waypoints": [
         [
-            8573.5400390625,
-            14.803199768066407,
-            10492.900390625
+            3706.27001953125,
+            402.0119934082031,
+            5987.080078125
         ]
     ],
     "NPCEmoteID": 46,
     "NPCEmoteIsStatic": 0,
-    "NPCLoadoutFile": "SurvivorLoadout",
-    "IsStatic": 0,
+    "NPCLoadoutFile": "NBCLoadout",
     "NPCInteractionEmoteID": 1,
     "NPCQuestCancelEmoteID": 60,
     "NPCQuestStartEmoteID": 58,
     "NPCQuestCompleteEmoteID": 39,
-    "NPCFaction": "InvincibleObservers"
+    "NPCFaction": "InvincibleObservers",
+    "NPCType": 2,
+    "Active": 1
 }
 ```
