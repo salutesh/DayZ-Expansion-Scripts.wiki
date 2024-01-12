@@ -916,54 +916,77 @@ If not empty then this array controls the allowed weapons the quest players can 
 ### `"AllowedDamageZones"`
 Array[String].
 
-If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective. 
+If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective.
 
 ## AI Patrol Objective Configuration Parameters:
 
 Example:
 ```json
 {
-    "ConfigVersion": 18,
+    "ConfigVersion": 26,
     "ID": 1,
     "ObjectiveType": 7,
-    "ObjectiveText": "Kill all 5 units of the NAC patrol at the marked location:",
+    "ObjectiveText": "Kill all 4 units of the bandit patrol at the marked location",
     "TimeLimit": -1,
-    "AIPatrol": {
-        "NPCUnits": 5,
+    "Active": 1,
+    "AISpawn": {
+        "NumberOfAI": 4,
+        "NPCName": "Quest Target",
         "Waypoints": [
             [
-                7674.0498046875,
-                3.5786099433898927,
-                10115.7001953125
+                6914.7001953125,
+                403.0270080566406,
+                11381.7001953125
             ],
             [
-                7633.830078125,
-                2.9364099502563478,
-                10080.900390625
+                6931.27001953125,
+                399.8599853515625,
+                11456.7001953125
             ],
             [
-                7545.85009765625,
-                8.462610244750977,
-                10091.400390625
+                6891.919921875,
+                397.4549865722656,
+                11496.099609375
             ],
             [
-                7648.47998046875,
-                10.765999794006348,
-                10136.900390625
+                6850.8798828125,
+                399.1470031738281,
+                11468.099609375
+            ],
+            [
+                6883.97998046875,
+                403.1919860839844,
+                11380.7998046875
             ]
         ],
-        "NPCSpeed": "WALK",
-        "NPCMode": "REVERSE",
-        "NPCFaction": "NAC",
-        "NPCFormation": "RANDOM",
-        "NPCLoadoutFile": "Namalsk_NAC.json",
-        "NPCAccuracyMin": 0.0,
-        "NPCAccuracyMax": 0.0,
+        "Behaviour": 0,
+        "Formation": "RANDOM",
+        "Loadout": "BanditLoadout",
+        "Faction": "West",
+        "Speed": 1.0,
+        "ThreatSpeed": 3.0,
+        "MinAccuracy": 0.0,
+        "MaxAccuracy": 0.0,
+        "CanBeLooted": 1,
+        "UnlimitedReload": 1,
+        "ThreatDistanceLimit": 150.0,
+        "DamageMultiplier": 1.0,
+        "DamageReceivedMultiplier": 1.0,
         "ClassNames": [
-            "eAI_SurvivorM_Mirek",
-            "eAI_SurvivorM_Denis",
+            "eAI_SurvivorF_Eva",
+            "eAI_SurvivorF_Frida",
+            "eAI_SurvivorF_Gabi",
+            "eAI_SurvivorF_Helga",
+            "eAI_SurvivorF_Irena",
+            "eAI_SurvivorF_Judy",
+            "eAI_SurvivorF_Keiko",
+            "eAI_SurvivorF_Linda",
+            "eAI_SurvivorF_Maria",
+            "eAI_SurvivorF_Naomi",
+            "eAI_SurvivorF_Baty",
             "eAI_SurvivorM_Boris",
             "eAI_SurvivorM_Cyril",
+            "eAI_SurvivorM_Denis",
             "eAI_SurvivorM_Elias",
             "eAI_SurvivorM_Francis",
             "eAI_SurvivorM_Guo",
@@ -973,98 +996,179 @@ Example:
             "eAI_SurvivorM_Kaito",
             "eAI_SurvivorM_Lewis",
             "eAI_SurvivorM_Manua",
+            "eAI_SurvivorM_Mirek",
             "eAI_SurvivorM_Niki",
             "eAI_SurvivorM_Oliver",
             "eAI_SurvivorM_Peter",
             "eAI_SurvivorM_Quinn",
             "eAI_SurvivorM_Rolf",
             "eAI_SurvivorM_Seth",
-            "eAI_SurvivorM_Taiki",
-            "eAI_SurvivorF_Linda",
-            "eAI_SurvivorF_Maria",
-            "eAI_SurvivorF_Frida",
-            "eAI_SurvivorF_Gabi",
-            "eAI_SurvivorF_Helga",
-            "eAI_SurvivorF_Irena",
-            "eAI_SurvivorF_Judy",
-            "eAI_SurvivorF_Keiko",
-            "eAI_SurvivorF_Eva",
-            "eAI_SurvivorF_Naomi",
-            "eAI_SurvivorF_Baty"
+            "eAI_SurvivorM_Taiki"
         ],
-        "SpecialWeapon": 0,
-        "AllowedWeapons": []
+        "SniperProneDistanceThreshold": 300.0,
+        "RespawnTime": 1.0,
+        "DespawnTime": 1.0,
+        "MinDistanceRadius": 50.0,
+        "MaxDistanceRadius": 150.0,
+        "DespawnRadius": 880.0
     },
-    "MinDistRadius": 50.0,
-    "MaxDistRadius": 150.0,
-    "DespawnRadius": 880.0,
-    "CanLootAI": 0
+    "MaxDistance": -1.0,
+    "MinDistance": -1.0,
+    "AllowedWeapons": [],
+    "AllowedDamageZones": []
 }
 ```
-### `"NPCUnits"`
+### `"AISpawns"`
+array<ExpansionQuestAISpawn>.
+
+An array of AI unit spawn entries. Each entry is for one AI unit and every unit can be configured individually.
+**The following parameters can be set for each entry:**
+
+### `"NumberOfAI"`
 Integer.
 
-Amount of patrol AI units to spawn.
+Amount of spawned AI units for this certain spawn entry, will and should always be 1.
+
+### `"NPCName"`
+String.
+
+Name of the NPC that will be displayed in all name tags and tooltips for the spawned AI unit.
 
 ### `"Waypoints"`
-Array[Vector].
+array<Vector>.
 
-Waypoint positions for the patrol route.
+Waypoints that will be used for the spawned AI unit to follow. The first entry should always be the initial spawn position.
 
-### `"NPCSpeed"`
+### `"Behaviour"`
+[eAIWaypointBehavior](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/a57d77e0acc3ed4ddf144e5ee3d5972a256156d9/DayZExpansion/AI/Scripts/3_Game/DayZExpansion_AI/Enums/AIenums.c#L1).
+
+Waypoint behavior that will be used for the spawned AI unit.
+
+* 0 = HALT
+* 1 = LOOP
+* 2 = ALTERNATE,
+* 3 = HALT_OR_LOOP
+* 4 = HALT_OR_ALTERNATE
+
+### `"Formation"`
 String.
 
-NPC speed definition. Same as for AI patrol settings.
+Formation used for the spawned AI unit. Should be always "RANDOM" as the spawned unit is not in a group with any of the other units.
 
-### `"NPCMode"`
+### `"Faction"`
 String.
 
-NPC mode definition. Same as for AI patrol settings.
+Faction used for the spawned AI unit.
 
-### `"NPCFaction"`
+### `"Loadout"`
 String.
 
-NPC faction definition. Same as for AI patrol settings.
+NPC loadout file used from the AI loaded folder. Same as for AI patrol settings.
 
-### `"NPCLoadoutFile"`
+### `"Faction"`
 String.
 
-NPC loadout file. Same as for AI patrol settings.
+[eAIFaction](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/release/DayZExpansion/AI/Scripts/3_Game/DayZExpansion_AI/Factions) type used for the spawned AI unit.
+
+### `"Speed"`
+String.
+
+NPC min. speed of the spawned AI unit.
+
+### `"ThreatSpeed"`
+Float.
+
+NPC max. speed of spawned AI unit when in threat mode.
+
+### `"MinAccuracy"`
+Float.
+
+Min. weapon accuracy of the spawned AI unit.
+
+### `"MaxAccuracy"`
+Float.
+
+Max. weapon accuracy of the spawned AI unit.
+
+### `"CanBeLooted"`
+Boolean.
+
+Enable/disable if the spawned AI unit can be looted or not.
+
+### `"UnlimitedReload"`
+Boolean.
+
+Enable/disable if the spawned AI unit has unlimited reloads with weapons.
+
+### `"ThreatDistanceLimit"`
+Float.
+
+Max. distance from the AI unit`s spawn position the AI unit can be away from before it will lose its current threat target. 
+
+### `"DamageMultiplier"`
+Float.
+
+Damage multiplier the AI will have for all its damage dealt on hit targets. Can also be a negative value to reduce the damage dealt on target.
+
+### `"DamageReceivedMultiplier"`
+Float.
+
+Damage multiplier the AI will have for all its damage received. Can also be a negative value to reduce incoming damage.
 
 ### `"ClassNames"`
 Array[String].
 
-Class names that will be used to control kills. If a unit gets killed that is not in this array the kill will not count for this objective.
+Class names that will be used to spawn the AI, have to be a valid eAIBase entity type.
 
-### `"SpecialWeapon"`
-Boolean.
-
-If enabled the kills will only get counted when the killed unit has been killed with a weapon defined in the "AllowedWeapons" array.
-
-### `"AllowedWeapons"`
-Array[String].
-
-If "SpecialWeapon" is enabled then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets.
-
-### `"MinDistRadius"`
+### `"SniperProneDistanceThreshold"`
 Float.
 
-Min. distance the player can be from the objective position so eliminations count.
+Distance to a current target the AI can have within the unit will use the prone stance to increase its accuracy.
 
-### `"MaxDistRadius"`
+### `"RespawnTime"`
 Float.
 
-Max. distance the player can be from the objective position so eliminations count.
+Respawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters. 
+
+### `"DespawnTime"`
+Float.
+
+Despawn time of the AI unit when no player is within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters.
+
+### `"MinDistanceRadius"`
+Float.
+
+### `"MaxDistanceRadius"`
+Float.
+
+Spawns AI unit when a player is not within the defined proximity range defined by the `"MinDistanceRadius"` and `"MaxDistanceRadius"` parameters from the AI unit spawn position.
 
 ### `"DespawnRadius"`
 Float.
 
-If all quest players leave the objective area and are away in the given range the AI despawn will trigger.
+Despawns AI unit when a player is outside the defined proximity range from the AI unit's spawn position.
 
-### `"CanLootAI"`
-Boolean.
+***
 
-Controls if spawned AI can be looted or not.
+### `"MaxDistance"`
+Float.
+
+Min. distance a player can have to an executed AI unit to count the kill for the objective.
+
+### `"MinDistance"`
+Float.
+
+Max. distance a player can have to an executed AI unit to count the kill for the objective.
+
+### `"AllowedWeapons"`
+Array[String].
+
+If not empty then this array controls the allowed weapons the quest players can and need to use to kill certain objective targets. Leave empty to disable this check.
+
+### `"AllowedDamageZones"`
+Array[String].
+
+If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective.
 
 ***
 ## AI VIP Objective Configuration Parameters:
