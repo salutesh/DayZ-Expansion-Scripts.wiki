@@ -816,4 +816,4 @@ Valid AI/Players and infected damage zones:
 * RightFoot
 * Torso
 
-For all other entities check the certain RV CfgVehicles configuration class (config.cpp) of the entity and look up the children of the DamageZones class of that type. The children class names are the damage zone names used for this parameter.
+For all other entities check the certain RV CfgVehicles configuration class (config.cpp) of the entity and look up the children of the DamageZones class of that type. The children's class names are the damage zone names used for this parameter.
