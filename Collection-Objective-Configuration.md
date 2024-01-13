@@ -62,30 +62,3 @@ Boolean.
 
 Controls if the quest players need to collect all the items defined in the "Collections" array or only one.
 If this parameter is enabled and players still have more than one objective item then they will need to select the item they want to use to complete this quest when turning the quest in.
-***
-## Crafting Objective Configuration Parameters:
-
-Example:
-```json
-{
-    "ConfigVersion": 26,
-    "ID": 1,
-    "ObjectiveType": 11,
-    "ObjectiveText": "Craft an improvised fishing rod",
-    "TimeLimit": -1,
-    "Active": 1,
-    "ItemNames": [
-        "ImprovisedFishingRod"
-    ],
-    "ExecutionAmount": 1
-}
-```
-### `"ItemNames"`
-Array[String].
-
-Class names of the items the player can craft to complete this objective.
-
-### `"ExecutionAmount"`
-Integer.
-
-How many times does the crafting action need to be executed to complete the objective?
