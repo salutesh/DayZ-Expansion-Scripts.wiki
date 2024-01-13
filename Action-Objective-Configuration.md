@@ -1,3 +1,5 @@
+[Return to the summary](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration)
+
 Example Configuration:
 ```json
 {
