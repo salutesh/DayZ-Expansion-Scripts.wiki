@@ -148,3 +148,16 @@ Names of the factions a kill target can be in when it is a player or AI. Kills w
 Array[String].
 
 If not empty then you can define valid hit zones where the player needs to hit to execute an AI unit to count the kill for the objective.
+
+Valid AI/Players and infected damage zones:
+* Head
+* Brain
+* LeftArm
+* RightArm
+* LeftLeg
+* RightLeg
+* LeftFoot
+* RightFoot
+* Torso
+
+For all other entities check the certain RV CfgVehicles configuration class (config.cpp) of the entity and look up the children of the DamageZones class of that type. The children's class names are the damage zone names used for this parameter.
