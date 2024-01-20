@@ -1,5 +1,5 @@
 - [What mods do you need ?](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server#downloading-the-mods-you-needwant)
-- [Mission Files (types)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server#downloading-the-mods-you-needwant)
+- [Mission Files (types)](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server#mission-files)
 - [Server Config](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server#server-config)
 - [I have an error !](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server#how-to-find-what-is-wrong-)
 
