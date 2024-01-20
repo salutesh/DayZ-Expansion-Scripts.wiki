@@ -75,9 +75,13 @@ Make sure your bat file is inside your server folder as shown with the picture a
 
 ## Mission files
 
-Download the latest template at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions).
+Download the latest files at [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions).
 
-Then follow the instructions in the file tutorials.txt
+Follow the instructions in the `README_TUTORIAL.txt` to import the content you need into your mission
+
+This template include:
+- xml files for the items, vehicles, weapons and more (types.xml)
+- mapping/traders for servers using the Expansion Market mod (optional)
 
 ## Server config
 
