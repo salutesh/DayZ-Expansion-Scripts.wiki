@@ -16,7 +16,7 @@
 ### "All in One"
 - [DayZ-Expansion-Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
 - [DayZ-Expansion-Licensed](https://steamcommunity.com/workshop/filedetails/?id=2116157322) (Not Included in Bundle)
-- [DayZ-Expansion-Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2793893086) (Not Included in Bundle)
+- [DayZ-Expansion-Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2793893086) (Not Included in Bundle - Optional)
 ***
 ### Individuals
 - [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
