@@ -22,7 +22,7 @@ Each patrol will have the follow config:
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
     "UnlimitedReload": 0,
-    "SniperProneDistanceThreshold": 150,
+    "SniperProneDistanceThreshold": 500,
     "AccuracyMin": -1.0,
     "AccuracyMax": -1.0,
     "ThreatDistanceLimit": -1.0,
@@ -119,7 +119,7 @@ If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the
 If set to 1, AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
 ### `SniperProneDistanceThreshold`
-Distance in meters before an IA holding a bolt action rifle will go prone to engage a target
+Minimum distance in meters before an AI holding a bolt action rifle will go prone to engage a target. If the target is closer, AI won't go prone. Setting to 0 disables prone completely.
 
 ### `AccuracyMin`
 Minimum accuracy of this patrol (0.0-1.0)
