@@ -22,8 +22,8 @@ You can also make your friends admin as shown with this example:
 "Admins":["76561198959715227","76561198144647312","76561198045934831","76561197968396131","76561198103677868"]
 ```
 
-# 3) Using the Debug Menu
+# 3) Using the Debug
 
 The default key to open the menu is `T`
 
-You will be able to spawn allied AI following you, make them change formation, tell them to follow you or spawn hostiles AI
+If you have allied AI following you, you can make them change formation, tell them to stop or rejoin formation and set or clear waypoints. As admin, you will also be able to spawn friendly or hostile AI from various factions as well as Zs and wolves/bears.
