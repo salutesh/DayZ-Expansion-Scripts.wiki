@@ -16,6 +16,7 @@ Each patrol will have the follow config:
     "Formation": "RANDOM",
     "FormationLooseness": 2.0,
     "LoadoutFile": "MyLoadout",
+    "Units": [],
     "NumberOfAI": 4,
     "Behaviour": "ALTERNATE",
     "Speed": "WALK",
@@ -75,6 +76,9 @@ How much spread apart the AI will be between each others. In meters.
 
 ### `LoadoutFile`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
+
+### `Units`
+If you want specific AI to spawn, enter the eAI classnames here, else leave empty. Note that it will pick classnames randomly from the list UNLESS you set `NumberOfAI` (see below) to EXACTLY the number of classnames you enter here (in which case it will spawn the exact set you entered).
 
 ### `NumberOfAI`
 How many AI will be in this patrol.
