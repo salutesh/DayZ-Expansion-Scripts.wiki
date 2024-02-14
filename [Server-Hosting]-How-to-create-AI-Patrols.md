@@ -80,6 +80,17 @@ The name of your loadout.json containing the weapons, outfit and gear they will 
 ### `Units`
 If you want specific AI to spawn, enter the eAI classnames here, else leave empty. Note that it will pick classnames randomly from the list UNLESS you set `NumberOfAI` (see below) to EXACTLY the number of classnames you enter here (in which case it will spawn the exact set you entered).
 
+Example:
+
+```json
+    "Units": [
+        "eAI_SurvivorF_Eva",
+        "eAI_SurvivorM_Mirek",
+        "eAI_SurvivorF_Judy",
+        "eAI_SurvivorM_Guo"
+    ],
+```
+
 ### `NumberOfAI`
 How many AI will be in this patrol.
 
