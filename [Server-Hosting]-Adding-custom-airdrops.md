@@ -96,8 +96,8 @@ Inside your Airdrop_MyCustomDrop.json file you just created copy and paste the f
                 {
                     "Name": "FirstAidKit",
                     "Attachments": [
-                        "BandageDressing",
-                        "SalineBagIV"
+                        "BandageDressing": 0.5,
+                        "SalineBagIV": 1.0
                     ],
                     "Chance": 0.13157899677753449
                 },
@@ -202,16 +202,16 @@ But if we want to go more complex with attachments on the items and variants (so
         {
             "Name": "My_ClassName",
             "Attachments": [
-                "classname_withaCommaAtTheEnd",
-                "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
+                "classname_withaCommaAtTheEnd": MyChance,
+                "classname_withoutCommaAtTheEndBecauseItsTheLastOne": MyChance
             ],
             "Chance": 0.13157899677753449
         },
         {
             "Name": "My_ClassName",
             "Attachments": [
-                "classname_withaCommaAtTheEnd",
-                "classname_withoutCommaAtTheEndBecauseItsTheLastOne"
+                "classname_withaCommaAtTheEnd": 1.0,
+                "classname_withoutCommaAtTheEndBecauseItsTheLastOne": 0.5
             ],
             "Chance": 0.13157899677753449
         }
