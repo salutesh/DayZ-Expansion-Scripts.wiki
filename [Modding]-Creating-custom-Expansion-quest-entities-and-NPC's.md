@@ -26,7 +26,7 @@ class CfgVehicles
     class eAI_SurvivorM_Mirek: SurvivorM_Mirek {}; //! AI NPC
 
     //! Normal NPC
-    class ExpansionQuestNPCMirek: eAI_SurvivorM_Mirek
+    class ExpansionQuestNPCMirek: SurvivorM_Mirek
     {
 	displayName = "Mirek";
 	vehicleClass = "Expansion_Trader";
