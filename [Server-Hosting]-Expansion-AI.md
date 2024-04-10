@@ -5,7 +5,7 @@ The Expansion Mod AI is the direct follow up of a discontinued mod named "Enfusi
 `WORK IN PROGRESS`
 
 # Mission Setup
-- [[Server Hosting] How to access the AI Menu](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Debug-Menu)
+- [[Server Hosting] How to access the AI Menu](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Menu)
 - [[Server Hosting] How to create AI Patrols](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols)
 - [[Server Hosting] How to create AI Loadouts](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Loadouts)
 - [[Server Hosting] How to create AI Object Patrols](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Crash-Patrols) (AI on helicrash for example)
