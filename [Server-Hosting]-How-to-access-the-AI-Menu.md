@@ -19,7 +19,13 @@ You will need to give your [SteamID64](https://www.steamidfinder.com/) to make y
 ```
 You can also make your friends admin as shown with this example:
 ```json
-"Admins":["76561198959715227","76561198144647312","76561198045934831","76561197968396131","76561198103677868"]
+"Admins":[
+    "76561198959715227",
+    "76561198144647312",
+    "76561198045934831",
+    "76561197968396131",
+    "76561198103677868"
+]
 ```
 
 # 3) Using the menu
