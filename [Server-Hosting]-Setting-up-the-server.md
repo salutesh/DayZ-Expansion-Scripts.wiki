@@ -6,7 +6,7 @@
 ***
 
 ## Downloading the mods you need/want
-![mods infographic](https://cdn.discordapp.com/attachments/523890175563137037/1087805143115899000/DayZ-Expansion-Infographic-Split.png)
+![mods infographic](https://cdn.discordapp.com/attachments/523890175563137037/1087805143115899000/DayZ-Expansion-Infographic-Split.png?ex=66352cfc&is=6633db7c&hm=ab7ca7317249fca0988f6d4f19f32a18eeac52b28d74f15efbda8957c28ff093&)
 
 ### The Essentials
 - [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) (CF)
