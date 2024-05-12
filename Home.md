@@ -6,7 +6,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 
 ### Guides
 * [Installation Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server) - What mods do you need, mission types xml files, traders
-* [Community Online Tool, How to be Admin](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools)
+* [Community Online Tool](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools) - How to be admin
 * [Basebuilding Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Basebuilding-Guide) - Territory, CodeLock, Building
 * [Vehicle Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Vehicle-Guide) - Car keys, Towing
 * [Crafting Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Crafting-Guide) - How to make our Kits
