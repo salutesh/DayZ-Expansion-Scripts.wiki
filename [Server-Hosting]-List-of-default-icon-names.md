@@ -1,5 +1,7 @@
 List of the default **expansion** icon names for any **expansion** settings like market, map market, notification, quests.
 
+You can find all the icon paths here: https://github.com/salutesh/DayZ-Expansion-Scripts/blob/experimental/DayZExpansion/Core/Scripts/3_Game/DayZExpansion_Core/ExpansionIcons.c#L40
+
 ```
 Ambush
 Animal Skull
