@@ -8,7 +8,7 @@ Everything from the prices to the stock, the items each trader has and much more
 Please note we are not going to teach you how to use this tools as they are made by the community.
 
 - [[Classnames To Expansion Market.json] by _Buddster124_#5168](https://github.com/Buddster124/DZEMDG)
-- [[types.xml To Expansion Market.json] by Ninjin#0487](https://github.com/Ninjin89/typexmltoexpansionmarket)
+- [[types.xml To Expansion Market.json] by Ninjin#0487](https://github.com/Ninjin89/Types-to-Expansion-Market-Converter-UI)
 - [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - GUI Tool for the Expansion Settings (market, safezone, AI, basebuilding, [...])
 - [[CE-Editor] by Henrik Lynge](https://github.com/hlyl/CE-editor) - GUI Tool for the Expansion Market and DrJones Trader mod
 
