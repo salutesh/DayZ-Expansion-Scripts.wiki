@@ -6,6 +6,7 @@
 
 #### Expansion 1.9.0 (2024-07-25)
 - Added `"Persist"` option [[Jump To]](#Persist)
+- Added new possible value `"RANDOM"` for `"Faction"` option [[Jump To]](#Faction)
 - Added new possible value `"ROAMING"` for `"Behaviour"` option [[Jump To]](#Behaviour)
 - Changed `"UnlimitedReload"` to a bitmask to allow different behavior per target type [[Jump To]](#UnlimitedReload)
 
