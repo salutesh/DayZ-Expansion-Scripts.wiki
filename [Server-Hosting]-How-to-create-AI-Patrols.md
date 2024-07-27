@@ -146,12 +146,12 @@ If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the
 Bitmask.
 If set to any non-zero value (see below), AI will be able to reload infinitely if they have a spare mag or ammo in their inventory (mags will refill automagically).
 
-0 - Off
-1 - All targets
-2 - Animals
-4 - Infected
-8 - Players
-16 - Vehicles
+- 0 -> Off
+- 1 -> All targets
+- 2 -> Animals
+- 4 -> Infected
+- 8 -> Players
+- 16 -> Vehicles
 
 Values other than 1 can be added together to combine them. E.g. a value of `6` means only allow unlimited reload if current AI target is an animal or Infected.
 
