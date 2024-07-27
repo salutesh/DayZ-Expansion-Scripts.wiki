@@ -68,12 +68,16 @@ This setting allows you to specify what faction this patrol will be in. You can 
 - Raiders -> Hostile toward everyone, including other Raiders (unless they are part of the same group)
 - Mercenaries -> Hostile toward everyone except other Mercenaries
 - Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
-- Passive -> Always friendly toward others until attacked
+- Passive -> Completely passive, will not even look at other entities.
 - Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
+- InvincibleGuards -> Like guards, but can't be killed.
 - Shamans -> Friendly towards other shamans, won't attack or be attacked by Zs and animals
+- Observers -> Will only look at other entities, but not engage in combat.
+- InvincibleObservers -> Like observers, but can't be killed.
 - YeetBrigade -> Same as guard faction but won't pick up weapons and has insanely strong melee (one-shots bears with their fists) that send their victim flying. More of a showcase for faction abilities than something you should actually use.
+- InvincibleYeetBrigade -> Like YeetBrigade, but can't be killed.
 - Brawlers -> Friendly toward Civilian and Brawlers. Very strong melee (not as strong as YeetBrigade) that can one-shot Infected with fists.
-- RANDOM -> Chooses one of the above.
+- RANDOM -> Chooses one of the above factions that are *not* invincible, observer or passive and *don't* have special melee abilities.
 
 ### `Formation`
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
