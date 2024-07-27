@@ -12,10 +12,11 @@ Each patrol will have the follow config:
 ```
 {
     "Name": "USA Soldiers Sector A",
+    "Persist": 0,
     "Faction": "West",
     "Formation": "RANDOM",
     "FormationLooseness": 2.0,
-    "LoadoutFile": "MyLoadout",
+    "Loadout": "MyLoadout",
     "Units": [],
     "NumberOfAI": 4,
     "Behaviour": "ALTERNATE",
@@ -54,7 +55,10 @@ Each patrol will have the follow config:
 ```
 
 ### `Name`
-Wont do anything ingame, this setting is only exist to allow you to give a name for each patrols so you know what is what.
+Allow you to give a name for each patrol so you know what is what. It is also used as the group name in logs.
+
+### `Persist`
+If `Name` is given and unique, alive patrol members will be saved when despawning and restored with all their gear at the last position when respawning. Note this is only supported for `Patrols`, *not* `ObjectPatrols`.
 
 ### `Faction`
 This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
@@ -67,6 +71,9 @@ This setting allows you to specify what faction this patrol will be in. You can 
 - Passive -> Always friendly toward others until attacked
 - Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
 - Shamans -> Friendly towards other shamans, won't attack or be attacked by Zs and animals
+- YeetBrigade -> Same as guard faction but won't pick up weapons and has insanely strong melee (one-shots bears with their fists) that send their victim flying. More of a showcase for faction abilities than something you should actually use.
+- Brawlers -> Friendly toward Civilian and Brawlers. Very strong melee (not as strong as YeetBrigade) that can one-shot Infected with fists.
+- RANDOM -> Chooses one of the above.
 
 ### `Formation`
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
@@ -74,7 +81,7 @@ Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`
 ### `FormationLooseness`
 How much spread apart the AI will be between each others. In meters.
 
-### `LoadoutFile`
+### `Loadout`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
 
 ### `Units`
@@ -106,6 +113,7 @@ Desired behaviour of your patrol.
 - ALTERNATE -> The patrol will **follow the waypoints from start to finish, then from finish to start and repeat**
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either **ALTERNATE** or **HALT**
 - HALT_OR_LOOP -> The patrol will spawn with a random behaviour of either **ALTERNATE** or **LOOP**
+- ROAMING -> Only the starting waypoint will be used, then the AI will go off and pick destination locations on its own and also loot more items (i.e. clothing) than just weapons.
 
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
@@ -157,7 +165,7 @@ Damage multiplier from the AI (0.1-2.0). Base damage they will deal multiplied b
 - If set to -2 will use the setting used on the top of the config file.
 
 ### `DespawnRadius`
-The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn
+The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn.
 
 - If set to -2 will use the DespawnRadius setting used on the top of the config file.
 
@@ -204,8 +212,9 @@ This is how it should look like once configured
 ```json
 {
     "Name": "BDU Group inland",
+    "Persist": 0,
     "Faction": "West",
-    "LoadoutFile": "BDUSoldierLoadout",
+    "Loadout": "BDUSoldierLoadout",
     "NumberOfAI": 4,
     "Behaviour": "ALTERNATE",
     "Speed": "WALK",
