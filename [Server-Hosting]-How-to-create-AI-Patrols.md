@@ -58,7 +58,7 @@ Each patrol will have the follow config:
 Allow you to give a name for each patrol so you know what is what. It is also used as the group name in logs.
 
 ### `Persist`
-If `Name` is given and unique, alive patrol members will be saved when despawning and restored with all their gear at the last position when respawning. Note this is only supported for `Patrols`, *not* `ObjectPatrols`.
+If `Name` is given and unique, alive patrol members will be saved when despawning (also at server restarts) and restored with all their gear at the last position when respawning. Note this is only supported for `Patrols`, *not* `ObjectPatrols`.
 
 ### `Faction`
 This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
