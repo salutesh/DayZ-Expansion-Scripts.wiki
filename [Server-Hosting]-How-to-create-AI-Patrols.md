@@ -2,6 +2,15 @@
 
 ***
 
+### Overview of most recent changes
+
+#### Expansion 1.9.0 (2024-07-25)
+- Added `"Persist"` option [[Jump To]](#Persist)
+- Added new possible value `"ROAMING"` for `"Behaviour"` option [[Jump To]](#Behaviour)
+- Changed "UnlimitedReload" to a bitmask to allow different unlimited reload behavior per target type [[Jump To]](#UnlimitedReload)
+
+***
+
 # 1) Finding AIPatrolSettings.json
 
 Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find the **AIPatrolSettings.json**
