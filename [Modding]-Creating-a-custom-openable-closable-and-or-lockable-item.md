@@ -76,7 +76,7 @@ As you can see, the scripting required is minimal. You can of course still add (
 
 If you want certain actions to be only available when a player is aiming at a specific part of your custom item, you can use scripting to check for specific selections.
 
-```csharp
+```cpp
 class MyCustomOpenableLockableContainer: Container_Base
 {
 #ifdef EXPANSIONMODBASEBUILDING
