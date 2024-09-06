@@ -80,10 +80,8 @@ If you want certain actions to be only available when a player is aiming at a sp
 class MyCustomOpenableLockableContainer: Container_Base
 {
 #ifdef EXPANSIONMODBASEBUILDING
-    override bool ExpansionCanOpen(PlayerBase player, string selection)
+    override bool ExpansionIsOpenable(string selection)
     {
-        if (!super.ExpansionCanOpen(player, selection))
-            return false;
         return selection == "my_custom_lid_selection";  //! Can only open/close if looking at lid
     }
 
