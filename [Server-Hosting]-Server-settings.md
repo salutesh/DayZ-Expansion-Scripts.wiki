@@ -54,7 +54,7 @@ We are also providing various **examples** which you can see at this link: https
 ## In your MPMissions
 This setting is tied to your **mpmissions** as they are "mission specific".
 
-- [AIPatrolSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AIPatrolSettings)
+- [AI Patrol Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AIPatrolSettings)
 
 - [BaseBuilding Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
 
