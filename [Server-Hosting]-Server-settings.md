@@ -38,7 +38,7 @@ We are also providing various **examples** which you can see at this link: https
 
 - [Party Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PartySettings)
 
-- [Player ListSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PlayerListSettings)
+- [Player List Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PlayerListSettings)
 
 - [Quest Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Settings)
 
