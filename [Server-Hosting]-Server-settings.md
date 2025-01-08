@@ -32,7 +32,11 @@ We are also providing various **examples** which you can see at this link: https
 
 - [NameTagsSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-NameTagsSettings)
 
+- [NameTagsSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-NameTagsSettings)
+
 - [NotificationSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-NotificationSettings)
+
+- [Notification Scheduler Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Notification-Scheduler-Settings)
 
 - [PartySettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-PartySettings)
 
@@ -57,6 +61,8 @@ This Settings are tied to your **mpmissions** as they are "mission specific".
 - [BaseBuildingSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
 
 - [HardlineSettings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Hardline-Settings)
+
+https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Notification-Scheduler-Settings
 
 - [Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)
 
