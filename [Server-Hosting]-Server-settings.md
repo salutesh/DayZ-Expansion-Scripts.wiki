@@ -60,8 +60,6 @@ This setting is tied to your **mpmissions** as they are "mission specific".
 
 - [Hardline Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Hardline-Settings)
 
-https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Notification-Scheduler-Settings
-
 - [Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)
 
 - [P2P Market Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-P2P-Market-Settings)
