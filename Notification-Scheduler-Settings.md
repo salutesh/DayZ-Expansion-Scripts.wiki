@@ -52,9 +52,6 @@ Example:
     ]
 ```
 
-Enable/Disable whether the system should use the mission uptime for each notification or server time.
-Disable this option if you want to use the server local time instead.
-
 # Raw file
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/Stable/Profile/Settings/NotificationSchedulerSettings.json
