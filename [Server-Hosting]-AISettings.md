@@ -30,7 +30,7 @@ This setting can be overridden in each patrols themselves.
 ### `"Admins"`
 TStringArray. A list of steam id in quotes to allow access to a debug menu for AI
 
-For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Debug-Menu)
+For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Menu)
 
 ### `"MaximumDynamicPatrols"`
 Integer. How many patrols are allowed to exist at once
