@@ -30,6 +30,7 @@ Each patrol will have the follow config:
     "Units": [],
     "NumberOfAI": 4,
     "Behaviour": "ALTERNATE",
+    "LootingBehaviour": "WEAPONS | BANDAGES",
     "Speed": "WALK",
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
@@ -128,6 +129,41 @@ Desired behaviour of your patrol.
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either **HALT** or **ALTERNATE**
 - HALT_OR_LOOP -> The patrol will spawn with a random behaviour of either **HALT** or **LOOP**
 - ROAMING -> Only the starting waypoint will be used, then the AI will go off and pick destination locations on its own and also loot more items (i.e. clothing) than just weapons.
+
+### `LootingBehaviour`
+Desired AI looting behavior.
+
+Can be combined like so:
+```json
+"LootingBehaviour": "WEAPONS | BANDAGES | CLOTHING_HIPS | CLOTHING_BACK_MEDIUM | CLOTHING_BACK_SMALL | UPGRADE",
+```
+
+```c
+WEAPONS_FIREARMS
+WEAPONS_LAUNCHERS
+WEAPONS_MELEE
+WEAPONS               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
+BANDAGES
+CLOTHING_ARMBAND
+CLOTHING_BACK_LARGE
+CLOTHING_BACK_MEDIUM
+CLOTHING_BACK_SMALL
+CLOTHING_BODY
+CLOTHING_EYEWEAR
+CLOTHING_FEET
+CLOTHING_GLOVES
+CLOTHING_HEADGEAR
+CLOTHING_HIPS
+CLOTHING_LEGS
+CLOTHING_MASK
+CLOTHING_MELEE
+CLOTHING_SHOULDER
+CLOTHING_VEST
+CLOTHING              //! Same as all the other CLOTHING_* variables combined
+UPGRADE               //! If the AI already has a weapon or clothing in slot, should it be allowed to upgrade?
+DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
+ALL                   //! Same as WEAPONS | BANDAGES | CLOTHING | UPGRADE
+```
 
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
