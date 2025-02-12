@@ -138,7 +138,7 @@ Desired AI looting behavior.
 
 Options can be combined like so:
 ```json
-"LootingBehaviour": "WEAPONS | BANDAGES | CLOTHING_HIPS | CLOTHING_BACK_MEDIUM | CLOTHING_BACK_SMALL | UPGRADE",
+"LootingBehaviour": "WEAPONS | BANDAGES | CLOTHING_HIPS | CLOTHING_BACK_SMALL | UPGRADE",
 ```
 
 Available options:
