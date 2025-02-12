@@ -4,6 +4,9 @@
 
 ### Overview of most recent changes
 
+#### Expansion 1.9.14 (2025-02-12)
+- Added extended description for new `"LootingBehaviour"` options
+
 #### Expansion 1.9.0 (2024-07-25)
 - Added `"Persist"` option [[Jump To]](#Persist)
 - Added new possible value `"RANDOM"` for `"Faction"` option [[Jump To]](#Faction)
@@ -133,11 +136,12 @@ Desired behaviour of your patrol.
 ### `LootingBehaviour`
 Desired AI looting behavior.
 
-Can be combined like so:
+Options can be combined like so:
 ```json
 "LootingBehaviour": "WEAPONS | BANDAGES | CLOTHING_HIPS | CLOTHING_BACK_MEDIUM | CLOTHING_BACK_SMALL | UPGRADE",
 ```
 
+Available options:
 ```c
 WEAPONS_FIREARMS
 WEAPONS_LAUNCHERS
@@ -159,7 +163,7 @@ CLOTHING_MASK
 CLOTHING_MELEE
 CLOTHING_SHOULDER
 CLOTHING_VEST
-CLOTHING              //! Same as all the other CLOTHING_* variables combined
+CLOTHING              //! Same as all the other CLOTHING_* options combined
 UPGRADE               //! If the AI already has a weapon or clothing in slot, should it be allowed to upgrade?
 DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
 ALL                   //! Same as WEAPONS | BANDAGES | CLOTHING | UPGRADE
