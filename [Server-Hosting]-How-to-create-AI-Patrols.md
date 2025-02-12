@@ -5,7 +5,7 @@
 ### Overview of most recent changes
 
 #### Expansion 1.9.14 (2025-02-12)
-- Added extended description for new `"LootingBehaviour"` options
+- Added extended description for new `"LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
 
 #### Expansion 1.9.0 (2024-07-25)
 - Added `"Persist"` option [[Jump To]](#Persist)
