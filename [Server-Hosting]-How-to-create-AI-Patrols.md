@@ -43,9 +43,10 @@ Each patrol will have the follow config:
     "AccuracyMax": -1.0,
     "ThreatDistanceLimit": -1.0,
     "DamageMultiplier": -1.0,
-    "MinDistRadius": -2.0,
-    "MaxDistRadius": -2.0,
-    "DespawnRadius": -2.0,
+    "DamageReceivedMultiplier": -1.0,
+    "MinDistRadius": -1.0,
+    "MaxDistRadius": -1.0,
+    "DespawnRadius": -1.0,
     "MinSpreadRadius": 1.0,
     "MaxSpreadRadius": 100.0,
     "Chance": 1.0,
@@ -226,27 +227,32 @@ Maximum accuracy of this patrol (0.0-1.0)
 ### `ThreatDistanceLimit`
 Distance in meters when the target will start be considered a potential threat
 
-- If set to -2 will use the setting used on the top of the config file.
+- If set to -1 will use the setting used on the top of the config file.
 
 ### `DamageMultiplier`
-Damage multiplier from the AI (0.1-2.0). Base damage they will deal multiplied by this value.
+Damage multiplier for damage dealt by the AI. Base damage they deal will be multiplied by this value.
 
-- If set to -2 will use the setting used on the top of the config file.
+- If set to -1 will use the setting used on the top of the config file.
+
+### `DamageReceivedMultiplier`
+Damage multiplier for damage the AI receive. Base damage they receive will be multiplied by this value.
+
+- If set to -1 will use the setting used on the top of the config file.
 
 ### `DespawnRadius`
 The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn.
 
-- If set to -2 will use the DespawnRadius setting used on the top of the config file.
+- If set to -1 will use the DespawnRadius setting used on the top of the config file.
 
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
 
-- If set to -2 will use the MinDistRadius setting used on the top of the config file.
+- If set to -1 will use the MinDistRadius setting used on the top of the config file.
 
 ### `MaxDistRadius`
 The required maxium distance from a player to spawn. If a player is further away than MaxDistRadius meters, then the patrol won't spawn
 
-- If set to -2 will use the MinDistRadius setting used on the top of the config file.
+- If set to -1 will use the MinDistRadius setting used on the top of the config file.
 
 ### `MinSpreadRadius/MaxSpreadRadius`
 This setting allows you to make each of your waypoints randomized in a radius defined by min/max spread. If you want your waypoints to be accurate, keep this setting at 0.
