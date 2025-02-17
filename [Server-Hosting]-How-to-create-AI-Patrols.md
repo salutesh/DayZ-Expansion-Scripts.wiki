@@ -28,7 +28,7 @@ Each patrol will have the follow config:
     "Persist": 0,
     "Faction": "West",
     "Formation": "RANDOM",
-    "FormationLooseness": 2.0,
+    "FormationLooseness": 0.0,
     "Loadout": "MyLoadout",
     "Units": [],
     "NumberOfAI": 4,
@@ -97,7 +97,11 @@ This setting allows you to specify what faction this patrol will be in. You can 
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
 
 ### `FormationLooseness`
-How much spread apart the AI will be between each others. In meters.
+How loose the formation is. In meters.
+Examples:
+0 = will try to follow formation exactly
+0.5 = loose formation
+1.0 = very loose formation
 
 ### `Loadout`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
