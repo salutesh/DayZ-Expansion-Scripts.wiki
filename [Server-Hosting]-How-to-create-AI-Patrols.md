@@ -137,7 +137,7 @@ Desired behaviour of your patrol.
 - ALTERNATE -> The patrol will **follow the waypoints from start to finish, then from finish to start and repeat**
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either **HALT** or **ALTERNATE**
 - HALT_OR_LOOP -> The patrol will spawn with a random behaviour of either **HALT** or **LOOP**
-- ROAMING -> Only the starting waypoint will be used, then the AI will go off and pick destination locations on its own and also loot more items (i.e. clothing) than just weapons.
+- ROAMING -> Only the starting waypoint will be used, then the AI will go off and pick destination locations on its own.
 
 ### `LootingBehaviour`
 Desired AI looting behavior.
