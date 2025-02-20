@@ -132,6 +132,7 @@ For example -6 will tell the game to spawn between 1 and 6 AI.
 Desired behaviour of your patrol.
 
 - HALT -> The patrol **won't move**
+- ONCE -> The patrol will **follow the waypoints from start to finish, then stop**.
 - LOOP -> The patrol will **follow the waypoints from start to finish, then return to start and repeat**. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
 - ALTERNATE -> The patrol will **follow the waypoints from start to finish, then from finish to start and repeat**
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either **HALT** or **ALTERNATE**
