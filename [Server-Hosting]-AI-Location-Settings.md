@@ -38,15 +38,15 @@ List of areas that AI should avoid. Use sparsely since it affects pathfinding ef
 Each no go area needs to be in the following format:
 
 ```json
-		{
-			"Name": "Hashima Exclusion Zone",
-			"Position": [
-				558.0,
-				0.0,
-				4558.0
-			],
-			"Radius": 300.0,
-			"Height": 130.0
+	{
+            "Name": "Hashima Exclusion Zone",
+            "Position": [
+                558.0,
+                0.0,
+                4558.0
+            ],
+            "Radius": 300.0,
+            "Height": 130.0
         }
 ```
 
