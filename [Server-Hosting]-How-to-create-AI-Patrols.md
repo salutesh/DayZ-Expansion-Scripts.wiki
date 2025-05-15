@@ -285,17 +285,19 @@ How long until this patrol can respawn?
 - If set to -1 they won't respawn
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
-### `WaypointInterpolation` (only for `Patrols`)
+### `WaypointInterpolation`
 If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
 
 To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
 
 ![Curve interpolation](https://i.imgur.com/dI8thJg.png)
 
-### `Waypoints` (only for `Patrols`)
+### `Waypoints`
+(only for `Patrols`)
 A list of positions the patrols will have to go to.
 
-### `ClassName` (only for `ObjectPatrols`)
+### `ClassName`
+(only for `ObjectPatrols`)
 A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
 
 By default, only objects inheriting from `BuildingBase`/`House` are supported, but if you use `DayZ-Expansion-Missions`, then also the individual airdrop container classnames can be used.
