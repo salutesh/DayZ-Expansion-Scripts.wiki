@@ -5,7 +5,7 @@
 
 Allows to specify how many patrols of each type are allowed to spawn/stay depending on the amount of online players. If a patrol is already spawned, and more players connect than the load balancing allows for that range of players, then the patrol will automatically despawn (AI will sit down just like players would when logging out, and cannot be killed while in this despawn phase).
 
-Each individual patrol can have a `LoadBalancingCategory` assigned, and each category can define at least one or more entries that define ranges of online player and maximum amount of patrols for that range.
+Each individual patrol can have a `LoadBalancingCategory` assigned, and each category can define at least one or more entries that define ranges of online players and maximum amount of patrols for each range.
 
 If no category is assigned (`""`), then the following defaults will be used:
 
