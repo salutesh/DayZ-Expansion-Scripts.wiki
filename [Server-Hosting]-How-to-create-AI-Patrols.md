@@ -56,6 +56,7 @@ Each patrol will have the follow config:
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
     "UseRandomWaypointAsStartPoint": 1,
+    "LoadBalancingCategory": "",
     "Waypoints": [
         [
             X,
@@ -294,10 +295,12 @@ To illustrate the difference using four waypoints arranged in a zig-zag pattern,
 
 ### `Waypoints`
 (only for `Patrols`)
+
 A list of positions the patrols will have to go to.
 
 ### `ClassName`
 (only for `ObjectPatrols`)
+
 A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
 
 By default, only objects inheriting from `BuildingBase`/`House` are supported, but if you use `DayZ-Expansion-Missions`, then also the individual airdrop container classnames can be used.
