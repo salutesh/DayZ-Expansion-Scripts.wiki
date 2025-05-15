@@ -2,6 +2,8 @@
 
 - [AI Patrol Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols)
 
+- [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
+
 - [AI Location Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AI-Location-Settings)
 
 - [Airdrop Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings)
