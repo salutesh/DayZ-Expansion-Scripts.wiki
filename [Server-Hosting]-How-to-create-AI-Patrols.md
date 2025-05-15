@@ -5,7 +5,7 @@
 ### Overview of most recent changes
 
 #### Expansion 1.9.23 (2025-05-14)
-- Added `"LoadBalancingCategories"` [[Jump To]](#LoadBalancingCategories) and `"FormationScale"` [[Jump To]](#FormationScale)
+- Added `"LoadBalancingCategory"` [[Jump To]](#LoadBalancingCategory) and `"FormationScale"` [[Jump To]](#FormationScale)
 #### Expansion 1.9.14 (2025-02-12)
 - Added extended description for new `"LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
 
@@ -21,11 +21,7 @@
 
 Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find the **AIPatrolSettings.json**
 
-# 2) Load balancing
-
-This allows you determine how many patrols can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
-
-# 3) Adding a new Patrol
+# 2) Adding a new Patrol
 
 Each patrol will have the follow config:
 ```
@@ -289,15 +285,26 @@ How long until this patrol can respawn?
 - If set to -1 they won't respawn
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
-### `WaypointInterpolation`
+### `WaypointInterpolation` (only for `Patrols`)
 If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
 
 To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
 
 ![Curve interpolation](https://i.imgur.com/dI8thJg.png)
 
-### `Waypoints`
+### `Waypoints` (only for `Patrols`)
 A list of positions the patrols will have to go to.
+
+### `ClassName` (only for `ObjectPatrols`)
+A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
+
+By default, only objects inheriting from `BuildingBase`/`House` are supported, but if you use `DayZ-Expansion-Missions`, then also the individual airdrop container classnames can be used.
+
+Other objects can be supported by modding (the object type needs to be registered using `eAIRegisterDynamicPatrolSpawner` and have a `eAIDynamicPatrolSpawner` instance assigned. How this needs to be initialized depends on the type of object, see [BuildingBase.c in DayZ-Expansion-Scripts](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/AI/Scripts/4_World/DayZExpansion_AI/Entities/Buildings/BuildingBase.c) and [ExpansionAirdropContainerBase.c in DayZ-Expansion-Scripts](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Missions/Scripts/4_World/DayZExpansion_Missions/Entities/Airdrop/ExpansionAirdropContainerBase.c) as examples)
+
+### `LoadBalancingCategory`
+
+This allows you to assign a category for load balancing, to determine how many patrols of this type can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
 ___
 
@@ -334,6 +341,7 @@ This is how it should look like once configured
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
     "UseRandomWaypointAsStartPoint": 1,
+    "LoadBalancingCategory": "",
     "Waypoints": [
         [
             4211.22265625,
