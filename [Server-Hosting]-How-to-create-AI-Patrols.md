@@ -5,7 +5,7 @@
 ### Overview of most recent changes
 
 #### Expansion 1.9.23 (2025-05-14)
-- Added `"FormationScale"` option [[Jump To]](#FormationScale)
+- Added `"LoadBalancingCategories"` [[Jump To]](#LoadBalancingCategories) and `"FormationScale"` [[Jump To]](#FormationScale)
 #### Expansion 1.9.14 (2025-02-12)
 - Added extended description for new `"LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
 
@@ -21,7 +21,11 @@
 
 Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find the **AIPatrolSettings.json**
 
-# 2) Adding a new Patrol
+# 2) Load balancing
+
+This allows you determine how many patrols can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
+
+# 3) Adding a new Patrol
 
 Each patrol will have the follow config:
 ```
