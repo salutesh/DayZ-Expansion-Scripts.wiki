@@ -15,6 +15,8 @@ If no category is assigned (`""`), then the following defaults will be used:
 
 If a `Global` category exists, it will always be used in addition to the individual categories, so if an individual category doesn't limit a patrol, then any global limit(s) will still be in effect (if any).
 
+Note that a value of `-1` for `MaxPatrols` means no limit will be applied by that specific entry.
+
 You can edit, add and remove categories to your liking, there's no requirement to stick to any default category (but note that if you want global patrol limiting, then the category needs to be called `Global`). Removing all categories means no limits will be in effect.
 
 Example of a default configuration:
