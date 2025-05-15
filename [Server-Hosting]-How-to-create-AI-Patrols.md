@@ -4,6 +4,8 @@
 
 ### Overview of most recent changes
 
+#### Expansion 1.9.23 (2025-05-14)
+- Added `"FormationScale"` option [[Jump To]](#FormationScale)
 #### Expansion 1.9.14 (2025-02-12)
 - Added extended description for new `"LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
 
@@ -97,12 +99,23 @@ This setting allows you to specify what faction this patrol will be in. You can 
 ### `Formation`
 Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
 
+### `FormationScale`
+How far apart the individual formation positions are.
+
+For formations that are on a grid (like Vee, InvVee, Wall, Column and InvColumn), the value determines the side length of the grid in meters.
+
+For formations that are not on a grid (like Star, StarDot, Circle and CircleDot), the value roughly determines the distance between the positions (in case of star-based formations, the inner positions, with distances between outer positions scaled accordingly).
+
+Default: -1.0 (uses AISettings.json value, which defaults to 1.0)
+
+
 ### `FormationLooseness`
-How loose the formation is. In meters.
+How loose the formation is, i.e. how close each AI tries to stay to their respective position in the formation. In meters.
+
 Examples:
-0 = will try to follow formation exactly
-0.5 = loose formation
-1.0 = very loose formation
+- 0 = will try to follow formation exactly
+- 0.5 = loose formation
+- 1.0 = very loose formation
 
 ### `Loadout`
 The name of your loadout.json containing the weapons, outfit and gear they will carry with them. For example "HumanLoadout"
