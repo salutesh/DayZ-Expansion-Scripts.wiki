@@ -1,6 +1,6 @@
 # Expansion Settings:
 
-- [AI Patrol Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols)
+- [AI Patrol Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AIPatrolSettings)
 
 - [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
