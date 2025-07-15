@@ -211,7 +211,7 @@ Maximum speed allowed for the AI when in combat.
 - RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
 
 ### `CanBeLooted`
-If set to 1, AI can be looted once dead. If set to 0, they cannot be looted (the item in their hand can still be taken as it will drop to the ground)
+If set to 1, AI can be looted once dead. If set to 0, they cannot be looted.
 
 ### `UnlimitedReload`
 Bitmask.
