@@ -81,7 +81,7 @@ Each patrol will have the follow config:
 Allow you to give a name for each patrol so you know what is what. It is also used as the group name in logs.
 
 ### `Persist`
-If `Name` is given and unique, alive patrol members will be saved when despawning (also at server restarts) and restored with all their gear at the last position when respawning. Note this is only supported for `Patrols`, *not* `ObjectPatrols`.
+If `Name` is given and unique, alive patrol members will be saved when despawning (also at server restarts) and restored with all their gear at the last position when respawning. Note this is only supported if `ObjectClassName` is *not* set.
 
 ### `Faction`
 This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
@@ -298,7 +298,7 @@ How long until this patrol can respawn?
 This allows you to assign a category for load balancing, to determine how many patrols of this type can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
 ### `ObjectClassName`
-(only for `ObjectPatrols`)
+(will ignore `Waypoints` if set)
 
 A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
 
