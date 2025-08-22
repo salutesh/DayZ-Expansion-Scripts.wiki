@@ -189,6 +189,8 @@ CLOTHING_MELEE
 CLOTHING_SHOULDER
 CLOTHING_VEST
 CLOTHING              //! Same as all the other CLOTHING_* options combined
+CLOTHING_IDENTICAL    //! Will only loot identical clothing to the one the AI is currently wearing
+CLOTHING_SIMILAR      //! Will only loot similar clothing to the one the AI is currently wearing (i.e. same type, different color)
 UPGRADE               //! If the AI already has a weapon or clothing in slot, 
                       //! should it be allowed to upgrade?
 DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
