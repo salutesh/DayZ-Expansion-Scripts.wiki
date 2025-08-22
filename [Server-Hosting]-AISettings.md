@@ -22,20 +22,25 @@ Float. Maximum distance the AI is allowed to calculate a potential target as a t
 
 This setting can be overridden in each patrols themselves.
 
+### `"NoiseInvestigationDistanceLimit"`
+Float. How far away a noise can be for AI to consider checking it out.
+
+This setting can be overridden in each patrols themselves.
+
 ### `"DamageMultiplier"`
-Float. Maximum distance the AI is allowed to calculate a potential target as a threat. (0.0-2.0) 
+Float. How much damage AI is doing. 1.0 = 100% 
+
+This setting can be overridden in each patrols themselves.
+
+### `"DamageReceivedMultiplier"`
+Float. How much damage AI is receiving when attacked. 1.0 = 100% 
 
 This setting can be overridden in each patrols themselves.
 
 ### `"Admins"`
 TStringArray. A list of steam id in quotes to allow access to a debug menu for AI
 
-For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Menu)
-
-### `"MaximumDynamicPatrols"`
-Integer. How many patrols are allowed to exist at once
-
-- -1 = No limit
+For more information [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-access-the-AI-Menu)
 
 ### `"Vaulting"`
 Boolean.
@@ -46,11 +51,14 @@ Boolean.
 ### `"SniperProneDistanceThreshold"`
 Float. Distance in meters before an IA holding a bolt action rifle will go prone to engage a target
 
+### `"SniperProneDistanceThreshold"`
+Float. How close a target can be for AI to go prone when using a firearm.
+
 ### `"Manners"`
 Boolean.
 
-- 0 = AI wont taunt
-- 1 = AI will taunt the target after killing it
+- 0 = AI wont taunt or emote
+- 1 = AI will taunt after killing a target, or emote, randomly
 
 ### `"MemeLevel"`
 Integrer. Make the AI behave in goofy ways
@@ -76,7 +84,31 @@ TStringArray. A list of objects classnames the AI shouldn't be able to climb. Fo
 ### `"PlayerFactions"`
 TStringArray. A list of Factions in quotes. One of this listed factions will be randomly assigned to new players
 
-For more informations [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction)
+For more information [Click here](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-assign-a-player-to-a-faction)
+
+### `"LogAIHitBy"`
+Bool. Log AI getting hit to admin log.
+
+### `"LogAIKilled"`
+Bool. Log AI getting killed to admin log.
+
+### `"EnableZombieVehicleAttackHandler"`
+Bool. Zombies will attack vehicles if a player sits in them.
+
+### `"EnableZombieVehicleAttackPhysics"`
+Bool. Zombies will shake up the vehicle while attacking it.
+
+### `"LightingConfigMinNightVisibilityMeters"`
+Sets how far AI can see at night without flashlight/NVG depending on lightingConfig value in CfgGameplay.json
+
+Default for Chernarus:
+
+```json
+    "LightingConfigMinNightVisibilityMeters": {
+        "0": 100.0,
+        "1": 10.0
+    }
+```
 
 # Example file
 
