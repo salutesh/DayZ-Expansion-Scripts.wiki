@@ -49,10 +49,7 @@ Boolean.
 - 1 = AI can vault over objects
 
 ### `"SniperProneDistanceThreshold"`
-Float. Distance in meters before an IA holding a bolt action rifle will go prone to engage a target
-
-### `"SniperProneDistanceThreshold"`
-Float. How close a target can be for AI to go prone when using a firearm.
+Float. How close a target can be for AI to go prone when using a bolt action rifle. If the target is closer than this value, AI won't go prone.
 
 ### `"Manners"`
 Boolean.
