@@ -56,11 +56,6 @@ Float. Damage multiplier from the AI (0.1-2.0). Base damage they will deal multi
 
 - If set to -1 will use the value from AISettings.json
 
-### `"ObjectPatrols"`
-See this page for more informations:
-
-- [How to create AI Crash Patrols](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Crash-Patrols)
-
 ### `"Patrols"`
 See this page for more informations:
 
