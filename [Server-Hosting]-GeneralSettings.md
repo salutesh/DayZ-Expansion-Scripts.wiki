@@ -58,10 +58,8 @@ Bool. Only work for ChernarusPlus !
 ### `"EnableLamps"`
 Integer.
 
-- 0 = Disabled - The streets lights are off;
-- 1 = Generators - Currently unused. Would require you to fix a generator to make street lights work.
-- 2 = Always On - Street lights are emitting lights but some of them will stay off intentionaly.
-- 3 = Always On (Everywhere) - Force every lights to be turned on.
+- 0 = Disabled - Street lights are off.
+- 1 = Enabled - Street lights are enabled according to `LampAmount_OneInX` and `LampSelectionMode`.
 
 ### `LampAmount_OneInX`
 Integer. Default 3
@@ -89,7 +87,7 @@ Bool. Currently unused. However you can spawn yourself this generators as events
 Bool.
 
 - 0 = the lighthouses won't emit a light beam.
-- 1 = turns on the light of every lighthouses of the map.
+- 1 = turns on the light of every lighthouse of the map.
 
 ### `"EnableHUDNightvisionOverlay"`
 Bool.
