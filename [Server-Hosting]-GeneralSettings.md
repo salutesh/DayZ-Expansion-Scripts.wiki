@@ -60,8 +60,24 @@ Integer.
 
 - 0 = Disabled - The streets lights are off;
 - 1 = Generators - Currently unused. Would require you to fix a generator to make street lights work.
-- 2 = Always On - Street lights are emitting lights but some of them will stay off intentionnaly.
-- 3 = Always On (Everywhere) - Force every lights to be turned on;
+- 2 = Always On - Street lights are emitting lights but some of them will stay off intentionaly.
+- 3 = Always On (Everywhere) - Force every lights to be turned on.
+
+### `LampAmount_OneInX`
+Integer. Default 3
+
+Configures how many street lamps will have lights. E.g. the default value 3 will mean 1 in 3 lamps will have lights (33% of all lamps on the map).
+
+NOTE it is not recommended to set this value to 1 (= all lamps on the map have lights) as it may cause considerable flicker when lights overlap.
+
+### `LampSelectionMode`
+String. Default FARTHEST_RANDOM
+
+Configures how the lamps with lights are distributed across the map.
+
+- RANDOM = Completely random. May cause light overlap and thus flicker.
+- FARTHEST = Uses optimized farthest point sampling to evenly spread out the lights. May generate the same light positions on each server start (not guaranteed).
+- FARTHEST_RANDOM = Like FARTHEST, but with random distribution.
 
 ### `"EnableGenerators"` - **CURRENTLY DOESNT WORK**
 Bool. Currently unused. However you can spawn yourself this generators as events !
