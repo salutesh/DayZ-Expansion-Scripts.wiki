@@ -4,6 +4,9 @@
 
 ### Overview of most recent changes
 
+#### Expansion 1.9.34 (2025-08-22)
+- Merged `"ObjectPatrols"` into `"Patrols"` 
+
 #### Expansion 1.9.23 (2025-05-14)
 - Added `"LoadBalancingCategory"` [[Jump To]](#LoadBalancingCategory) and `"FormationScale"` [[Jump To]](#FormationScale)
 #### Expansion 1.9.14 (2025-02-12)
@@ -52,11 +55,13 @@ Each patrol will have the follow config:
     "MinSpreadRadius": 1.0,
     "MaxSpreadRadius": 100.0,
     "Chance": 1.0,
-    "WaypointInterpolation": "",
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
-    "UseRandomWaypointAsStartPoint": 1,
     "LoadBalancingCategory": "",
+    "ObjectClassName": "",
+    "WaypointInterpolation": "",
+    "UseRandomWaypointAsStartPoint": 1,
+    "WaypointInterpolation": "",
     "Waypoints": [
         [
             X,
@@ -286,19 +291,11 @@ How long until this patrol can respawn?
 - If set to -1 they won't respawn
 - If set to -2 will use the RespawnTime setting used on the top of the config file.
 
-### `WaypointInterpolation`
-If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
+### `LoadBalancingCategory`
 
-To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
+This allows you to assign a category for load balancing, to determine how many patrols of this type can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
-![Curve interpolation](https://i.imgur.com/dI8thJg.png)
-
-### `Waypoints`
-(only for `Patrols`)
-
-A list of positions the patrols will have to go to.
-
-### `ClassName`
+### `ObjectClassName`
 (only for `ObjectPatrols`)
 
 A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
@@ -307,9 +304,22 @@ By default, only objects inheriting from `BuildingBase`/`House` are supported, b
 
 Other objects can be supported by modding (the object type needs to be registered using `eAIRegisterDynamicPatrolSpawner` and have a `eAIDynamicPatrolSpawner` instance assigned. How this needs to be initialized depends on the type of object, see [BuildingBase.c in DayZ-Expansion-Scripts](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/AI/Scripts/4_World/DayZExpansion_AI/Entities/Buildings/BuildingBase.c) and [ExpansionAirdropContainerBase.c in DayZ-Expansion-Scripts](https://github.com/salutesh/DayZ-Expansion-Scripts/blob/release/DayZExpansion/Missions/Scripts/4_World/DayZExpansion_Missions/Entities/Airdrop/ExpansionAirdropContainerBase.c) as examples)
 
-### `LoadBalancingCategory`
+### `WaypointInterpolation`
+If any interpolation should be used on the given waypoints to smooth out the path at turns. Valid values `CatmullRom`, `NaturalCubic`, `UniformCubic` or empty string (no interpolation).
 
-This allows you to assign a category for load balancing, to determine how many patrols of this type can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
+To illustrate the difference using four waypoints arranged in a zig-zag pattern, look at the following image (image is more exaggerated than the result you will get, as we have an angle threshold of 5 degrees and a distance threshold of 4.5 meters to limit the number of generated points):
+
+![Curve interpolation](https://i.imgur.com/dI8thJg.png)
+
+### `UseRandomWaypointAsStartPoint`
+(only used if `ObjectClassName` is empty)
+
+If set to 1, use a random waypoint as spawn point (else use the 1st waypoint)
+
+### `Waypoints`
+(only used if `ObjectClassName` is empty)
+
+A list of positions the patrols will have to go to.
 
 ___
 
@@ -347,6 +357,9 @@ This is how it should look like once configured
     "RespawnTime": -2.0,
     "UseRandomWaypointAsStartPoint": 1,
     "LoadBalancingCategory": "",
+    "ObjectClassName": "",
+    "WaypointInterpolation": "CatmullRom",
+    "UseRandomWaypointAsStartPoint": 1,
     "Waypoints": [
         [
             4211.22265625,
