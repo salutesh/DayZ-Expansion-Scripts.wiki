@@ -61,7 +61,6 @@ Each patrol will have the follow config:
     "ObjectClassName": "",
     "WaypointInterpolation": "",
     "UseRandomWaypointAsStartPoint": 1,
-    "WaypointInterpolation": "",
     "Waypoints": [
         [
             X,
@@ -190,7 +189,8 @@ CLOTHING_SHOULDER
 CLOTHING_VEST
 CLOTHING              //! Same as all the other CLOTHING_* options combined
 CLOTHING_IDENTICAL    //! Will only loot identical clothing to the one the AI is currently wearing
-CLOTHING_SIMILAR      //! Will only loot similar clothing to the one the AI is currently wearing (i.e. same type, different color)
+CLOTHING_SIMILAR      //! Will only loot similar clothing to the one the AI is currently wearing
+                          //! (i.e. same type, different color)
 UPGRADE               //! If the AI already has a weapon or clothing in slot, 
                       //! should it be allowed to upgrade?
 DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
@@ -354,10 +354,8 @@ This is how it should look like once configured
     "MinSpreadRadius": 1.0,
     "MaxSpreadRadius": 100.0,
     "Chance": 1.0,
-    "WaypointInterpolation": "CatmullRom",
     "DespawnTime": -1.0,
     "RespawnTime": -2.0,
-    "UseRandomWaypointAsStartPoint": 1,
     "LoadBalancingCategory": "",
     "ObjectClassName": "",
     "WaypointInterpolation": "CatmullRom",
