@@ -61,14 +61,14 @@ Integer.
 - 0 = Disabled - Street lights are off.
 - 1 = Enabled - Street lights are enabled according to `LampAmount_OneInX` and `LampSelectionMode`.
 
-### `LampAmount_OneInX`
+### `"LampAmount_OneInX"`
 Integer. Default 3
 
 Configures how many street lamps will have lights. E.g. the default value 3 will mean 1 in 3 lamps will have lights (33% of all lamps on the map).
 
 NOTE it is not recommended to set this value to 1 (= all lamps on the map have lights) as it may cause considerable flicker when lights overlap.
 
-### `LampSelectionMode`
+### `"LampSelectionMode"`
 String. Default FARTHEST_RANDOM
 
 Configures how the lamps with lights are distributed across the map.
