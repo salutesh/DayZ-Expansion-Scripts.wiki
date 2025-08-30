@@ -18,12 +18,13 @@ Please note we are not going to teach you how to use this tools as they are made
 - [[Server Hosting] How to add a new Trader/AI Trader](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs)
 - [[Server Hosting] How to add your own Currency](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Custom-Market-Currencies)
 - [[Server Hosting] How to make the Stock Static](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-make-the-Stock-Static)
+- [[Server Hosting] How to add a ATM](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Adding-a-ATM)
 
 # Market Settings
 For more detailed information on all the settings you can change for the market, please visit the following links:  
 
 - [[Server Hosting] Market Settings - General](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-General-Market-Settings)
-- [[Server Hosting] Market Settings - Items & Categories](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)  
+- [[Server Hosting] Market Settings - Items & Categories](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-Categories-Settings)
 - [[Server Hosting] Market Settings - Traders](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Trader-Settings)
 - [[Server Hosting] Market Settings - TraderZones](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Market-TraderZones-Settings)
 
