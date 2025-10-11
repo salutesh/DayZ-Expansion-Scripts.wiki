@@ -4,6 +4,9 @@
 
 ### Overview of most recent changes
 
+#### Expansion 1.9.41 (2025-10-10)
+- Added `"LootDropOnDeath"` [[Jump To]](#LootDropOnDeath)
+
 #### Expansion 1.9.34 (2025-08-22)
 - Merged `"ObjectPatrols"` into `"Patrols"` 
 
@@ -42,6 +45,7 @@ Each patrol will have the follow config:
     "Speed": "JOG",
     "UnderThreatSpeed": "SPRINT",
     "CanBeLooted": 1,
+    "LootDropOnDeath": "",
     "UnlimitedReload": 0,
     "SniperProneDistanceThreshold": 500,
     "AccuracyMin": -1.0,
@@ -176,6 +180,7 @@ CLOTHING_ARMBAND
 CLOTHING_BACK_LARGE
 CLOTHING_BACK_MEDIUM
 CLOTHING_BACK_SMALL
+CLOTHING_BACK         //! Same as all CLOTHING_BACK_* options combined
 CLOTHING_BODY
 CLOTHING_EYEWEAR
 CLOTHING_FEET
@@ -188,9 +193,11 @@ CLOTHING_MELEE
 CLOTHING_SHOULDER
 CLOTHING_VEST
 CLOTHING              //! Same as all the other CLOTHING_* options combined
+                          //! (except CLOTHING_SIMILAR and CLOTHING_IDENTICAL)
 CLOTHING_IDENTICAL    //! Will only loot identical clothing to the one the AI is currently wearing
 CLOTHING_SIMILAR      //! Will only loot similar clothing to the one the AI is currently wearing
                           //! (i.e. same type, different color)
+FOOD                  //! Food procurement including hunting and animal skinning
 UPGRADE               //! If the AI already has a weapon or clothing in slot, 
                       //! should it be allowed to upgrade?
 DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
@@ -219,6 +226,9 @@ Maximum speed allowed for the AI when in combat.
 
 ### `CanBeLooted`
 If set to 1, AI can be looted once dead. If set to 0, they cannot be looted.
+
+### `LootDropOnDeath`
+If set to a JSON filename in `<serverprofile>\ExapnsionMod\AI\LootDrops`, will spawn this loot when AI dies. You can look at the Example.json that is automatically generated to see how the file contents need to be laid out (format is similar to loadouts).
 
 ### `UnlimitedReload`
 Bitmask.
