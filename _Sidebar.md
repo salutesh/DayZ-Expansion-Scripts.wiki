@@ -18,7 +18,7 @@
 
 - [Damage System Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DamageSystemSettings)
 
-- [[Core Settings]|[Server Hosting] CoreSettings]]
+- [[Core Settings|[Server Hosting] CoreSettings]]
 
 - [Garage Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/GarageSettings)
 
