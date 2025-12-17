@@ -22,5 +22,5 @@ Please note we are not going to teach you how to use this tools.
 # Modding
 - [[Modding] Community made configs](https://github.com/ExpansionModTeam/DayZ-Expansion-Unofficial-Quests)
 - [[Modding] Creating Custom Expansion Quest Entities/NPC's](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-custom-Expansion-quest-entities-and-NPC's)
-- [[Modding] Creating custom Expansion treasure hunt containers](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Creating-custom-Expansion-treasure-hunt-containers)
+- ~~[Modding] Creating custom Expansion treasure hunt containers~~
 - [[Modding] Advanced quest events and features](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Advanced-quest-events-and-features)
