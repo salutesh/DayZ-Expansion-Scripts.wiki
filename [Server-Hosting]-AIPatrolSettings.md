@@ -80,6 +80,10 @@ Damage multiplier for damage the AI receive (default 1.0 = no change). Base dama
 
 - If set to -1 will use the value from AISettings.json
 
+### `LoadBalancingCategories`
+
+See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
+
 ### `Patrols`
 Individual patrol setup.
 
