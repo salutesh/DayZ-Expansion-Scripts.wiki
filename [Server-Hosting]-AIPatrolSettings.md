@@ -84,8 +84,3 @@ Damage multiplier for damage the AI receive (default 1.0 = no change). Base dama
 Individual patrol setup.
 
 - [How to create AI Patrols](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols)
-
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/dayzoffline.example/expansion/settings/AIPatrolSettings.json
