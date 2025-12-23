@@ -4,7 +4,7 @@
 
 ### Overview of most recent changes
 
-### Expansion 1.9.50
+#### Expansion 1.9.50 (2025-12-22)
 - Added `DefaultStance` [[Jump To]](#DefaultStance)
 - Added `DefaultLookAngle` [[Jump To]](#DefaultLookAngle)
 - Added `MaxFlankingDistance` [[Jump To]](#MaxFlankingDistance)
