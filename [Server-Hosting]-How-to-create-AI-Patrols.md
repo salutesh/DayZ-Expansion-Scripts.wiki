@@ -4,22 +4,28 @@
 
 ### Overview of most recent changes
 
+### Expansion 1.9.50
+- Added `DefaultStance` [[Jump To]](#DefaultStance)
+- Added `DefaultLookAngle` [[Jump To]](#DefaultLookAngle)
+- Added `MaxFlankingDistance` [[Jump To]](#MaxFlankingDistance)
+- Added `EnableFlankingOutsideCombat` [[Jump To]](#EnableFlankingOutsideCombat)
+
 #### Expansion 1.9.41 (2025-10-10)
-- Added `"LootDropOnDeath"` [[Jump To]](#LootDropOnDeath)
+- Added `LootDropOnDeath` [[Jump To]](#LootDropOnDeath)
 
 #### Expansion 1.9.34 (2025-08-22)
-- Merged `"ObjectPatrols"` into `"Patrols"` 
+- Merged `ObjectPatrols` into `Patrols` 
 
 #### Expansion 1.9.23 (2025-05-14)
-- Added `"LoadBalancingCategory"` [[Jump To]](#LoadBalancingCategory) and `"FormationScale"` [[Jump To]](#FormationScale)
+- Added `LoadBalancingCategory` [[Jump To]](#LoadBalancingCategory) and `FormationScale` [[Jump To]](#FormationScale)
 #### Expansion 1.9.14 (2025-02-12)
-- Added extended description for new `"LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
+- Added extended description for new `LootingBehaviour"` options [[Jump To]](#LootingBehaviour)
 
 #### Expansion 1.9.0 (2024-07-25)
-- Added `"Persist"` option [[Jump To]](#Persist)
-- Added new possible value `"RANDOM"` for `"Faction"` option [[Jump To]](#Faction)
-- Added new possible value `"ROAMING"` for `"Behaviour"` option [[Jump To]](#Behaviour)
-- Changed `"UnlimitedReload"` to a bitmask to allow different behavior per target type [[Jump To]](#UnlimitedReload)
+- Added `Persist` option [[Jump To]](#Persist)
+- Added new possible value `"RANDOM"` for `Faction` option [[Jump To]](#Faction)
+- Added new possible value `"ROAMING"` for `Behaviour` option [[Jump To]](#Behaviour)
+- Changed `UnlimitedReload` to a bitmask to allow different behavior per target type [[Jump To]](#UnlimitedReload)
 
 ***
 
@@ -29,84 +35,41 @@ Inside your `mpmissions/dayzoffline.mapname/expansion/settings/` you will find t
 
 # 2) Adding a new Patrol
 
-Each patrol will have the follow config:
-```
-{
-    "Name": "USA Soldiers Sector A",
-    "Persist": 0,
-    "Faction": "West",
-    "Formation": "RANDOM",
-    "FormationLooseness": 0.0,
-    "Loadout": "MyLoadout",
-    "Units": [],
-    "NumberOfAI": 4,
-    "Behaviour": "ALTERNATE",
-    "LootingBehaviour": "WEAPONS | BANDAGES",
-    "Speed": "JOG",
-    "UnderThreatSpeed": "SPRINT",
-    "CanBeLooted": 1,
-    "LootDropOnDeath": "",
-    "UnlimitedReload": 0,
-    "SniperProneDistanceThreshold": 500,
-    "AccuracyMin": -1.0,
-    "AccuracyMax": -1.0,
-    "ThreatDistanceLimit": -1.0,
-    "DamageMultiplier": -1.0,
-    "DamageReceivedMultiplier": -1.0,
-    "MinDistRadius": -1.0,
-    "MaxDistRadius": -1.0,
-    "DespawnRadius": -1.0,
-    "MinSpreadRadius": 1.0,
-    "MaxSpreadRadius": 100.0,
-    "Chance": 1.0,
-    "DespawnTime": -1.0,
-    "RespawnTime": -2.0,
-    "LoadBalancingCategory": "",
-    "ObjectClassName": "",
-    "WaypointInterpolation": "",
-    "UseRandomWaypointAsStartPoint": 1,
-    "Waypoints": [
-        [
-            X,
-            Y,
-            Z
-        ],
-        [
-            X,
-            Y,
-            Z
-        ] <=== without a comma if it's the last waypoint
-    ]
-} <=== without a comma if it's the last patrol
-```
+The easiest way to create a new patrol is using the in-game AI menu. [[Set yourself as admin in AISettings.json|[Server-Hosting]-How-to-access-the-AI-Menu]], spawn a few companion AI, use CTRL+click to set waypoints, and select "Export Patrol" from the AI menu. You can then edit the exported file to your liking and copy the patrol into AIPatrolSettings.json.
 
 ### `Name`
-Allow you to give a name for each patrol so you know what is what. It is also used as the group name in logs.
+Allows you to give a name for each patrol so you know what is what. It is also used as the group name in logs.
 
 ### `Persist`
 If `Name` is given and unique, alive patrol members will be saved when despawning (also at server restarts) and restored with all their gear at the last position when respawning. Note this is only supported if `ObjectClassName` is *not* set.
 
 ### `Faction`
-This setting allows you to specify what faction this patrol will be in. You can currently choose between these factions:
+This setting allows you to specify what faction this patrol will be in.
 
-- West -> Friendly toward Civilian and West
-- East -> Friendly toward Civilian and East
-- Raiders -> Hostile toward everyone, including other Raiders (unless they are part of the same group)
-- Mercenaries -> Hostile toward everyone except other Mercenaries
-- Civilian -> Friendly toward any faction that is not hostile to them (so by default, West, East, Civilian, Passive and Guards)
-- Passive -> Completely passive, will not even look at other entities.
-- Guards -> Always friendly toward other guards, friendly toward other AI and players as long as they don't raise their weapon
-- InvincibleGuards -> Like guards, but can't be killed.
-- Shamans -> Friendly towards other shamans, won't attack or be attacked by Zs and animals
-- Observers -> Will only look at other entities, but not engage in combat.
-- InvincibleObservers -> Like observers, but can't be killed.
-- YeetBrigade -> Same as guard faction but won't pick up weapons and has insanely strong melee (one-shots bears with their fists) that send their victim flying. More of a showcase for faction abilities than something you should actually use.
-- InvincibleYeetBrigade -> Like YeetBrigade, but can't be killed.
-- Brawlers -> Friendly toward Civilian and Brawlers. Very strong melee (not as strong as YeetBrigade) that can one-shot Infected with fists.
-- RANDOM -> Chooses one of the above factions that are *not* invincible, observer or passive and *don't* have special melee abilities.
+When an AI encounters another AI with a different faction, then if _either_ faction considers the other as hostile, combat will ensue. Peaceful encounters will only happen if _both_ factions see each other as neutral.
+
+Note that any AI that is attacked will turn hostile even if it originally considered the attacker's faction as neutral.
+
+You can currently choose between these factions:
+
+- `West` -> Considered hostile by any faction except `Civilian` and other `West`
+- `East` -> Considered hostile by any faction except `Civilian` and other `East`
+- `Raiders` -> Considered hostile by everyone, including other Raiders (unless they are part of the same group)
+- `Mercenaries` -> Considered hostile by any faction except other `Mercenaries`
+- `Civilian` -> Considered neutral by any faction
+- `Passive` -> Completely passive, will not react to other entities and be ignored by other factions.
+- `Guards` -> Always neutral toward other guards, neutral toward other AI and players as long as they don't raise their weapon
+- `InvincibleGuards` -> Like guards, but can't be killed.
+- `Shamans` -> Considered hostile by everyone except other `Shamans`, won't attack or be attacked by Zs and animals
+- `Observers` -> Will only look at other entities, but not engage in combat.
+- `InvincibleObservers` -> Like observers, but can't be killed.
+- `YeetBrigade` -> Same as guard faction but won't pick up weapons and has insanely strong melee (one-shots bears with their fists) that send their victim flying. More of a showcase for faction abilities than something you should actually use.
+- `InvincibleYeetBrigade` -> Like YeetBrigade, but can't be killed.
+- `Brawlers` -> Seen as hostile by any faction except `Civilian` and other `Brawlers`. Very strong melee (not as strong as `YeetBrigade`) that can one-shot Infected with fists.
+- `RANDOM` -> Chooses one of the above factions that are *not* invincible, observer or passive and *don't* have special melee abilities.
 
 ### `Formation`
-Formation of the group. Valid values `Column`, `File`, `Vee`, `Wall` or `RANDOM`.
+Formation of the group. Valid values `Column`, `InvColumn`, `File`, `InvFile`, `Vee`, `InvVee`, `Wall`, `Star`, `StarDot`, `Circle`, `CircleDot` or `RANDOM`.
 
 ### `FormationScale`
 How far apart the individual formation positions are.
@@ -115,7 +78,7 @@ For formations that are on a grid (like Vee, InvVee, Wall, Column and InvColumn)
 
 For formations that are not on a grid (like Star, StarDot, Circle and CircleDot), the value roughly determines the distance between the positions (in case of star-based formations, the inner positions, with distances between outer positions scaled accordingly).
 
-Default: -1.0 (uses AISettings.json value, which defaults to 1.0)
+Default: -1.0 = use value from top of AIPatrolSettings.json (fall back to AISettings.json if also -1)
 
 
 ### `FormationLooseness`
@@ -207,22 +170,32 @@ ALL                   //! Same as WEAPONS | BANDAGES | CLOTHING | UPGRADE
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
 
-- STATIC
-- WALK
-- JOG 
-- SPRINT
-- RANDOM -> will give a result between STATIC and SPRINT
-- RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
+- `STATIC`
+- `WALK`
+- `JOG` 
+- `SPRINT`
+- `RANDOM` -> will give a result between STATIC and SPRINT
+- `RANDOM_NONSTATIC` -> will give a result between WALK and SPRINT
 
 ### `UnderThreatSpeed`
 Maximum speed allowed for the AI when in combat.
 
-- STATIC
-- WALK
-- JOG 
-- SPRINT
-- RANDOM -> will give a result between STATIC and SPRINT
-- RANDOM_NONSTATIC -> will give a result between WALK and SPRINT
+- `STATIC`
+- `WALK`
+- `JOG` 
+- `SPRINT`
+- `RANDOM` -> will give a result between STATIC and SPRINT
+- `RANDOM_NONSTATIC` -> will give a result between WALK and SPRINT
+
+### `DefaultStance`
+Default stance the AI will take when not under fire and not melee fighting.
+
+- `STANDING` (default)
+- `CROUCHED`
+- `PRONE` 
+
+### `DefaultLookAngle`
+Default horizontal look angle in degrees when not looking at a target and not moving. 0.0 = off/not used, 90 = west, -90 = east +-180 = south, any value in between is possible.
 
 ### `CanBeLooted`
 If set to 1, AI can be looted once dead. If set to 0, they cannot be looted.
@@ -261,20 +234,30 @@ Distance in meters when the target will start be considered a potential threat
 
 - If set to -1 will use the setting used on the top of the config file.
 
+### `NoiseInvestigationDistanceLimit`
+Float. Max distance in meters that AI will search for noise sources. -1 = use value from top of AIPatrolSettings.json (fall back to AISettings.json if also -1)
+
+### `MaxFlankingDistance`
+Float. Max distance to enemy in meters that AI will try to flank the enemy (default 200). -1 = use value from top of AIPatrolSettings.json (fall back to AISettings.json if also -1)
+
+### `EnableFlankingOutsideCombat`
+Int. Enable flanking outside combat. Note that this will give AI a sort of "sixth sense" about enemies, but not necessarily their exact position when there is no line of sight. 0 = disabled, 1 = enabled, -1 = use value from top of AIPatrolSettings.json (fall back to AISettings.json if also -1)
+
 ### `DamageMultiplier`
-Damage multiplier for damage dealt by the AI. Base damage they deal will be multiplied by this value.
+Damage multiplier for damage dealt by the AI (default 1.0 = no change). Base damage they deal will be multiplied by this value.
 
 - If set to -1 will use the setting used on the top of the config file.
 
 ### `DamageReceivedMultiplier`
-Damage multiplier for damage the AI receive. Base damage they receive will be multiplied by this value.
+Damage multiplier for damage the AI receive (default 1.0 = no change). Base damage they receive will be multiplied by this value.
 
 - If set to -1 will use the setting used on the top of the config file.
 
-### `DespawnRadius`
-The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn.
+### `HeadshotResistance`
+Default 0.0 = no change. Any value above 0 will disable the brain damage zone (disables instakill when brain is hit). 1.0 = AI will not receive damage from headshots.
 
-- If set to -1 will use the DespawnRadius setting used on the top of the config file.
+### `CanBeTriggeredByAI`
+Bool. Whether or not this patrol can be triggered by other AI or only actual players.
 
 ### `MinDistRadius`
 The required minimum distance from a player to spawn. If a player is closer than MinDistRadius meters, then the patrol won't spawn
@@ -285,6 +268,11 @@ The required minimum distance from a player to spawn. If a player is closer than
 The required maxium distance from a player to spawn. If a player is further away than MaxDistRadius meters, then the patrol won't spawn
 
 - If set to -1 will use the MinDistRadius setting used on the top of the config file.
+
+### `DespawnRadius`
+The required distance from a player to despawn. If a player is closer than DespawnRadius meters, then the patrol won't despawn.
+
+- If set to -1 will use the DespawnRadius setting used on the top of the config file.
 
 ### `MinSpreadRadius/MaxSpreadRadius`
 This setting allows you to make each of your waypoints randomized in a radius defined by min/max spread. If you want your waypoints to be accurate, keep this setting at 0.
@@ -332,100 +320,3 @@ If set to 1, use a random waypoint as spawn point (else use the 1st waypoint)
 (only used if `ObjectClassName` is empty)
 
 A list of positions the patrols will have to go to.
-
-___
-
-This is how it should look like once configured
-```json
-{
-    "Name": "BDU Group inland",
-    "Persist": 0,
-    "Faction": "West",
-    "Formation": "RANDOM",
-    "FormationLooseness": 0.0,
-    "Loadout": "BDUSoldierLoadout",
-    "NumberOfAI": 4,
-    "Units": [],
-    "Behaviour": "ALTERNATE",
-    "LootingBehaviour": "WEAPONS | BANDAGES",
-    "Speed": "JOG",
-    "UnderThreatSpeed": "SPRINT",
-    "CanBeLooted": 1,
-    "UnlimitedReload": 0,
-    "SniperProneDistanceThreshold": 0.0,
-    "AccuracyMin": -1.0,
-    "AccuracyMax": -1.0,
-    "ThreatDistanceLimit": -1.0,
-    "DamageMultiplier": -1.0,
-    "DamageReceivedMultiplier": -1.0,
-    "MinDistRadius": -1.0,
-    "MaxDistRadius": -1.0,
-    "DespawnRadius": -1.0,
-    "MinSpreadRadius": 1.0,
-    "MaxSpreadRadius": 100.0,
-    "Chance": 1.0,
-    "DespawnTime": -1.0,
-    "RespawnTime": -2.0,
-    "LoadBalancingCategory": "",
-    "ObjectClassName": "",
-    "WaypointInterpolation": "CatmullRom",
-    "UseRandomWaypointAsStartPoint": 1,
-    "Waypoints": [
-        [
-            4211.22265625,
-            109.02338409423828,
-            6382.064453125
-        ],
-        [
-            4151.66259765625,
-            105.45065307617188,
-            6080.29443359375
-        ],
-        [
-            4160.9716796875,
-            105.41259765625,
-            6035.10302734375
-        ],
-        [
-            4160.69921875,
-            106.25148010253906,
-            5906.830078125
-        ],
-        [
-            4107.86279296875,
-            108.93052673339844,
-            5898.48291015625
-        ],
-        [
-            4057.258056640625,
-            114.17473602294922,
-            5584.595703125
-        ],
-        [
-            4084.56005859375,
-            113.232421875,
-            5494.5400390625
-        ],
-        [
-            4079.30810546875,
-            113.80116271972656,
-            5435.953125
-        ],
-        [
-            4081.73583984375,
-            113.40250396728516,
-            5385.576171875
-        ],
-        [
-            4067.26611328125,
-            109.78838348388672,
-            4904.5087890625
-        ],
-        [
-            4126.5048828125,
-            107.37117767333985,
-            4647.12890625
-        ]
-    ]
-}
-```
