@@ -82,9 +82,8 @@ Damage multiplier for damage the AI receive (default 1.0 = no change). Base dama
 
 ### `LoadBalancingCategories`
 
-See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
+[[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
 ### `Patrols`
-Individual patrol setup.
 
-- [How to create AI Patrols](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols)
+[[How to create AI Patrols|[Server-Hosting] How to create AI Patrols]]
