@@ -4,6 +4,8 @@ We are also providing various **examples** which you can see at this link: https
 
 ## In your Server Profile
 
+`Profile (or sc or instance)/ExpansionMod/Settings/`
+
 - [Airdrop Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings)
 
 - [AI Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AISettings)
@@ -51,6 +53,8 @@ We are also providing various **examples** which you can see at this link: https
 
 ## In your MPMissions
 This setting is tied to your **mpmissions** as they are "mission specific".
+
+`mpmissions/dayzoffline.mapname/expansion/settings/`
 
 - [AI Patrol Settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AIPatrolSettings)
 
