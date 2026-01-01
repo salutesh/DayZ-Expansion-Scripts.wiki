@@ -158,7 +158,3 @@ Boolean.
 - 1 = Enemy entities will also spawn if it's a player called airdrop
 
 Please make sure the last } of the loot list doesn't have the , in }, like in the example !
-
-# Example file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/AirdropSettings.json
