@@ -62,7 +62,3 @@ Integer.
 
 - 0 = Disabled.
 - 1 = Should you only allow players to see the nametags of others while inside a territory.
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/NameTagsSettings.json
