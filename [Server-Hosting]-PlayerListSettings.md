@@ -18,7 +18,3 @@ Bool.
 
 - 0 = This feature will be turned off.
 - 1 = Allow players to see a Tooltip on every players showing their stats (distance travelled, zombies/players killed and all the other stats visible in the player book tab)
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/PlayerListSettings.json
