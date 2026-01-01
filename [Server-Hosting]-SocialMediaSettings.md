@@ -42,7 +42,3 @@ String. The icon to display (edds or paa)
 
 ### `"NewsFeedLinks"` -> `"m_URL"`
 String. The link to redirect the user
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/SocialMediaSettings.json
