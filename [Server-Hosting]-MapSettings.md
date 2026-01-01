@@ -154,7 +154,3 @@ Bool.
 - 1 = The player will get a dayz mod styled notification with the town name and time and date.
 
 ![Player Location Notifier](https://i.imgur.com/oRrvBRE.png)
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MapSettings.json
