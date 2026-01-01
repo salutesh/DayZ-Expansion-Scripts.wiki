@@ -217,7 +217,3 @@ Example :
         "classname03_withoutCommaAtTheEndBecauseItsTheLastOne"
     ],
 ```
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/BaseBuildingSettings.json
