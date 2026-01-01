@@ -306,7 +306,3 @@ Bool.
 
 - 0 = This feature will be disabled.
 - 1 = Create a marker on the players latest death location on the spawn selection menu map.
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/SpawnSettings.json
