@@ -136,7 +136,3 @@ Integer.
 - 0 = every basebuilding elements can be raided.
 - 1 = only doors/gates.
 - 2 = only doors/gates/windows.
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/RaidSettings.json
