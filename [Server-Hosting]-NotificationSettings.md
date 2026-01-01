@@ -241,7 +241,3 @@ Bool.
 
 - 0 = Disables the display of kill-feed discord messages when the CF webhook has been configured correctly
 - 1 = Displays kill-feed discord messages when the CF webhook has been configured correctly
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/NotificationSettings.json
