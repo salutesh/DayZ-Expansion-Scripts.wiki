@@ -144,7 +144,3 @@ Bool.
 The format for all colors is hexadecimal RRGGBBAA, hexadecimal RGBA, or decimal R G B A with range 0-255 (alpha is optional in all cases).
 
 You can use this site to generate the hex color values for these settings: https://color.adobe.com/de/create/color-wheel (if you want alpha transparency, you have to add it manually after the first six digits)
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/GeneralSettings.json
