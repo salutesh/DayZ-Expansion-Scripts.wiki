@@ -51,7 +51,3 @@ Example:
         }
     ]
 ```
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/Stable/Profile/Settings/NotificationSchedulerSettings.json
