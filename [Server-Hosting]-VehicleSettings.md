@@ -191,8 +191,3 @@ Affects the lockpick chance (higher value = lower chance).
     "LockComplexity": 1.0
 }
 ```
-
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/VehicleSettings.json
