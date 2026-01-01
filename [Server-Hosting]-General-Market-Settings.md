@@ -182,8 +182,3 @@ Array. A list of currencies which can be stored in the player bank account from 
     "expansionsilvernugget"
 ]
 ```
-
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/MarketSettings.json
