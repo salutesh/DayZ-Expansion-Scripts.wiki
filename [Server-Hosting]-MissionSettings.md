@@ -27,7 +27,3 @@ Integer. Maximum mission allowed at once.
 
 ### `"MinPlayersToStartMissions"`
 Integer. Minimum required of players to start a mission.
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Settings/MissionSettings.json
