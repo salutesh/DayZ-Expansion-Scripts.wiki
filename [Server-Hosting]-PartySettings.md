@@ -71,7 +71,3 @@ Bool.
 
 - 0 = This feature will be disabled.
 - 1 = Member of the same party can see the status of their teammates (health condition).
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Profile/Settings/PartySettings.json
