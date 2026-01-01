@@ -96,7 +96,3 @@ Boolean.
 
 - 0 = Disabled
 - 1 = Will create logs about player transactions with the ATM
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/Settings/LogsSettings.json
