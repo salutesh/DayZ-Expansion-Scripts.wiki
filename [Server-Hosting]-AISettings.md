@@ -106,7 +106,3 @@ Default for Chernarus:
         "1": 10.0
     }
 ```
-
-# Example file
-
-Not yet available
