@@ -43,7 +43,3 @@ Map<String, Integer>.
 
 Contains all the items that can be purchased in this market zone and the current stock of each item.
 You can set the stock for each individual item or set it to 0 (meaning traders in this zone will only start selling the item after players have sold at least one of the respective item to the trader).
-
-# Raw files
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/TraderZones
