@@ -138,7 +138,3 @@ Array. A list of classnames which cannot be impacted by the safezone cleanup sys
     "ClassName"
 ],
 ```
-
-# Raw file
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/blob/master/dayzoffline.example/expansion/settings/SafeZoneSettings.json
