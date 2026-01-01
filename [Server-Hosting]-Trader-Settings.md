@@ -107,7 +107,3 @@ Example:
 For further information please take a look at the setup guide for the trader entities/NPCs:
 
 https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs
-
-# Raw files
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Traders
