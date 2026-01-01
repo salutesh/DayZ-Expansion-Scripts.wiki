@@ -139,7 +139,3 @@ a few examples:
     "Variants": []
 },
 ```
-
-# Raw files
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Market
