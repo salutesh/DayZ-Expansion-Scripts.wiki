@@ -165,6 +165,7 @@ UPGRADE               //! If the AI already has a weapon or clothing in slot,
                       //! should it be allowed to upgrade?
 DEFAULT               //! Same as WEAPONS_FIREARMS | WEAPONS_LAUNCHERS | WEAPONS_MELEE
 ALL                   //! Same as WEAPONS | BANDAGES | CLOTHING | UPGRADE
+NONE
 ```
 
 ### `Speed`
