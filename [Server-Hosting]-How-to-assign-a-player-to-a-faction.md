@@ -14,22 +14,9 @@ Inside this file you will see a setting similar to this:
 ```json
 "PlayerFactions":[]
 ```
-This setting allows you to specify what faction your players will be in (randomly). You can currently choose between these factions:
+This setting allows you to specify what faction your players will be in (randomly). You can find the list here
 
-| **Name**                | **Friendly With**                                                                                                                      |
-|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| **Civilian**            | Everyone that is friendly to them                                               |
-| **East**                | East and Civilian                                                               |
-| **West**                | West and Civilian                                                               |
-| **Guards**              | Guards, and players as long as they don't act aggressive (punching, driving fast towards them, raising your weapon, etc)      |
-| **InvincibleGuards**    | Same as Guards but cannot be killed                                             |
-| **Mercenaries**         | Other Mercenaries |
-| **Observers**           | Everyone (won't engage in combat, but will react to surroundings by looking)    |
-| **InvincibleObservers** | Same as Obervers but cannot be killed                                           |
-| **Passive**             | Always friendly toward others until attacked                                    |
-| **Raiders**             | Nobody, including other Raiders (unless they are part of the same group)        |
-| **Shamans**             | Shamans, animals and Infected (Infected and animals won't attack this faction)  |
-| **YeetBrigade**         | YeetBrigade |
+[https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols#faction](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-create-AI-Patrols#faction)
 
 Note that all factions ignore the `Passive` faction.
 
