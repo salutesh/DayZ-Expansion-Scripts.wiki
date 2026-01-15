@@ -5,6 +5,10 @@
 ### Overview of most recent changes
 
 #### Expansion 1.9.50 (2025-12-22)
+- Added `CanSpawnInContaminatedArea` [[Jump To]](#CanSpawnInContaminatedArea)
+- Added two new waypoint behaviors `LOOP_OR_ALTERNATE` and `ROAMING_LOCAL` [[Jump To]](#Behaviour)
+
+#### Expansion 1.9.50 (2025-12-22)
 - Added `DefaultStance` [[Jump To]](#DefaultStance)
 - Added `DefaultLookAngle` [[Jump To]](#DefaultLookAngle)
 - Added `MaxFlankingDistance` [[Jump To]](#MaxFlankingDistance)
@@ -120,9 +124,11 @@ Desired behaviour of your patrol.
 - ONCE -> The patrol will **follow the waypoints from start to finish, then stop**.
 - LOOP -> The patrol will **follow the waypoints from start to finish, then return to start and repeat**. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
 - ALTERNATE -> The patrol will **follow the waypoints from start to finish, then from finish to start and repeat**
+- LOOP_OR_ALTERNATE -> Will pick LOOP if start and end waypoints are close together, else ALTERNATE.
 - HALT_OR_ALTERNATE -> The patrol will spawn with a random behaviour of either **HALT** or **ALTERNATE**
 - HALT_OR_LOOP -> The patrol will spawn with a random behaviour of either **HALT** or **LOOP**
 - ROAMING -> Only the starting waypoint will be used, then the AI will go off and pick destination locations on its own.
+- ROAMING_LOCAL -> Only the starting waypoint will be used, then the AI will go off and roam buildings at nearest location indefinitely if there are more than three.
 
 ### `LootingBehaviour`
 Desired AI looting behavior.
@@ -197,6 +203,7 @@ Default stance the AI will take when not under fire and not melee fighting.
 
 ### `DefaultLookAngle`
 Default horizontal look angle in degrees when not looking at a target and not moving. 0.0 = off/not used, 90 = west, -90 = east +-180 = south, any value in between is possible.
+If `ObjectClassName` is set, this angle *relative to the respective object's yaw angle*.
 
 ### `CanBeLooted`
 If set to 1, AI can be looted once dead. If set to 0, they cannot be looted.
@@ -257,6 +264,9 @@ Damage multiplier for damage the AI receive (default 1.0 = no change). Base dama
 ### `HeadshotResistance`
 Default 0.0 = no change. Any value above 0 will disable the brain damage zone (disables instakill when brain is hit). 1.0 = AI will not receive damage from headshots.
 
+### `CanSpawnInContaminatedArea`
+Bool. Whether or not this patrol can spawn in contaminated areas.
+
 ### `CanBeTriggeredByAI`
 Bool. Whether or not this patrol can be triggered by other AI or only actual players.
 
@@ -297,7 +307,6 @@ How long until this patrol can respawn?
 This allows you to assign a category for load balancing, to determine how many patrols of this type can be active depending on player count, with great amount of customizability. See [[AI Load Balancing|[Server Hosting] AI Load Balancing]]
 
 ### `ObjectClassName`
-(will ignore `Waypoints` if set)
 
 A classname of a building you want AI to spawn on (e.g. heli or police wrecks, police stations, etc).
 
@@ -318,6 +327,5 @@ To illustrate the difference using four waypoints arranged in a zig-zag pattern,
 If set to 1, use a random waypoint as spawn point (else use the 1st waypoint)
 
 ### `Waypoints`
-(only used if `ObjectClassName` is empty)
 
-A list of positions the patrols will have to go to.
+A list of positions the patrols will have to go to. If `ObjectClassName` is set, these positions are *relative to the respective object's position* (hint: as an admin, to get a waypoint relative to any specific object, use an admin tool with ESP functionality, e.g. COT or VPP, place your player where you want the waypoint to be, and then subtract the object's position from the player's position to get the relative coordinates).
