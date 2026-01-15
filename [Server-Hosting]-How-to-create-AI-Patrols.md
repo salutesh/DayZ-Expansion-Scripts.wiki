@@ -120,7 +120,7 @@ For example -6 will tell the game to spawn between 1 and 6 AI.
 ### `Behaviour`
 Desired behaviour of your patrol.
 
-- HALT -> The patrol **won't move**
+- HALT -> The patrol **won't move** unless in combat and then return to the waypoint.
 - ONCE -> The patrol will **follow the waypoints from start to finish, then stop**.
 - LOOP -> The patrol will **follow the waypoints from start to finish, then return to start and repeat**. Should only be used if the last waypoint is close to the first waypoint, as the AI will just go in a more or less straight line from finish back to start.
 - ALTERNATE -> The patrol will **follow the waypoints from start to finish, then from finish to start and repeat**
@@ -177,7 +177,7 @@ NONE
 ### `Speed`
 Maximum speed allowed for the AI when not in combat.
 
-- `STATIC`
+- `STATIC` -> The patrol won't move.
 - `WALK`
 - `JOG` 
 - `SPRINT`
@@ -187,7 +187,7 @@ Maximum speed allowed for the AI when not in combat.
 ### `UnderThreatSpeed`
 Maximum speed allowed for the AI when in combat.
 
-- `STATIC`
+- `STATIC` -> The patrol won't move.
 - `WALK`
 - `JOG` 
 - `SPRINT`
@@ -203,7 +203,7 @@ Default stance the AI will take when not under fire and not melee fighting.
 
 ### `DefaultLookAngle`
 Default horizontal look angle in degrees when not looking at a target and not moving. 0.0 = off/not used, 90 = west, -90 = east +-180 = south, any value in between is possible.
-If `ObjectClassName` is set, this angle *relative to the respective object's yaw angle*.
+If `ObjectClassName` is set, this angle is *relative to the respective object's yaw angle*.
 
 ### `CanBeLooted`
 If set to 1, AI can be looted once dead. If set to 0, they cannot be looted.
