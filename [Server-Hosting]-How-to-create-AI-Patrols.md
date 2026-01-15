@@ -202,7 +202,7 @@ Default stance the AI will take when not under fire and not melee fighting.
 - `PRONE` 
 
 ### `DefaultLookAngle`
-Default horizontal look angle in degrees when not looking at a target and not moving. 0.0 = off/not used, 90 = west, -90 = east +-180 = south, any value in between is possible.
+Default horizontal look angle in degrees when not looking at a target and not moving. Only used when waypoint behavior is set to `HALT`. 0.0 = north, 90 = west, -90 = east +-180 = south, any value in between is possible.
 If `ObjectClassName` is set, this angle is *relative to the respective object's yaw angle*.
 
 ### `CanBeLooted`
