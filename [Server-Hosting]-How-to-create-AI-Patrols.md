@@ -328,4 +328,4 @@ If set to 1, use a random waypoint as spawn point (else use the 1st waypoint)
 
 ### `Waypoints`
 
-A list of positions the patrols will have to go to. If `ObjectClassName` is set, these positions are *relative to the respective object's position* (hint: as an admin, to get a waypoint relative to any specific object, use an admin tool with ESP functionality, e.g. COT or VPP, place your player where you want the waypoint to be, and then subtract the object's position from the player's position to get the relative coordinates).
+A list of positions the patrols will have to go to. Normally, these positions are world coordinates, but if `ObjectClassName` is set, these positions are *relative to the respective object's position* (hint: as an admin, to get a waypoint relative to any specific object, use an admin tool with ESP functionality, e.g. COT or VPP, place the object in question and make sure its orientation is 0 0 0, place your player where you want the waypoint to be, and then subtract the object's position from the player's position to get the relative coordinates).
