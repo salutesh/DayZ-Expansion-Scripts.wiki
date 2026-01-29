@@ -17,7 +17,7 @@ This will enable the in-game Expansion AI stats for all admins in `AISettings.js
 <img width="342" height="224" alt="grafik" src="https://github.com/user-attachments/assets/443d1bb0-7df7-40ba-b2fa-ad92df6f95d4" />
 
 ### EAI Count
-This shows the total number of Expansion AI currently on the server and the number of spawned patrols.
+This shows the total number of *alive* Expansion AI currently on the server and the number of spawned patrols.
 
 ### Server FPS
 Your max server FPS should be above 60 and your average server FPS should be above 35 (this is with `-limitFPS 60` on the server commandline).
@@ -26,7 +26,7 @@ Your max server FPS should be above 60 and your average server FPS should be abo
 Number of Expansion AI updated per time interval. This is adjusted automatically based on server load. The system will try to maintain stable server FPS and aim for an AI update delta-time of around 50-100 ms.
 
 ### EAI UPD DT (AI Update Delta-Time)
-With the desired amount of Expansion AI spawned, your average AI update delta-time should ideally be between 50-100 ms. Values up to around 150 are also still acceptable and will not impede the AI's ability to react to their environment. Anything higher will lead to increased AI reaction times. If this value gets too high, you should cut down on the amount of concurrent Expansion AI.
+With the desired amount of Expansion AI spawned, your average AI update delta-time should ideally be between 50-100 ms. Values up to around 150 are also still acceptable and will not impede the AI's ability to react to their environment much (it will decrease their maximum rate of fire with guns that have burst or fullauto modes though). Anything higher will lead to increased AI reaction times. If this value gets too high, you should cut down on the amount of concurrent Expansion AI.
 
 ### EAI UPD COST (AI Update cost)
 This is the cost for updating a *single* Expansion AI. It's mostly informational, but if the average update cost rises above 0.5 ms, then you are approaching the total number of AI you can run.
