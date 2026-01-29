@@ -20,7 +20,7 @@ This will enable the in-game Expansion AI stats for all admins in `AISettings.js
 This shows the total number of Expansion AI currently on the server and the number of spawned patrols.
 
 ### Server FPS
-Your max server FPS should be above 60 and your average server FPS should be above 40 (this is with `-limitFPS 60` on the server commandline).
+Your max server FPS should be above 60 and your average server FPS should be above 35 (this is with `-limitFPS 60` on the server commandline).
 
 ### EAI UPD Count
 Number of Expansion AI updated per time interval. This is adjusted automatically based on server load. The system will try to maintain stable server FPS and aim for an AI update delta-time of around 50-100 ms.
