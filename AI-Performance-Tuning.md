@@ -2,7 +2,7 @@
 
 To figure out how many concurrent Expansion AI your server can handle, you can use the in-game Expansion AI stats.
 
-To enable the stats, first make sure you added yourself as admin in `AISettings.json` (only admins will be able to see the in-game stats).
+To enable the stats, first make sure you added yourself as admin in your [[AI Settings|[Server Hosting] AISettings]] (only admins will be able to see the in-game stats).
 
 Then, with the server stopped, add the following line to your server configuration file (serverDZ.cfg) and start the server (if you already have `enableDebugMonitor = 1` in the file, just change the value to `2`):
 
