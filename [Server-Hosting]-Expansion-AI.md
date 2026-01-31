@@ -16,4 +16,5 @@ The Expansion Mod AI is the direct follow up of a discontinued mod named "Enfusi
 - [[Modding] Adding a new Formation Group](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-a-new-Formation-Group)
 
 # Misc
+- [[Server Hosting] AI Performance Tuning](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/AI-Performance-Tuning)
 - [Server Hosting] Community made configs
