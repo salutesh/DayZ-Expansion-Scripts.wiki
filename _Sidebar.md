@@ -94,7 +94,7 @@
 
 - [The Market System](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-The-Market-System)
 
-- [[AI Performance Tuning|[Server Hosting] AI Performance Tuning]]
+- [[AI Performance Tuning|AI Performance Tuning]]
 
 # Misc:
 
