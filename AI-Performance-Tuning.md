@@ -4,6 +4,8 @@ To figure out how many concurrent Expansion AI your server can handle, you can u
 
 To enable the stats, first make sure you added yourself as admin in your [[AI Settings|[Server Hosting] AISettings]] (only admins will be able to see the in-game stats).
 
+***
+
 ### Option A) serverDZ.cfg
 
 Then, with the server stopped, add the following line to your server configuration file (serverDZ.cfg) and start the server (if you already have `enableDebugMonitor = 1` in the file, just change the value to `2`):
@@ -16,9 +18,12 @@ enableDebugMonitor = 2;
 
 Alternatively, if you are unable to change `enableDebugMonitor` to 2 (for example because OmegaManager doesnt allow you to). You can also add the following line inside your init.c
 
-```
+```c#
 ExpansionWorld.s_DebugMonitor_ShowServerStats = true;
 ```
+
+***
+
 
 This will enable the in-game Expansion AI stats for all admins in `AISettings.json`. This option is also available in the diag client (DayZDiag_x64.exe) via the diag menu (Alt+Win) -> `Script - modded` -> `EXP AI`.
 
