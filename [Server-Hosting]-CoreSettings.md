@@ -11,10 +11,10 @@ This setting is limiting server script update rate (vanilla) per second. If you 
 - 0 = let the game handle normally
 - 40 = minimum allowed
 
-### `"FixCELifetime"`
+### `"ForceExactCEItemLifetime"`
 Bool.
 
-When set to 1 or `true`, corrects the lifetime of items spawned by the central economy (see vanilla bug [T194225](https://feedback.bistudio.com/T194225))
+When set to 1 or `true`, forces the lifetime of items spawned by the central economy to exactly match the values from types.xml, essentially disabling staggered item de-/respawning. This may negatively affect server and loot economy performance. Recommended setting for ForceExactCEItemLifetime is 0 or false unless you're sure you still want it despite the potential drawback.
 
 ### `"EnableInventoryCargoTidy"`
 Bool.
