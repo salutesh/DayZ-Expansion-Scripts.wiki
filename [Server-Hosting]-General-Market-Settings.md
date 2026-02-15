@@ -30,6 +30,7 @@ Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanc
 
 Example
 ```json
+        {
             "Position": [
                 11903.400390625,
                 140.0,
@@ -40,6 +41,19 @@ Example
                 0.0,
                 0.0
             ]
+        },
+        {
+            "Position": [
+                1513,
+                120,
+                1045
+            ],
+            "Orientation": [
+                24,
+                0,
+                0
+            ]
+        }
 ```
 
 ### `"AirSpawnPositions"`
@@ -48,6 +62,7 @@ Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanc
 
 Example
 ```json
+        {
             "Position": [
                 11903.400390625,
                 140.0,
@@ -58,6 +73,19 @@ Example
                 0.0,
                 0.0
             ]
+        },
+        {
+            "Position": [
+                1513,
+                120,
+                1045
+            ],
+            "Orientation": [
+                24,
+                0,
+                0
+            ]
+        }
 ```
 
 ### `"WaterSpawnPositions"`
@@ -66,6 +94,7 @@ Needs to have at least one entry in a radius of no more than `<MaxVehicleDistanc
 
 Example
 ```json
+        {
             "Position": [
                 11903.400390625,
                 140.0,
@@ -76,6 +105,19 @@ Example
                 0.0,
                 0.0
             ]
+        },
+        {
+            "Position": [
+                1513,
+                120,
+                1045
+            ],
+            "Orientation": [
+                24,
+                0,
+                0
+            ]
+        }
 ```
 
 ### `"NetworkCategories"`
