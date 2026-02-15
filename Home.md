@@ -5,7 +5,7 @@
 If you experience any bugs or problems, please join our [Discord](https://discord.gg/jvqw5yS) and report them to us!
 
 ### Guides
-* [Installation Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-the-server) - What mods do you need, mission types xml files, traders
+* [Installation Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2430317812) - What mods do you need, mission types xml files, traders
 * [How to update your mods](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-update-mods-on-a-DayZ-server---CORRECTLY)
 * [Community Online Tool](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools) - How to be admin
 * [Basebuilding Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Basebuilding-Guide) - Territory, CodeLock, Building
