@@ -13,7 +13,7 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [Crafting Guide](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/Crafting-Guide) - How to make our Kits
 
 ### Tools
-* [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - Community made tool to manage your Expansion Settings and your Mission Economy files.
+* [[DayZeEditor] by shawminator](https://discord.gg/5EHE49Kjsv) - Community made tool to manage your Expansion Settings and your Mission Economy files.
 
 ### Mod Configs
 * [Server settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings) - For every config files, explains all the settings
