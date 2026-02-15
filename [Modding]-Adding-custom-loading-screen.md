@@ -1,5 +1,3 @@
-[![ExpansionSample-LoadingScreen](https://media.discordapp.net/attachments/718183000969576540/817487620060872704/unknown.png)](https://github.com/salutesh/Community-Loading-Screen)
-
 # Source Code
 
 https://github.com/salutesh/Community-Loading-Screen
