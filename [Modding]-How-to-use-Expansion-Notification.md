@@ -3,7 +3,7 @@
 ## How does it work ?
 
 Some examples:
-```
+```c
 ExpansionNotification("Title Text", "My notification message").Success(identity);  // Example for a success message in expansion
 ExpansionNotification("Title Text", "My notification message").Error(identity);     // Example for a fail message in expansion
 ExpansionNotification("Title Text", "My notification message").Info(identity);     // Example for a info message in expansion
@@ -48,18 +48,18 @@ You need to enter the **players identity** to send the notification from the ser
 If the notification gets executed on server side and no player identity is given the message gets send to all active clients.
 
 Example for server side execution to a single active player:
-```
+```c
 PlayerBase player; //! You need to define player somehow, this is just a example code line with no legit instance to the PlayerBase player variable.
 PlayerIdentity playerIdentity = player.GetIdentity(); //! Get the players identity instance.
 ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(playerIdentity);
 ```
 
 Example for server side execution to all active players:
-```
+```c
 ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
 
 Example for client side execution to the player:
-```
+```c
 ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create();
 ```
