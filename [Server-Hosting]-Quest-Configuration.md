@@ -35,11 +35,13 @@ Quest title.
 Array<String>.
 
 Should have only max. 3 entries in the array!
-Each index has its own use in the system.
-```
-0 - Description of getting the quest.
-1 - Description while the quest is active (only visible at the given quest NPCs).
-2 - Description when taking in quest. (only visible at the given quest turn-in NPC).
+One line per dialiogue.
+```json
+    "Descriptions": [
+        "Description of getting the quest.",
+        "Description while the quest is active (only visible at the given quest NPCs).",
+        "Description when taking in quest. (only visible at the given quest turn-in NPC)."
+    ],
 ```
 
 ### `"ObjectiveText"`
