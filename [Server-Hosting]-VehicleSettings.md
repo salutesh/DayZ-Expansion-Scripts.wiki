@@ -73,11 +73,17 @@ Bool.
 - 0 = The helicopters won't have wind simulation.
 - 1 = Enable wind simulation for helicopters.
 
+### `"EnableMainRotorDamage"`
+Bool.
+
+- 0 = main rotors of helicopters can't be damaged.
+- 1 = main rotors of helicopters can be damaged by collision - if a heli is flipped or turned on its side while on the ground, the main rotor (and helicopter) takes severe damage and is destroyed.
+
 ### `"EnableTailRotorDamage"`
 Bool.
 
-- 0 = rotors of helicopters can't be damaged.
-- 1 = rotors of helicopters can be damaged and will spin if destroy making the helicopters almost unusable.
+- 0 = tail rotors of helicopters can't be damaged.
+- 1 = tail rotors of helicopters can be damaged. A damaged tail rotor will make the helicopter spin uncontrollably.
 
 ### `"Towing"`
 Bool.
@@ -148,6 +154,12 @@ Bool.
 
 ### `"DesyncInvulnerabilityTimeoutSeconds"`
 Float. How long of an invulnerability window is granted during desync.
+
+### `"PilotlessAutoHoverEngineStopDelaySeconds"`
+Float. How long a helicopter can be in autohover without anyone in the pilot seat before the engine turns off.
+
+### `"RoughLandingVerticalSpeedThreshold"`
+Float. Minimum speed in m/s for a landing to be considered rough and the helicopter taking damage. Higher value = more forgiving. If you want to disable rough landing damage altogether, set it to a high enough value that won't be reached (e.g. 99).
 
 ### `"DamagedEngineStartupChancePercent"`
 Float. Likelyhood of being able to start a damaged (50% health) engine. Gradually approaches this value when the engine is no longer 100% health, and then gradually approaches zero as engine health gets lower than 50%. The transition is linear if startup chance is equal to 50%, and follows a power curve otherwise.
