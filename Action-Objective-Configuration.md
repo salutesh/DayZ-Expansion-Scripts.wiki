@@ -1,24 +1,5 @@
 [Return to the quest objectives](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Quest-Objectives-Configuration)
 
-Example Configuration:
-```json
-{
-    "ConfigVersion": 26,
-    "ID": 1,
-    "ObjectiveType": 10,
-    "ObjectiveText": "Lockpick a vehicle",
-    "TimeLimit": -1,
-    "Active": 1,
-    "ActionNames": [
-        "ExpansionVehicleActionPickLock",
-        "ExpansionActionPickVehicleLockBase",
-        "ExpansionActionPickVehicleLock"
-    ],
-    "AllowedClassNames": [],
-    "ExcludedClassNames": [],
-    "ExecutionAmount": 1
-}
-```
 ### `"ActionNames"`
 Array[String].
 
