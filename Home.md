@@ -1,4 +1,4 @@
-![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
+[![DayZ Expansion](https://i.imgur.com/vdWy50I.jpeg)](https://dayzexpansion.com/)
 
 ![introduction](https://i.imgur.com/I0CimIG.png)
 
